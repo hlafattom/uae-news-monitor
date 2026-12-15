@@ -132,7 +132,7 @@ async function loadNews(first){
   arts.slice(0,30).forEach(a=>L.appendChild(urgCard(a)));
   document.getElementById('urgUpdated').textContent='آخر تحديث: '+(j.updated||'-')+' — مقالات جديدة: '+fresh.length;
   if(!first && fresh.length && 'Notification' in window && Notification.permission==='granted'){
-   fresh.slice(0,5).forEach(a=>new Notification(a.site,{body:a.title}));
+   try{fresh.slice(0,5).forEach(a=>new Notification(a.site,{body:a.title}));}catch(_){}
   }
   localStorage.setItem(SEEN_KEY,JSON.stringify(arts.map(a=>a.id).slice(0,600)));
  }catch(e){L.textContent='ما قدرت أحمّل الأخبار. تأكدي إن الصفحة مفتوحة من GitHub Pages مش من ملف محلي.';}
