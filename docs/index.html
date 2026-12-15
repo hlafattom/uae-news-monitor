@@ -135,8 +135,7 @@ async function loadNews(first){
    try{fresh.slice(0,5).forEach(a=>new Notification(a.site,{body:a.title}));}catch(_){}
   }
   localStorage.setItem(SEEN_KEY,JSON.stringify(arts.map(a=>a.id).slice(0,600)));
- }catch(e){L.textContent='ما قدرت أحمّل الأخبار. تأكدي إن الصفحة مفتوحة من GitHub Pages مش من ملف محلي.';}
-}
+}catch(e){L.textContent='خطأ: '+e.name+' - '+e.message;}
 loadNews(true);
 setInterval(()=>loadNews(false),120000);
 </script>
