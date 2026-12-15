@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T22:34:21Z",
+ "updated": "2026-12-15T23:11:40Z",
  "articles": [
+  {
+   "id": "6ce7bc2f70be",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "UE : le Parlement européen sonde son avenir, dans un exercice de politique-fiction très noir",
+   "link": "https://www.lemonde.fr/international/article/2026/12/15/ue-le-parlement-europeen-sonde-son-avenir-dans-un-exercice-de-politique-fiction-tres-noir_6821861_3210.html",
+   "date": "Tue, 15 Dec 2026 16:30:05 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-15T23:09:33.727488+00:00"
+  },
+  {
+   "id": "e5686c471966",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Los actores y actrices de 'La bola negra' celebran las 20 nominaciones a los Goya: “¡Viva el cine español!”",
+   "link": "https://www.lavanguardia.com/gente/20261215/11709437/actores-actrices-bola-negra-celebran-20-nominaciones-goya-viva-cine-espanol.html",
+   "date": "15 Dec 2026 23:06:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-15T23:10:33.317628+00:00"
+  },
   {
    "id": "2d6cdf3e7a9b",
    "site": "The Korea Times",
