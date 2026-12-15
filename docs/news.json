@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-15 19:41 UTC",
+ "updated": "2026-12-15 21:25 UTC",
  "articles": [
+  {
+   "id": "babbcc75a5e3",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
+   "date": "Tue, 15 Dec 2026 20:00:09 +0100",
+   "keywords": [
+    "EAU"
+   ],
+   "found": "2026-12-15T21:23:43Z"
+  },
+  {
+   "id": "9adf8035a59f",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "L’Europe est submergée par les effets d’un « tsunami » de cocaïne, selon le rapport d’une agence internationale",
+   "link": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
+   "date": "Tue, 15 Dec 2026 19:48:27 +0100",
+   "keywords": [
+    "EAU"
+   ],
+   "found": "2026-12-15T21:23:43Z"
+  },
+  {
+   "id": "694777b175fc",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Russia and Ukraine free 1,000 prisoners of war",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+   "date": "Tue, 15 Dec 2026 19:58:29 +0000",
+   "keywords": [
+    "UAE"
+   ],
+   "found": "2026-12-15T21:24:15Z"
+  },
+  {
+   "id": "57c073f22b98",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "We tested thousands of holiday gifts. These 150 made the cut",
+   "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
+   "date": "Fri, 04 Dec 2026 16:04:08 GMT",
+   "keywords": [
+    "EAU"
+   ],
+   "found": "2026-12-15T21:24:58Z"
+  },
   {
    "id": "6de848368a38",
    "site": "Le Monde",
