@@ -102,8 +102,6 @@ def main():
             urls = [f['rss']] if f.get('rss') else discover(f['home'])
             for fu in urls:
                 for it in parse_feed(get(fu))[:60]:
-                    if not is_recent(it):
-                        continue
                     text = it.get('title', '') + ' ' + re.sub(r'<[^>]+>', ' ', it.get('desc', ''))
                     hits = find_keywords(text)
                     if not hits:
