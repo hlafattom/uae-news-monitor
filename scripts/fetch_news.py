@@ -60,6 +60,14 @@ def send_telegram(items):
         msg = f"🔔 {a['site']}\n{a['title']}\n{a['link']}"
         data = urllib.parse.urlencode({'chat_id': chat, 'text': msg}).encode()
         urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=data, timeout=20)
+        def send_telegram(items):
+    ...
+
+def is_recent(item, hours=6):
+    ...
+
+def main():
+    ...
 
 def main():
     first_run = not os.path.exists(OUT)
@@ -73,6 +81,8 @@ def main():
             urls = [f['rss']] if f.get('rss') else discover(f['home'])
             for fu in urls:
                 for it in parse_feed(get(fu))[:60]:
+                    if not is_recent(it):
+                        continue
                     text = it.get('title', '') + ' ' + re.sub(r'<[^>]+>', ' ', it.get('desc', ''))
                     hits = find_keywords(text)
                     if not hits:
