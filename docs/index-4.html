@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بوابة البحث عن الإمارات</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f7fa;color:#222}
+header{background:#7a3e00;color:#fff;padding:14px 18px;font-size:18px}
+main{padding:14px}
+select,input{padding:8px;font-size:15px;border:1px solid #bbb;border-radius:6px;width:100%;max-width:420px;box-sizing:border-box;margin:4px 0}
+label.lb{font-size:14px;color:#444;display:block;margin-top:10px;font-weight:bold}
+.letters{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.letters button{padding:5px 9px;border:1px solid #7a3e00;background:#fff;color:#7a3e00;border-radius:5px;cursor:pointer;font-size:13px}
+.letters button.on{background:#7a3e00;color:#fff}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row input{flex:1;min-width:200px}
+.btn{padding:8px 14px;background:#7a3e00;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:15px}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px 12px;margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.kw{font-weight:bold;font-size:15px}
+.meta{font-size:13px;color:#555}
+a.go{background:#7a3e00;color:#fff;text-decoration:none;padding:7px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.count{color:#555;font-size:14px;margin:8px 0}
+.tag{display:inline-block;font-size:12px;background:#eee;border-radius:4px;padding:1px 6px;margin-inline-start:4px}
+</style></head><body>
+<header>بوابة البحث عن الإمارات</header>
+<section id="urgent" style="background:#fff;border-bottom:2px solid #c00;padding:12px 14px">
+<h3 style="margin:0 0 6px;color:#c00;font-size:17px">🔴 عاجل: مقالات جديدة من المواقع</h3>
+<div class="row"><button class="btn" onclick="enableNotif()">تفعيل الإشعارات</button><span class="meta" id="urgStatus"></span></div>
+<div class="meta" id="urgUpdated" style="margin:6px 0"></div>
+<div id="urgList"></div>
+</section>
+
+<main>
+<p class="meta">كل المفردات من الملفات موجودة هون لكل موقع. الكلمات اللي انبحثت ببوابة Targeted list معلّمة بكلمة "مغطى". تقدرين تبحثي بأي كلمة عن الإمارات بالموقع اللي تختاريه.</p>
+
+<label class="lb">تصفية المواقع حسب الحرف</label>
+<div class="letters" id="letters"></div>
+
+<label class="lb">الموقع</label>
+<select id="siteSel" onchange="render()"></select>
+
+<label class="lb">اللغة</label>
+<select id="langSel" onchange="render()"></select>
+
+<label class="lb">ابحثي بأي كلمة داخل الموقع المختار</label>
+<div class="row">
+<input id="free" placeholder="مثلاً: الإمارات، دبي، أبوظبي..." onkeydown="if(event.key==='Enter')freeSearch()">
+<button class="btn" onclick="freeSearch()">بحث</button>
+</div>
+
+<label class="lb">فلتر قائمة المفردات</label>
+<input id="q" placeholder="فلتر المفردات..." oninput="render()">
+
+<div class="count" id="c"></div>
+<div id="list"></div>
+</main>
+<script>
+const D={"keywords": ["United Arab Emirates", "UAE", "Emirates", "Emirati", "Dubai", "Abu Dhabi", "Mohamed bin Zayed", "Mohammed bin Zayed", "Mohamed bin Zayed Al Nahyan", "Mohammed bin Zayed Al Nahyan", "امارات متحده عربی", "محمد بن زاید آل نھیان", "دبی", "دوبی", "ابوظبی", "Birleşik Arap Emirlikleri", "BAE", "Muhammed bin Zayid en-Nehyan", "Abu Dabi", "Émirats arabes unis", "E.A.U", "Mohammed ben Zayed Al Nahyane", "Dubaï", "Abou Dabi", "阿拉伯联合酋长国", "阿联酋", "穆罕默德·本·扎耶德·阿勒纳哈扬", "迪拜", "阿布扎比", "Ηνωμένα Αραβικά Εμιράτα", "ΗΑΕ", "Μοχάμεντ μπιν Ζαγέντ Αλ Ναχαγιάν", "Ντουμπάι", "Άμπου Ντάμπι", "איחוד האמירויות הערביות", "מוחמד בן זאיד אאל נהיאן", "דובאי", "אבו דאבי", "Объединённые Арабские Эмираты", "ОАЭ", "Мухаммад Ибн (Бин) Заид", "Дубай", "Абу-Даби", "متحده عرب امارات", "یو اے ای", "محمد بن زاید آل نہیان", "دبئی", "ابو ظہبی", "Zjednoczone Emiraty Arabskie", "ZEA", "Muhammad ibn Zajid Al Nahajjan", "Dubaj", "Abu Zabi", "Vereinigte Arabische Emirate", "VAE", "Muhammad bin Zayid Al Nahyan", "Emirati Arabi Uniti", "EAU", "아랍에미리트", "무함마드 빈 자이드 알 나하얀", "두바이", "아부 다비", "Uni Emirat Arab", "UEA", "محمد بن زاید", "دوب", "ابوظبى", "アラブ首長国連邦", "首長国連邦", "モハメド・ビン・ザイード", "ドバイ", "アブダビ", "Los Emiratos Arabes Unidos", "Emiratos Árabes Unido", "s\tMohamed bin Zayed", "Dubái", "Emirados Árabes Unidos", "阿拉伯聯合酋長國", "阿聯酋", "穆罕默德·本·扎耶德", "De Verenigde Arabische Emiraten", "De Forenede Arabiske Emirater", "Արաբական Միացյալ Էմիրություններ", "ԱՄԷ", "Մուհամեդ բեն Զայեդ", "Դուբայ", "Աբու Դաբի", "Isutagga Imaaraadka Carabta", "Imaaraadka Carabta", "Emiratele Arabe Unite", "Об'єднані Арабські Емірати", "ОАЕ", "Мохаммед бін Заїд", "Абу-Дабі", "Emiriah Arab Bersatu", "Muhammad bin Zayed", "Förenade Arabemiraten", "สหรัฐอาหรับเอมิเรตส", "โมฮัมเหม็ด บิน ซาเยด", "อาบูดาบี", "Уједињени Арапски Емирати", "УАЕ", "Мохамед бин Заиед", "ДУБАИ", "Абу Даби", "संयु त अरब अमीरात", "यूएई", "मोह मद बन जायद", "दबु ई", "आबू धाबी", "সংযু আরব আিমরাত", "ইউএই", "মাহা\tদ িবন জােয়দ", "দবু াই", "আবু ধািব", "Falme za Kiarabu"], "kwl": [["English"], ["English", "Korean", "Malay", "Swahili", "Swedish"], ["English"], ["English"], ["Danish", "Dutch", "English", "German", "Indonesian", "Italian", "Malay", "Portuguese", "Romanian", "Somali", "Swahili", "Swedish", "Turkish"], ["Danish", "Dutch", "English", "German", "Indonesian", "Italian", "Malay", "Portuguese", "Romanian", "Somali", "Spanish", "Swahili", "Swedish"], ["English"], ["Danish", "Dutch", "English", "Portuguese", "Romanian", "Somali", "Swedish"], ["English", "Swahili"], ["English", "Indonesian", "Italian"], ["Persian / Farsi"], ["Persian / Farsi"], ["Persian / Farsi"], ["Persian / Farsi"], ["Persian / Farsi"], ["Turkish"], ["Turkish"], ["Turkish"], ["Turkish"], ["French"], ["French"], ["French"], ["French"], ["French"], ["Chinese (Simplified)"], ["Chinese (Simplified)"], ["Chinese (Simplified)"], ["Chinese (Simplified)", "Traditional Chinese"], ["Chinese (Simplified)", "Traditional Chinese"], ["Greek"], ["Greek"], ["Greek"], ["Greek"], ["Greek"], ["Hebrew"], ["Hebrew"], ["Hebrew"], ["Hebrew"], ["Russian"], ["Russian"], ["Russian"], ["Russian", "Ukrainian"], ["Russian"], ["Pashto", "Urdu"], ["Urdu"], ["Urdu"], ["Urdu"], ["Urdu"], ["Polish"], ["Polish"], ["Polish"], ["Polish"], ["Polish"], ["German"], ["Dutch", "German"], ["German"], ["Italian"], ["Italian"], ["Korean"], ["Korean"], ["Korean"], ["Korean"], ["Indonesian"], ["Indonesian"], ["Pashto"], ["Pashto"], ["Pashto"], ["Japanese"], ["Japanese"], ["Japanese"], ["Japanese"], ["Japanese"], ["Spanish"], ["Spanish"], ["Spanish"], ["Spanish"], ["Portuguese"], ["Traditional Chinese"], ["Traditional Chinese"], ["Traditional Chinese"], ["Dutch"], ["Danish"], ["Armenian"], ["Armenian"], ["Armenian"], ["Armenian"], ["Armenian"], ["Somali"], ["Somali"], ["Romanian"], ["Ukrainian"], ["Ukrainian"], ["Ukrainian"], ["Ukrainian"], ["Malay"], ["Malay"], ["Swedish"], ["Thai"], ["Thai"], ["Thai"], ["Serbian"], ["Serbian"], ["Serbian"], ["Serbian"], ["Serbian"], ["Hindi"], ["Hindi"], ["Hindi"], ["Hindi"], ["Hindi"], ["Bangla"], ["Bangla"], ["Bangla"], ["Bangla"], ["Bangla"], ["Swahili"]], "langs": ["Armenian", "Bangla", "Chinese (Simplified)", "Danish", "Dutch", "English", "French", "German", "Greek", "Hebrew", "Hindi", "Indonesian", "Italian", "Japanese", "Korean", "Malay", "Pashto", "Persian / Farsi", "Polish", "Portuguese", "Romanian", "Russian", "Serbian", "Somali", "Spanish", "Swahili", "Swedish", "Thai", "Traditional Chinese", "Turkish", "Ukrainian", "Urdu"], "nEn": 10, "sites": [{"site": "Aaj Tak", "domain": "aajtak.in", "country": "India", "covered": [105, 106, 107, 108, 109]}, {"site": "ABC News", "domain": "abcnews.go.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Ada Derana", "domain": "adaderana.lk", "country": "Sri Lanka", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "AFP", "domain": "afp.com", "country": "France", "covered": [19, 20, 21, 22, 23]}, {"site": "Agenzia ANSA", "domain": "ansa.it", "country": "Italy", "covered": [4, 5, 9, 56, 57]}, {"site": "Al Jazeera", "domain": "aljazeera.com", "country": "Qatar", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Al Taghyeer", "domain": "altaghyeer.info", "country": "Sudan", "covered": []}, {"site": "Al-Monitor", "domain": "al-monitor.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Algemeen Dagblad", "domain": "ad.nl", "country": "Netherlands", "covered": [4, 5, 7, 54, 80]}, {"site": "All Africa", "domain": "allafrica.com", "country": "South Africa", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Anadolu Agency", "domain": "aa.com.tr", "country": "Turkey", "covered": [4, 15, 16, 17, 18]}, {"site": "AP News", "domain": "apnews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Asian News International", "domain": "aninews.in", "country": "India", "covered": []}, {"site": "Associated Press of Pakistan", "domain": "app.com.pk", "country": "Pakistan", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Axios", "domain": "axios.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Bangkok Post", "domain": "bangkokpost.com", "country": "Thailand", "covered": [97, 98, 99]}, {"site": "BanglaInsider", "domain": "banglainsider.com", "country": "Bangladesh", "covered": [110, 111, 112, 113, 114]}, {"site": "BBC", "domain": "bbc.com", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Bild", "domain": "bild.de", "country": "Germany", "covered": [4, 5, 53, 54, 55]}, {"site": "Bloomberg", "domain": "bloomberg.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Bol News", "domain": "bolnews.com", "country": "Pakistan", "covered": [43, 44, 45, 46, 47]}, {"site": "Bonnier News", "domain": "bonniernews.se", "country": "Sweden", "covered": [1, 4, 5, 7, 96]}, {"site": "Business Insider", "domain": "businessinsider.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "CBC", "domain": "cbc.ca", "country": "Canada", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "CBS News", "domain": "cbsnews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "China Daily", "domain": "chinadaily.com.cn", "country": "China", "covered": [24, 25, 26, 27, 28, 77, 78, 79]}, {"site": "CNA", "domain": "channelnewsasia.com", "country": "Singapore", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "CNBC", "domain": "cnbc.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "CNN", "domain": "edition.cnn.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Corriere della Sera", "domain": "corriere.it", "country": "Italy", "covered": [4, 5, 9, 56, 57]}, {"site": "CTV", "domain": "ctvnews.ca", "country": "Canada", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Daily Bangladesh", "domain": "daily-bangladesh.com", "country": "Bangladesh", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 110, 111, 112, 113, 114]}, {"site": "Daily Mail", "domain": "dailymail.co.uk", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Daily Nation", "domain": "nation.africa", "country": "Kenya", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 115]}, {"site": "Daily Trust", "domain": "dailytrust.com", "country": "Nigeria", "covered": []}, {"site": "Dawn", "domain": "dawn.com", "country": "Pakistan", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Democracy Now", "domain": "democracynow.org", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Der Spiegel", "domain": "spiegel.de", "country": "Germany", "covered": [4, 5, 53, 54, 55]}, {"site": "Die Welt", "domain": "welt.de", "country": "Germany", "covered": [4, 5, 53, 54, 55]}, {"site": "Dunya News", "domain": "dunyanews.tv", "country": "Pakistan", "covered": [43, 44, 45, 46, 47]}, {"site": "DW", "domain": "dw.com", "country": "Germany", "covered": [4, 5, 53, 54, 55]}, {"site": "El Mundo", "domain": "elmundo.es", "country": "Spain", "covered": [5, 72, 73, 74, 75]}, {"site": "El País", "domain": "elpais.com", "country": "Spain", "covered": [5, 72, 73, 74, 75]}, {"site": "Financial Times", "domain": "ft.com", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Forbes", "domain": "forbes.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Foreign Policy", "domain": "foreignpolicy.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Fox News", "domain": "foxnews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "France 24", "domain": "france24.com", "country": "France", "covered": [19, 20, 21, 22, 23]}, {"site": "Gazeta Wyborcza", "domain": "wyborcza.pl", "country": "Poland", "covered": [48, 49, 50, 51, 52]}, {"site": "Geo News", "domain": "geo.tv", "country": "Pakistan", "covered": [43, 44, 45, 46, 47]}, {"site": "Hindustan Times", "domain": "hindustantimes.com", "country": "India", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 105, 106, 107, 108, 109]}, {"site": "Huffington Post", "domain": "huffpost.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Hum News", "domain": "humnews.pk", "country": "Pakistan", "covered": [43, 44, 45, 46, 47]}, {"site": "Hurriyet Daily News", "domain": "hurriyetdailynews.com", "country": "Turkey", "covered": [4, 15, 16, 17, 18]}, {"site": "i24 News", "domain": "i24news.tv", "country": "Israel", "covered": [34, 35, 36, 37]}, {"site": "India TV News", "domain": "indiatvnews.com", "country": "India", "covered": []}, {"site": "Inquirer", "domain": "inquirer.net", "country": "Philippines", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Intelligence Online", "domain": "intelligenceonline.com", "country": "France", "covered": [19, 20, 21, 22, 23]}, {"site": "Kommersant", "domain": "kommersant.ru", "country": "Russia", "covered": [38, 39, 40, 41, 42]}, {"site": "Kompas", "domain": "kompas.com", "country": "Indonesia", "covered": [4, 5, 9, 62, 63]}, {"site": "Kyiv Independent", "domain": "kyivindependent.com", "country": "Ukraine", "covered": [41, 90, 91, 92, 93]}, {"site": "Kyiv Post", "domain": "kyivpost.com", "country": "Ukraine", "covered": [41, 90, 91, 92, 93]}, {"site": "Kyodo News", "domain": "english.kyodonews.net", "country": "Japan", "covered": [67, 68, 69, 70, 71]}, {"site": "La Repubblica", "domain": "repubblica.it", "country": "Italy", "covered": [4, 5, 9, 56, 57]}, {"site": "La Vanguardia", "domain": "lavanguardia.com", "country": "Spain", "covered": [5, 72, 73, 74, 75]}, {"site": "La Vie Eco", "domain": "lavieeco.com", "country": "Morocco", "covered": [19, 20, 21, 22, 23]}, {"site": "Le Figaro", "domain": "lefigaro.fr", "country": "France", "covered": [19, 20, 21, 22, 23]}, {"site": "Le Monde", "domain": "lemonde.fr", "country": "France", "covered": [19, 20, 21, 22, 23]}, {"site": "Manila Bulletin", "domain": "mb.com.ph", "country": "Philippines", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "NBC News", "domain": "nbcnews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "NDTV", "domain": "ndtv.com", "country": "India", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 105, 106, 107, 108, 109]}, {"site": "New Straits Times", "domain": "nst.com.my", "country": "Malaysia", "covered": [1, 4, 5, 94, 95]}, {"site": "News18", "domain": "news18.com", "country": "India", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "NPR", "domain": "npr.org", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "People's Daily Online", "domain": "en.people.cn", "country": "China", "covered": [24, 25, 26, 27, 28, 77, 78, 79]}, {"site": "Philstar", "domain": "philstar.com", "country": "Philippines", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Politico", "domain": "politico.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "PressTV", "domain": "presstv.ir", "country": "Iran", "covered": [10, 11, 12, 13, 14]}, {"site": "PTV News", "domain": "ptv.com.pk", "country": "Pakistan", "covered": [43, 44, 45, 46, 47]}, {"site": "Reuters", "domain": "reuters.com", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Rossiyskaya Gazeta", "domain": "rg.ru", "country": "Russia", "covered": [38, 39, 40, 41, 42]}, {"site": "RT", "domain": "rt.com", "country": "Russia", "covered": [38, 39, 40, 41, 42]}, {"site": "Rzeczpospolita", "domain": "rp.pl", "country": "Poland", "covered": [48, 49, 50, 51, 52]}, {"site": "Siasat", "domain": "siasat.com", "country": "India", "covered": []}, {"site": "Somali Guardian", "domain": "somaliguardian.com", "country": "Somalia", "covered": [4, 5, 7, 87, 88]}, {"site": "South China Morning Post", "domain": "scmp.com", "country": "Hong Kong", "covered": [24, 25, 26, 27, 28, 77, 78, 79]}, {"site": "Sydney Morning Herald", "domain": "smh.com.au", "country": "Australia", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Sözcü", "domain": "sozcu.com.tr", "country": "Turkey", "covered": [4, 15, 16, 17, 18]}, {"site": "Tages-Anzeiger", "domain": "tagesanzeiger.ch", "country": "Switzerland", "covered": [4, 5, 53, 54, 55]}, {"site": "TASS", "domain": "tass.com", "country": "Russia", "covered": [38, 39, 40, 41, 42]}, {"site": "Tehran Times", "domain": "tehrantimes.com", "country": "Iran", "covered": [10, 11, 12, 13, 14]}, {"site": "The Economist", "domain": "economist.com", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Guardian", "domain": "theguardian.com", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Hill", "domain": "thehill.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Independent", "domain": "independent.co.uk", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Indian Express", "domain": "indianexpress.com", "country": "India", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Intercept", "domain": "theintercept.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Jerusalem Post", "domain": "jpost.com", "country": "Israel", "covered": [34, 35, 36, 37]}, {"site": "The Korea Times", "domain": "koreatimes.co.kr", "country": "Korea", "covered": [1, 58, 59, 60, 61]}, {"site": "The New York Times", "domain": "nytimes.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The New Yorker", "domain": "newyorker.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The News", "domain": "thenews.com.pk", "country": "Pakistan", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Reporter", "domain": "thereporterethiopia.com", "country": "Ethiopia", "covered": []}, {"site": "The Star", "domain": "thestar.com.my", "country": "Malaysia", "covered": [1, 4, 5, 94, 95]}, {"site": "The Telegraph", "domain": "telegraph.co.uk", "country": "UK", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Times of Israel", "domain": "timesofisrael.com", "country": "Israel", "covered": [34, 35, 36, 37]}, {"site": "The Wall Street Journal", "domain": "wsj.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "The Washington Post", "domain": "washingtonpost.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Time", "domain": "time.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Times of India", "domain": "timesofindia.indiatimes.com", "country": "India", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 105, 106, 107, 108, 109]}, {"site": "Tribune", "domain": "tribune.com.pk", "country": "Pakistan", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "US News", "domain": "usnews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "USA Today", "domain": "usatoday.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Voice of America", "domain": "voanews.com", "country": "USA", "covered": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, {"site": "Zee News", "domain": "zeenews.india.com", "country": "India", "covered": [105, 106, 107, 108, 109]}]};
+const gl=(d,k)=>"https://www.google.com/search?q="+encodeURIComponent('site:'+d+' "'+k+'"');
+const EN=new Set(D.keywords.slice(0,D.nEn));
+let curLetter='';
+
+// letters
+const letters=[...new Set(D.sites.map(s=>s.site[0].toUpperCase()))].sort();
+const LB=document.getElementById('letters');
+function mkBtn(t,v){const b=document.createElement('button');b.textContent=t;b.onclick=()=>{curLetter=v;[...LB.children].forEach(x=>x.classList.toggle('on',x===b));fillSites();render();};return b;}
+const allBtn=mkBtn('الكل','');allBtn.classList.add('on');LB.appendChild(allBtn);
+letters.forEach(l=>LB.appendChild(mkBtn(l,l)));
+
+// sites
+const sel=document.getElementById('siteSel');
+function fillSites(){
+ const prev=sel.value;
+ sel.innerHTML='';
+ D.sites.forEach((s,i)=>{if(curLetter&&s.site[0].toUpperCase()!==curLetter)return;
+  const o=document.createElement('option');o.value=i;o.textContent=s.site+' ('+s.country+')';sel.appendChild(o);});
+}
+fillSites();
+
+// languages
+const ls=document.getElementById('langSel');
+ls.innerHTML='<option value="">كل اللغات</option>';
+D.langs.forEach(l=>{const o=document.createElement('option');o.value=l;o.textContent=l;ls.appendChild(o);});
+
+function freeSearch(){
+ const s=D.sites[sel.value];const t=document.getElementById('free').value.trim();
+ if(!s||!t)return;window.open(gl(s.domain,t),'_blank','noopener');
+}
+
+function render(){
+ const s=D.sites[sel.value];
+ const L=document.getElementById('list');L.innerHTML='';
+ if(!s){document.getElementById('c').textContent='لا يوجد موقع بهذا الحرف';return;}
+ const lang=ls.value;
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const cov=new Set(s.covered);
+ const idx=D.keywords.map((k,i)=>i).filter(i=>(!lang||D.kwl[i].includes(lang))&&(!q||D.keywords[i].toLowerCase().includes(q)));
+ document.getElementById('c').textContent=s.site+': '+idx.length+' كلمة';
+ idx.forEach(i=>{const k=D.keywords[i];const d=document.createElement('div');d.className='card';
+  d.innerHTML='<div><div class="kw"></div><div class="meta"></div></div><a class="go" target="_blank" rel="noopener">بحث</a>';
+  d.querySelector('.kw').textContent=k;
+  let m=D.kwl[i].join(' / ');
+  if(EN.has(k))m+=' · إنجليزي';
+  if(cov.has(i))m+=' · مغطى';
+  d.querySelector('.meta').textContent=m;
+  d.querySelector('a').href=gl(s.domain,k);L.appendChild(d);});
+}
+render();
+</script><script>
+const SEEN_KEY='uaeSeenIds';
+function enableNotif(){
+ if(!('Notification' in window)){document.getElementById('urgStatus').textContent='المتصفح ما بيدعم الإشعارات';return;}
+ Notification.requestPermission().then(p=>{document.getElementById('urgStatus').textContent=p==='granted'?'الإشعارات مفعّلة':'ما تم السماح بالإشعارات';});
+}
+function urgCard(a){
+ const d=document.createElement('div');d.className='card';
+ const box=document.createElement('div');
+ const t=document.createElement('div');t.className='kw';t.textContent=a.title;
+ const m=document.createElement('div');m.className='meta';m.textContent=a.site+' — '+(a.date||'')+' — '+a.keywords.join(' / ');
+ box.appendChild(t);box.appendChild(m);
+ const go=document.createElement('a');go.className='go';go.target='_blank';go.rel='noopener';go.href=a.link;go.textContent='فتح';
+ d.appendChild(box);d.appendChild(go);return d;
+}
+async function loadNews(first){
+ const L=document.getElementById('urgList');
+ try{
+  const r=await fetch('news.json?t='+Date.now());
+  const j=await r.json();
+  const arts=j.articles||[];
+  const seen=new Set(JSON.parse(localStorage.getItem(SEEN_KEY)||'[]'));
+  const fresh=arts.filter(a=>!seen.has(a.id));
+  L.innerHTML='';
+  if(!arts.length){L.textContent='ما في مقالات بعد.';}
+  arts.slice(0,30).forEach(a=>L.appendChild(urgCard(a)));
+  document.getElementById('urgUpdated').textContent='آخر تحديث: '+(j.updated||'-')+' — مقالات جديدة: '+fresh.length;
+  if(!first && fresh.length && 'Notification' in window && Notification.permission==='granted'){
+   try{fresh.slice(0,5).forEach(a=>new Notification(a.site,{body:a.title}));}catch(_){}
+  }
+  localStorage.setItem(SEEN_KEY,JSON.stringify(arts.map(a=>a.id).slice(0,600)));
+ }catch(e){document.getElementById('urgUpdated').textContent='خطأ: '+e.name+' - '+e.message;}
+}
+loadNews(true);
+setInterval(()=>loadNews(false),120000);
+</script>
+</body></html>
