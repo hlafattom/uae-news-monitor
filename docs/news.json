@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-16T04:09:10Z",
+ "updated": "2026-12-16T05:57:10Z",
  "articles": [
+  {
+   "id": "ab7db4ca39c7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les films à l’affiche : « Dune », « Route algéricaine », « Carmen, l’oiseau rebelle », « La Bola Negra », « Avengers : Doomsday »…",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/16/les-films-a-l-affiche-dune-route-algericaine-carmen-l-oiseau-rebelle-la-bola-negra-avengers-doomsday_6822094_3246.html",
+   "date": "Wed, 16 Dec 2026 04:30:09 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T05:54:56.804033+00:00"
+  },
+  {
+   "id": "43655e18ead2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Argent liquide et « plan familial » : face aux risques de cyberattaques, le Canada recommande à ses citoyens de se préparer",
+   "link": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
+   "date": "Wed, 16 Dec 2026 05:10:17 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T05:54:56.804370+00:00"
+  },
+  {
+   "id": "98efc7069d22",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong firms must report data breaches within 48 hours or be fined up to HK$8m",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378262/hong-kong-proposes-48-hour-data-breach-notification-rule-fines-hk8m",
+   "date": "Wed, 16 Dec 2026 04:55:12 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T05:55:02.482634+00:00"
+  },
+  {
+   "id": "3ab65dab972a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "BCCI mulls imposing life bans on players withdrawing from IPL",
+   "link": "https://www.dawn.com/news/2051608/bcci-mulls-imposing-life-bans-on-players-withdrawing-from-ipl",
+   "date": "Wed, 16 Dec 2026 09:46:39 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T05:55:22.779985+00:00"
+  },
+  {
+   "id": "310dcb51292f",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Family planning’s blind spot",
+   "link": "https://www.dawn.com/news/2051572/family-plannings-blind-spot",
+   "date": "Wed, 16 Dec 2026 09:08:56 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T05:55:22.782961+00:00"
+  },
+  {
+   "id": "ed6bf621656b",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "روس یوکرین جنگ خاتمے کے لیے عہدہ چھوڑنے کو تیار ہوں، زیلنسکی",
+   "link": "https://www.humnews.pk/news/1000663/",
+   "date": "Wed, 16 Dec 2026 09:31:03 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T05:55:23.829470+00:00"
+  },
+  {
+   "id": "8b3e8adee03e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "جینسن ہوانگ کے مزید غیر ملکی خواتین کے ساتھ تعلقات کا انکشاف، رائٹرز",
+   "link": "https://www.humnews.pk/news/1000665/",
+   "date": "Wed, 16 Dec 2026 10:19:27 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T05:55:23.829685+00:00"
+  },
+  {
+   "id": "35286cd2f656",
+   "site": "Gazeta Wyborcza",
+   "country": "Poland",
+   "title": "Klątwa perkusisty. Kto naprawdę ryzykuje życiem w zespole metalowym?",
+   "link": "https://wyborcza.pl/7,75400,33181061,klatwa-perkusisty-kto-naprawde-ryzykuje-zyciem-w-zespole-metalowym.html",
+   "date": "Wed, 16 Dec 2026 05:05:00 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T05:55:28.233525+00:00"
+  },
+  {
+   "id": "a207a829f5a8",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+   "date": "Wed, 16 Dec 2026 04:44:00 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T05:55:28.747246+00:00"
+  },
+  {
+   "id": "2f79ce04d7db",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "3 otomotiv devinin efsane tasarımcısı hayatını kaybetti",
+   "link": "https://www.sozcu.com.tr/3-otomotiv-devinin-efsane-tasarimcisi-hayatini-kaybetti-p390010",
+   "date": "Wed, 16 Dec 2026 08:38:53 +0300",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T05:55:58.716923+00:00"
+  },
+  {
+   "id": "0cb146ed20e4",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+   "link": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
+   "date": "Wed, 16 Dec 2026 00:45:11 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-16T05:56:09.343307+00:00"
+  },
   {
    "id": "7ee14b55a0cd",
    "site": "South China Morning Post",
