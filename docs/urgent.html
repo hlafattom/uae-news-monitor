@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عاجل: مقالات عن الإمارات</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f7fa;color:#222}
+header{background:#7a3e00;color:#fff;padding:14px 18px;font-size:18px}
+main{padding:14px}
+button{padding:10px 16px;background:#7a3e00;color:#fff;border:none;border-radius:6px;font-size:15px;cursor:pointer}
+.status{font-size:14px;color:#555;margin:10px 0}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px;margin:8px 0}
+.site{font-size:13px;color:#7a3e00;font-weight:bold}
+.title{font-size:16px;margin:6px 0;line-height:1.5}
+.meta{font-size:12px;color:#666}
+a.go{display:inline-block;margin-top:6px;color:#fff;background:#7a3e00;padding:6px 12px;border-radius:6px;text-decoration:none;font-size:14px}
+</style>
+</head>
+<body>
+<header>🚨 عاجل: مقالات عن الإمارات</header>
+<main>
+<button id="notifBtn">تفعيل الإشعارات</button>
+<div class="status" id="status">جاري التحميل...</div>
+<div id="list"></div>
+</main>
+<script>
+const SEEN_KEY = 'uae_urgent_seen';
+let firstLoad = true;
+
+function setStatus(t) { document.getElementById('status').textContent = t; }
+
+function card(a) {
+  const d = document.createElement('div');
+  d.className = 'card';
+  const s = document.createElement('div'); s.className = 'site'; s.textContent = a.site || '';
+  const t = document.createElement('div'); t.className = 'title'; t.textContent = a.title || '';
+  const m = document.createElement('div'); m.className = 'meta';
+  m.textContent = (a.country || '') + (a.matched && a.matched.length ? ' — ' + a.matched.join(', ') : '');
+  const g = document.createElement('a'); g.className = 'go'; g.target = '_blank'; g.rel = 'noopener';
+  g.href = a.link || '#'; g.textContent = 'فتح المقال';
+  d.append(s, t, m, g);
+  return d;
+}
+
+function notify(a) {
+  try {
+    if ('Notification' in window && Notification.permission === 'granted') {
+      new Notification(a.site || 'عاجل', { body: a.title || '' });
+    }
+  } catch (e) {}
+}
+
+async function load() {
+  try {
+    const r = await fetch('news.json?t=' + Date.now(), { cache: 'no-store' });
+    const j = await r.json();
+    const arts = j.articles || [];
+    const seen = new Set(JSON.parse(localStorage.getItem(SEEN_KEY) || '[]'));
+    const fresh = arts.filter(a => !seen.has(a.id));
+    const list = document.getElementById('list');
+    list.innerHTML = '';
+    arts.slice(0, 30).forEach(a => list.appendChild(card(a)));
+    if (!arts.length) list.textContent = 'ما في مقالات بعد.';
+    setStatus('آخر تحديث: ' + (j.updated || '-') + ' — مقالات جديدة: ' + fresh.length);
+    if (!firstLoad) fresh.slice(0, 5).forEach(notify);
+    localStorage.setItem(SEEN_KEY, JSON.stringify(arts.map(a => a.id).slice(0, 600)));
+    firstLoad = false;
+  } catch (e) {
+    setStatus('خطأ: ' + e.name + ' - ' + e.message);
+  }
+}
+
+document.getElementById('notifBtn').addEventListener('click', () => {
+  if (!('Notification' in window)) { setStatus('المتصفح ما بيدعم الإشعارات'); return; }
+  Notification.requestPermission().then(p => {
+    setStatus(p === 'granted' ? 'الإشعارات مفعّلة' : 'ما تم السماح بالإشعارات');
+  }).catch(e => setStatus('خطأ بالإشعارات: ' + e.message));
+});
+
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
