@@ -1,6 +1,93 @@
 {
- "updated": "2026-12-16T07:41:51Z",
+ "updated": "2026-12-16T09:01:39Z",
  "articles": [
+  {
+   "id": "ada16c9e6209",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : Steve Witkoff et Jared Kushner attendus en Biélorussie à l’occasion d’un échange de prisonniers entre Moscou et Kiev",
+   "link": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html",
+   "date": "Wed, 16 Dec 2026 09:57:46 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T08:59:35.812528+00:00"
+  },
+  {
+   "id": "73acb520e4d9",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Juicy goose, pasta, wine: Morocco-born chef’s top Hong Kong restaurants",
+   "link": "https://www.scmp.com/lifestyle/food-drink/article/3378279/juicy-goose-pasta-wine-morocco-born-chefs-top-hong-kong-restaurants",
+   "date": "Wed, 16 Dec 2026 08:15:07 +0000",
+   "matched": [
+    "Dubai",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-16T08:59:44.822387+00:00"
+  },
+  {
+   "id": "213038be806d",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Woowa Brothers to change name to Baemin for customer convenience",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261216/woowa-brothers-to-change-name-to-baemin-for-customer-convenience?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 08:52:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-16T08:59:57.284247+00:00"
+  },
+  {
+   "id": "8f36fc620c16",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE",
+   "link": "https://www.dawn.com/news/2051628/lawmakers-urge-govt-to-issue-clear-policy-statement-on-suspension-of-ubl-operations-in-uae",
+   "date": "Wed, 16 Dec 2026 13:44:05 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-16T09:00:08.370446+00:00"
+  },
+  {
+   "id": "1cb94832d5a0",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "آپ جناح کو کتنا جانتے ہیں؟ کراچی کی منفرد نمائش میں جانیے!",
+   "link": "https://www.humnews.pk/news/1000653/",
+   "date": "Wed, 16 Dec 2026 12:45:13 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T09:00:09.412064+00:00"
+  },
+  {
+   "id": "d7365c4c96f0",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Trinny Woodall, 62, confirms she's 'met someone' after joining a dating app three years on from Charles Saatchi split",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16373187/Trinny-Woodall-62-confirms-shes-met-joining-dating-app-three-years-Charles-Saatchi-split.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 16 Dec 2026 08:31:21 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T09:00:48.416649+00:00"
+  },
+  {
+   "id": "64bd3ef52597",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "These are the 20 best new luxury hotels in the world, from a spectacular French private island to a beachfront in Dubai - plus two high-end hideaways in the UK",
+   "link": "https://www.dailymail.com/travel/article-16370919/best-new-luxury-hotels-2026-uk-france-italy-japan.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 16 Dec 2026 07:04:46 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-16T09:00:48.417023+00:00"
+  },
   {
    "id": "492e03b9bbb4",
    "site": "Le Monde",
