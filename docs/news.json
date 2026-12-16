@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-16T03:44:50Z",
+ "updated": "2026-12-16T04:09:10Z",
  "articles": [
+  {
+   "id": "7ee14b55a0cd",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong to test emergency mobile alerts after response time cut to 15 minutes",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378246/hong-kong-test-15-minute-emergency-mobile-alerts-sai-kung",
+   "date": "Wed, 16 Dec 2026 03:45:03 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T04:07:32.721268+00:00"
+  },
+  {
+   "id": "f1100d64f194",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+   "link": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+   "date": "Tue, 15 Dec 2026 11:32:06 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-16T04:08:09.267764+00:00"
+  },
+  {
+   "id": "8d00df3e680b",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Los 10 mejores cómics de 2026",
+   "link": "https://elpais.com/babelia/2026-12-12/los-10-mejores-comics-de-2026.html",
+   "date": "Sat, 12 Dec 2026 04:30:01 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T04:08:09.268173+00:00"
+  },
+  {
+   "id": "47b2df43169d",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+   "date": "Wed, 16 Dec 2026 01:50:29 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T04:08:20.981059+00:00"
+  },
   {
    "id": "7d307551b305",
    "site": "Sydney Morning Herald",
