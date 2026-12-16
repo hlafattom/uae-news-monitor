@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-16T05:57:10Z",
+ "updated": "2026-12-16T07:41:51Z",
  "articles": [
+  {
+   "id": "492e03b9bbb4",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Au Texas, les pom-pom girls des Cowboys de Dallas bataillent pour leurs droits",
+   "link": "https://www.lemonde.fr/international/article/2026/12/16/au-texas-les-pom-pom-girls-des-cowboys-de-dallas-bataillent-pour-leurs-droits_6822030_3210.html",
+   "date": "Wed, 16 Dec 2026 03:30:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T07:40:03.711958+00:00"
+  },
+  {
+   "id": "b265e7bf22da",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Violences du 17 octobre : les directeurs de la police et de la gendarmerie nationales défendent l’action de leurs troupes",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/16/violences-du-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-nationales-defendent-l-action-de-leurs-troupes_6822127_3224.html",
+   "date": "Wed, 16 Dec 2026 05:00:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T07:40:03.712124+00:00"
+  },
+  {
+   "id": "20dd26216b30",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "5 Hong Kong civil servants forced to retire under new procedures for underperformers",
+   "link": "https://www.scmp.com/news/hong-kong/politics/article/3378274/5-hong-kong-civil-servants-forced-retire-under-new-procedures-underperformers",
+   "date": "Wed, 16 Dec 2026 06:14:24 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T07:40:10.534715+00:00"
+  },
+  {
+   "id": "0f53ff9b21db",
+   "site": "Siasat",
+   "country": "India",
+   "title": "UAE commits USD 11 million to UN funds for Nepal, Colombia relief",
+   "link": "https://www.siasat.com/uae-commits-usd-11-million-to-un-funds-for-nepal-colombia-relief-3602237/",
+   "date": "Wed, 16 Dec 2026 06:30:40 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-16T07:40:13.021249+00:00"
+  },
+  {
+   "id": "44d02652022e",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Gov't mulling integrating its free AI services with US AI agent Pickle: science minister",
+   "link": "https://www.koreatimes.co.kr/business/tech-science/20261216/govt-mulling-integrating-its-free-ai-services-with-us-ai-agent-pickle-science-minister?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 07:37:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-16T07:40:24.854141+00:00"
+  },
+  {
+   "id": "41a8a6a83328",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Lotte-KAIST Design Center opens",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261216/lotte-kaist-design-center-opens?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 07:37:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-16T07:40:24.854515+00:00"
+  },
+  {
+   "id": "159bb0f7fa74",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پیوٹن کا خطاب، شی جن پنگ کی مہمان نوازی اور مودی کے 'چرچے'، جی 20 میں کیا کچھ ہوا؟",
+   "link": "https://www.humnews.pk/news/1000666/",
+   "date": "Wed, 16 Dec 2026 11:17:11 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T07:40:31.632297+00:00"
+  },
+  {
+   "id": "cf46ec15f081",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "’میں نے سوچ لیا تھا آج گھر واپس جانا ممکن نہیں‘، اے پی ایس پشاور سانحے میں زندہ بچ جانے والے طالب علم کی آپ بیتی",
+   "link": "https://www.humnews.pk/news/1000670/",
+   "date": "Wed, 16 Dec 2026 12:37:29 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T07:40:31.632620+00:00"
+  },
+  {
+   "id": "ed872f570944",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Sane'den Galatasaray'ı şaşırtan karar: Biletleri iptal etti",
+   "link": "https://www.sozcu.com.tr/saneden-galatasarayi-sasirtan-karar-biletleri-iptal-etti-p390024",
+   "date": "Wed, 16 Dec 2026 09:07:43 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-16T07:40:52.174961+00:00"
+  },
   {
    "id": "ab7db4ca39c7",
    "site": "Le Monde",
