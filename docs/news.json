@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T11:24:38Z",
+ "updated": "2026-12-16T11:51:58Z",
  "articles": [
+  {
+   "id": "a8a7722b84d0",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "„Ich konnte nicht mehr schlafen“ - Stalking! Internet-Star litt unter Panikattacken",
+   "link": "https://www.bild.de/unterhaltung/bildgg/mrs-bella-stalking-albtraum-influencerin-hatte-panikattacken-6b210e7af68742fe093efeba",
+   "date": "Wed, 16 Dec 2026 12:31:33 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:49:55.680509+00:00"
+  },
+  {
+   "id": "25fe72209afe",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Indian expat nurse, teen daughter found dead at home in Oman",
+   "link": "https://www.siasat.com/indian-expat-nurse-teen-daughter-found-dead-at-home-in-oman-3602530/",
+   "date": "Wed, 16 Dec 2026 11:40:47 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-16T11:50:04.486785+00:00"
+  },
+  {
+   "id": "38bc4196f356",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Minéraux critiques : L’IMIS propose une doctrine pour faire du Maroc un pays « connecteur »",
+   "link": "https://www.lavieeco.com/affaires/secteurs/mineraux-critiques-limis-propose-une-doctrine-pour-faire-du-maroc-un-pays-connecteur/",
+   "date": "Wed, 16 Dec 2026 11:23:36 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:50:26.217392+00:00"
+  },
   {
    "id": "943ad0bce169",
    "site": "Sydney Morning Herald",
