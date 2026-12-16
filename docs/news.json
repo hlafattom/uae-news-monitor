@@ -1,6 +1,247 @@
 {
- "updated": "2026-12-16T11:51:58Z",
+ "updated": "2026-12-16T19:26:53Z",
  "articles": [
+  {
+   "id": "016ed6faec09",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
+   "date": "Wed, 16 Dec 2026 17:00:07 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:15.869006+00:00"
+  },
+  {
+   "id": "968cdcf88525",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/16/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-souhaite-une-entree-en-vigueur-le-1er-avril_6822251_4408996.html",
+   "date": "Wed, 16 Dec 2026 18:35:55 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:15.869335+00:00"
+  },
+  {
+   "id": "84b7421672c4",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+   "date": "Wed, 16 Dec 2026 18:19:26 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:15.869556+00:00"
+  },
+  {
+   "id": "863aac2a25c9",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "HKU ordered to give clear account over degree recognition row in mainland China",
+   "link": "https://www.scmp.com/news/hong-kong/education/article/3378357/hku-ordered-give-clear-account-over-degree-recognition-row-mainland-china",
+   "date": "Wed, 16 Dec 2026 13:09:52 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:21.246097+00:00"
+  },
+  {
+   "id": "e33f043a082e",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
+   "date": "Wed, 16 Dec 2026 12:02:35 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T19:24:21.246388+00:00"
+  },
+  {
+   "id": "27568f237ce2",
+   "site": "Siasat",
+   "country": "India",
+   "title": "ACB catches Narayanpet mines official taking Rs 2.5L bribe",
+   "link": "https://www.siasat.com/acb-catches-narayanpet-mines-official-taking-rs-2-5l-bribe-3602720/",
+   "date": "Wed, 16 Dec 2026 16:23:29 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:22.189542+00:00"
+  },
+  {
+   "id": "127852d421e9",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+   "link": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 19:17:02 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-16T19:24:32.951896+00:00"
+  },
+  {
+   "id": "78eff0eafd41",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Asiana Airlines ends 38-yr journey with final flight",
+   "link": "https://www.koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-yr-journey-with-final-flight?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 19:17:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:32.952476+00:00"
+  },
+  {
+   "id": "1aa9fa3b5306",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Casablanca : inauguration d’un réservoir d’eau potable de 70.000 m³ à Hay Hassani",
+   "link": "https://www.lavieeco.com/au-royaume/casablanca-inauguration-dun-reservoir-deau-potable-de-70-000-m%c2%b3-a-hay-hassani/",
+   "date": "Wed, 16 Dec 2026 16:25:58 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:36.350390+00:00"
+  },
+  {
+   "id": "dd3962b5fd71",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
+   "link": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
+   "date": "Thu, 17 Dec 2026 00:19:09 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:39.164262+00:00"
+  },
+  {
+   "id": "a7cdad08cbb1",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "PM Shehbaz has formed high-level committee on devolution of ministries, Senate panel told",
+   "link": "https://www.dawn.com/news/2051650/pm-shehbaz-has-formed-high-level-committee-on-devolution-of-ministries-senate-panel-told",
+   "date": "Wed, 16 Dec 2026 18:12:38 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:24:39.168391+00:00"
+  },
+  {
+   "id": "e7070509f444",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "23 سال تک ضمیر کی خلش نے چین سے جینے نہ دیا، کراچی میں خاتون کے قتل کا ملزم تھانے پہنچ گیا",
+   "link": "https://www.humnews.pk/news/1000703/",
+   "date": "Wed, 16 Dec 2026 23:42:19 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T19:24:40.078003+00:00"
+  },
+  {
+   "id": "a49e90d0fbbb",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "اسرائیل میں نئی حکومت کے خلاف مظاہرے، وزیراعظم آئزنکوٹ کا کریک ڈاؤن کا اعلان",
+   "link": "https://www.humnews.pk/news/1000686/",
+   "date": "Wed, 16 Dec 2026 18:51:02 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T19:24:40.080192+00:00"
+  },
+  {
+   "id": "ffebee48082b",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "María Bernardeau, actriz: \"Ver cómo mi hermano se posiciona políticamente me impulsa a hacerlo también\"",
+   "link": "https://www.elmundo.es/papel/cultura/2026/12/15/6b20f693e9cf4ac4718b45a7.html",
+   "date": "Tue, 15 Dec 2026 23:18:55 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:25:32.797249+00:00"
+  },
+  {
+   "id": "6e57f4730964",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Justin Trudeau opens up about falling in love with Katy Perry for the first time and reveals they met following 10 days of texting after a friend set them up",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16373757/Justin-Trudeau-opens-falling-love-Katy-Perry-time-reveals-met-following-10-days-texting-friend-set-up.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Wed, 16 Dec 2026 18:55:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:26:02.545948+00:00"
+  },
+  {
+   "id": "8554deb900c6",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Oprah Winfrey 'spoke very beautifully' as she eulogized best friend Gayle King's late son-in-law Virgil",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16374705/oprah-winfrey-gayle-king-virgil.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Wed, 16 Dec 2026 18:23:17 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:26:02.546099+00:00"
+  },
+  {
+   "id": "64f889bf2797",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Jordon Hudson appears to take brutal swipe at ex-boyfriend Bill Belichick... months after age-gap relationship secretly ended",
+   "link": "https://www.dailymail.com/sport/college-football/article-16374001/jordon-hudson-bill-belichick-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Wed, 16 Dec 2026 15:25:46 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:26:02.546999+00:00"
+  },
+  {
+   "id": "972737ab4bac",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Justin Trudeau opens up about falling in love with Katy Perry for the first time and reveals they met following 10 days of texting after a friend set them up",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16373757/Justin-Trudeau-opens-falling-love-Katy-Perry-time-reveals-met-following-10-days-texting-friend-set-up.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 16 Dec 2026 18:55:03 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:26:03.912447+00:00"
+  },
+  {
+   "id": "36d1878a2473",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Outrage as it emerges Andy Burnham met with Manchester City chairman Khaldoon Al Mubarak this week",
+   "link": "https://www.dailymail.com/news/article-16374887/Andy-Burnham-held-undisclosed-meeting-Manchester-City-chairman-week-G20.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 16 Dec 2026 17:58:19 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-16T19:26:03.912681+00:00"
+  },
+  {
+   "id": "2820cd05f36c",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
+   "date": "Wed, 16 Dec 2026 12:00:38 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T19:26:04.268821+00:00"
+  },
   {
    "id": "a8a7722b84d0",
    "site": "Bild",
