@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-15T23:11:40Z",
+ "updated": "2026-12-16T03:44:50Z",
  "articles": [
+  {
+   "id": "7d307551b305",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Cummins ruled out of Adelaide Test, Kiwis lose pace ace for series",
+   "link": "https://www.smh.com.au/sport/cricket/pat-cummins-ruled-out-of-adelaide-test-20261216-p61mtw.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 16 Dec 2026 14:08:06 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T03:42:51.034525+00:00"
+  },
+  {
+   "id": "50f3392647dc",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "link": "https://www.smh.com.au/world/oceania/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster-20261216-p61myb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 16 Dec 2026 13:23:21 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T03:42:51.034694+00:00"
+  },
+  {
+   "id": "599a59b6fbf5",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Vapiano team opens Ascot restaurant – and it’s definitely not a Vapiano",
+   "link": "https://www.smh.com.au/goodfood/brisbane-eating-out/vapiano-team-opens-ascot-restaurant-and-it-s-definitely-not-a-vapiano-20261216-p61hop.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 16 Dec 2026 12:48:00 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T03:42:51.034798+00:00"
+  },
+  {
+   "id": "3b4ed34a04e2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html",
+   "date": "Tue, 15 Dec 2026 22:55:25 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T03:42:55.505249+00:00"
+  },
+  {
+   "id": "b3fb664d0cff",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
+   "link": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
+   "date": "Tue, 15 Dec 2026 21:40:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T03:42:55.505303+00:00"
+  },
+  {
+   "id": "ce68cea18a82",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
+   "link": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
+   "date": "Wed, 16 Dec 2026 01:48:05 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T03:43:02.103844+00:00"
+  },
+  {
+   "id": "31c56b2ce71b",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "'X The League' creator bets on social media for new K-brand marketplace",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261216/x-the-league-creator-bets-on-social-media-for-new-k-brand-marketplace?utm_source=rss",
+   "date": "Wed, 16 Dec 2026 03:42:04 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T03:43:16.966938+00:00"
+  },
+  {
+   "id": "aea16eafff52",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘A long time coming’: 29 manslaughter charges laid 16 years after New Zealand Pike River mine disaster",
+   "link": "https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
+   "date": "Wed, 16 Dec 2026 03:14:35 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T03:44:02.196597+00:00"
+  },
+  {
+   "id": "2c0d6b3d2f4a",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
+   "link": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
+   "date": "Tue, 15 Dec 2026 21:58:42 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T03:44:04.323083+00:00"
+  },
   {
    "id": "6ce7bc2f70be",
    "site": "Le Monde",
