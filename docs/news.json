@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-16T09:01:39Z",
+ "updated": "2026-12-16T11:24:38Z",
  "articles": [
+  {
+   "id": "943ad0bce169",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Cummins ruled out of Adelaide Test",
+   "link": "https://www.smh.com.au/national/cummins-ruled-out-of-adelaide-test-20261216-p61n3q.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 16 Dec 2026 21:04:40 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-16T11:22:32.708899+00:00"
+  },
+  {
+   "id": "7b2b58cb9036",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n’a pas décidé si elle défilera",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/16/manifestation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-entre-la-place-de-la-republique-et-de-la-nation_6822171_3224.html",
+   "date": "Wed, 16 Dec 2026 10:15:24 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:22:38.402740+00:00"
+  },
+  {
+   "id": "b2a0a9f7edcc",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Fregatte F126: Damen-Werft verklagt Bund auf knapp 2,3 Milliarden Euro",
+   "link": "https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro-a-a1b3deb0-1539-4918-bc3b-09acc96d623f#ref=rss",
+   "date": "Wed, 16 Dec 2026 11:29:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:22:42.599787+00:00"
+  },
+  {
+   "id": "dea3e0c63d27",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong, mainland China and Australia seize 100m illicit cigarettes in huge bust",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378342/hong-kong-mainland-china-and-australia-seize-100m-illicit-cigarettes-huge-bust",
+   "date": "Wed, 16 Dec 2026 11:20:45 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:22:46.003662+00:00"
+  },
+  {
+   "id": "d5a30e5f433d",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Shah Rukh Khan to light up Burj Khalifa with King’s Arabic song",
+   "link": "https://www.siasat.com/shah-rukh-khan-to-light-up-burj-khalifa-with-kings-arabic-song-3602440/",
+   "date": "Wed, 16 Dec 2026 09:11:08 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-16T11:22:47.033918+00:00"
+  },
+  {
+   "id": "812c27a9febe",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Economic Coordination Committee approves grants worth Rs93bn for housing, security-related expenses",
+   "link": "https://www.dawn.com/news/2051647/economic-coordination-committee-approves-grants-worth-rs93bn-for-housing-security-related-expenses",
+   "date": "Wed, 16 Dec 2026 16:05:47 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:23:10.742473+00:00"
+  },
+  {
+   "id": "661b2a4f985e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "انگلی، ہاتھ یا بازو جتنا؟ دنیا کا سب سے بڑا بچھو کتنا لمبا نکلا؟",
+   "link": "https://www.humnews.pk/news/1000677/",
+   "date": "Wed, 16 Dec 2026 14:51:05 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-16T11:23:13.368114+00:00"
+  },
+  {
+   "id": "81dcf267c780",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The 50 best TV shows of 2026: No 4 – Small Prophets",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
+   "date": "Wed, 16 Dec 2026 10:00:34 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:23:49.095122+00:00"
+  },
+  {
+   "id": "b73bb8527713",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
+   "link": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
+   "date": "Wed, 16 Dec 2026 09:00:33 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-16T11:23:49.095224+00:00"
+  },
   {
    "id": "ada16c9e6209",
    "site": "Le Monde",
