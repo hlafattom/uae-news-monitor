@@ -1,6 +1,211 @@
 {
- "updated": "2026-12-17T09:52:25Z",
+ "updated": "2026-12-17T14:24:12Z",
  "articles": [
+  {
+   "id": "a398fd7f3bcd",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour des excès de nitrates",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
+   "date": "Thu, 17 Dec 2026 14:13:17 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:20.474493+00:00"
+  },
+  {
+   "id": "0b1dd59ff855",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+   "date": "Thu, 17 Dec 2026 12:00:03 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:20.474593+00:00"
+  },
+  {
+   "id": "84fd816e011c",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028",
+   "link": "https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html",
+   "date": "Thu, 17 Dec 2026 06:00:05 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:20.474769+00:00"
+  },
+  {
+   "id": "d5b1077f5f89",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Inflation in Europa: Zentralbank EZB hebt Leitzins auf 2,75 Prozent an",
+   "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-zentralbank-ezb-hebt-leitzins-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss",
+   "date": "Thu, 17 Dec 2026 14:21:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:24.742452+00:00"
+  },
+  {
+   "id": "0c1be53288f3",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "AfD in Sachsen-Anhalt: Wie die neue Regierung Umwelt- und Klimaschutz angreift",
+   "link": "https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-wie-die-neue-regierung-umwelt-und-klimaschutz-angreift-a-6fada590-c4f0-46a8-9a62-68abc6b73b3d#ref=rss",
+   "date": "Thu, 17 Dec 2026 13:23:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:24.742643+00:00"
+  },
+  {
+   "id": "5e971be42bef",
+   "site": "Siasat",
+   "country": "India",
+   "title": "11 Indian expats win Rs 6.26L each in Big Ticket’s weekly draw",
+   "link": "https://www.siasat.com/11-indian-expats-win-rs-6-26l-each-in-big-tickets-weekly-draw-3603115/",
+   "date": "Thu, 17 Dec 2026 10:55:18 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-17T14:22:29.708082+00:00"
+  },
+  {
+   "id": "8a02e2d182c6",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Dubai Duty Free draw tickets at 25 pc off for 24 hours on Dec 20",
+   "link": "https://www.siasat.com/dubai-duty-free-draw-tickets-at-25-pc-off-for-24-hours-on-dec-20-3603090/",
+   "date": "Thu, 17 Dec 2026 10:28:23 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-17T14:22:29.708227+00:00"
+  },
+  {
+   "id": "36cff6c42f98",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Info en images. Souss-Massa : La recherche scientifique au service de la sécurité hydrique",
+   "link": "https://www.lavieeco.com/videos/info-en-images-souss-massa-la-recherche-scientifique-au-service-de-la-securite-hydrique/",
+   "date": "Thu, 17 Dec 2026 11:27:49 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:49.438116+00:00"
+  },
+  {
+   "id": "91e279dae0a2",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "La CMR et Barid Cash rapprochent l’attestation de pension des retraités",
+   "link": "https://www.lavieeco.com/comese/la-cmr-et-barid-cash-rapprochent-lattestation-de-pension-des-retraites/",
+   "date": "Thu, 17 Dec 2026 10:53:43 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:22:49.438215+00:00"
+  },
+  {
+   "id": "2b3b1b0d67f9",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Shahrez Khan: The man who trains for races he can't reach",
+   "link": "https://www.dawn.com/news/2051825/shahrez-khan-the-man-who-trains-for-races-he-cant-reach",
+   "date": "Thu, 17 Dec 2026 09:47:02 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T14:22:52.744301+00:00"
+  },
+  {
+   "id": "aed79c5c0ab8",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "روزگار کی تلاش: 3 سال میں 18 لاکھ پاکستانی خلیجی ممالک کے لیے رجسٹرڈ، کون سا ملک سرِفہرست رہا؟",
+   "link": "https://www.humnews.pk/news/1000722/",
+   "date": "Thu, 17 Dec 2026 17:59:13 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-17T14:22:53.817542+00:00"
+  },
+  {
+   "id": "fa57f9cc3690",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ٹرمپ نے ایپسٹین فائلز کا بل ویٹو کر دیا، کانگریس فیصلہ مسترد کرنے کیلیے متحرک",
+   "link": "https://www.humnews.pk/news/1000732/",
+   "date": "Thu, 17 Dec 2026 19:19:30 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-17T14:22:53.817822+00:00"
+  },
+  {
+   "id": "8a8bcc997ffe",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "مسلسل اتار چڑھاؤ کے بعد سونے کی قیمتوں میں استحکام، فی تولہ قیمت کتنی ہو گئی؟",
+   "link": "https://www.humnews.pk/news/1000720/",
+   "date": "Thu, 17 Dec 2026 15:22:28 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-17T14:22:53.818856+00:00"
+  },
+  {
+   "id": "30d5ecea6098",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The 'new money' hotspot of Knutsford: £125m Dubai-backed hotel where WAGS, influencers and The Rooneys are flocking",
+   "link": "https://www.dailymail.com/lifestyle/article-16376531/Cheshire-luxury-hotel-Gordon-Ramsay-Rooneys-WAGS.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 17 Dec 2026 12:54:49 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-17T14:23:25.104315+00:00"
+  },
+  {
+   "id": "454216e6500b",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The gift that changed me: the 2-metre pole that showed my boyfriend cared",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/17/the-gift-that-changed-me-the-2-metre-pole-that-showed-my-boyfriend-cared",
+   "date": "Thu, 17 Dec 2026 12:22:27 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:23:25.508147+00:00"
+  },
+  {
+   "id": "9749fbe7040f",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
+   "link": "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition",
+   "date": "Thu, 17 Dec 2026 07:34:33 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:23:27.646369+00:00"
+  },
+  {
+   "id": "a12a5ff3e15e",
+   "site": "Business Insider",
+   "country": "USA",
+   "title": "My kids weren't interested in reading, so I started paying them to finish books. Now they read for pleasure.",
+   "link": "https://www.businessinsider.com/paying-kids-to-read-books-develop-love-reading-2026-12",
+   "date": "2026-12-17T13:57:01Z",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T14:23:28.193171+00:00"
+  },
   {
    "id": "eb3deacf93a0",
    "site": "Le Monde",
