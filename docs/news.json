@@ -1,6 +1,131 @@
 {
- "updated": "2026-12-17T19:14:44Z",
+ "updated": "2026-12-17T22:52:41Z",
  "articles": [
+  {
+   "id": "4d05da5b6727",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "L’ex-sénateur Stéphane Le Rudulier renvoyé devant le tribunal correctionnel pour violences",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/17/l-ex-senateur-stephane-le-rudulier-renvoye-devant-le-tribunal-correctionnel-pour-violences_6822603_823448.html",
+   "date": "Thu, 17 Dec 2026 18:37:28 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:50:39.602973+00:00"
+  },
+  {
+   "id": "584b995e2bb7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
+   "link": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html",
+   "date": "Thu, 17 Dec 2026 23:01:38 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:50:39.603139+00:00"
+  },
+  {
+   "id": "a4c29fb29a1e",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "De la condamnation de Mounim Sabhi à l’affaire Pormanove, les premiers pas du « bannissement numérique »",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/de-la-condamnation-de-mounim-sabhi-a-l-affaire-pormanove-les-premiers-pas-du-bannissement-numerique_6822568_4408996.html",
+   "date": "Thu, 17 Dec 2026 16:34:20 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:50:39.603259+00:00"
+  },
+  {
+   "id": "9807ba0f80ad",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Is Asia heading for an AI-induced financial crisis in 2027?",
+   "link": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
+   "date": "Thu, 17 Dec 2026 21:30:09 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T22:50:49.183218+00:00"
+  },
+  {
+   "id": "d9a84451acc5",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Migrant mother reclaims confidence to dream, believe",
+   "link": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/migrant-mother-reclaims-confidence-to-dream-believe?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 22:42:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:51:04.675418+00:00"
+  },
+  {
+   "id": "4f604323f7a0",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "How pageants redefine Filipino migrant lives in Korea",
+   "link": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/how-pageants-redefine-filipino-migrant-lives-in-korea?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 22:42:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:51:04.675638+00:00"
+  },
+  {
+   "id": "960c69fe071f",
+   "site": "Somali Guardian",
+   "country": "Somalia",
+   "title": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
+   "link": "https://www.somaliguardian.com/news/somalia-news/uae-envoy-presents-credentials-somaliland-somalia-condemnation/",
+   "date": "Thu, 17 Dec 2026 19:56:44 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-17T22:51:37.521852+00:00"
+  },
+  {
+   "id": "a232a462d746",
+   "site": "Somali Guardian",
+   "country": "Somalia",
+   "title": "Comment on Somalia orders UAE ambassador to leave within 72 hours, recalls own envoy by UAE envoy presents credentials in Somaliland, sparking Somalia condemnation | Somali Guardian",
+   "link": "https://www.somaliguardian.com/news/somalia-news/somalia-orders-uae-ambassador-leave-72-hours-recalls-envoy/#comment-12153",
+   "date": "Thu, 17 Dec 2026 20:00:15 +0000",
+   "matched": [
+    "UAE",
+    "Emirati",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-17T22:51:37.836194+00:00"
+  },
+  {
+   "id": "4843a3a51421",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Justin Trudeau habla por primera vez sobre cómo conoció a Katy Perry: un amigo en común, 10 días de mensajes y una cita en Montreal",
+   "link": "https://elpais.com/gente/2026-12-17/justin-trudeau-habla-por-primera-vez-sobre-como-conocio-a-katy-perry-un-amigo-en-comun-10-dias-de-mensajes-y-una-cita-en-montreal.html",
+   "date": "Thu, 17 Dec 2026 04:30:00 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:51:40.187057+00:00"
+  },
+  {
+   "id": "2ef78c2976d3",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "More people leaving US than arriving in reversal of historical immigration trend",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
+   "date": "Thu, 17 Dec 2026 19:19:09 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T22:51:54.239208+00:00"
+  },
   {
    "id": "059cce06810b",
    "site": "Sydney Morning Herald",
