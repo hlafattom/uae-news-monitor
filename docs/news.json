@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-17T07:07:17Z",
+ "updated": "2026-12-17T09:52:25Z",
  "articles": [
+  {
+   "id": "eb3deacf93a0",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Savez-vous ce qui émet un peu ou beaucoup de CO₂ : prendre l’avion, manger de la viande ou utiliser un sèche-linge pendant un an ?",
+   "link": "https://www.lemonde.fr/les-decodeurs/article/2025/02/17/savez-vous-ce-qui-emet-un-peu-ou-beaucoup-de-co-prendre-l-avion-manger-de-la-viande-ou-utiliser-un-seche-linge-pendant-un-an_6145983_4355771.html",
+   "date": "Mon, 17 Feb 2025 10:10:11 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T09:50:35.925419+00:00"
+  },
+  {
+   "id": "3986b3071f17",
+   "site": "Siasat",
+   "country": "India",
+   "title": "72 million pushed below poverty line in Pakistan in 7 years",
+   "link": "https://www.siasat.com/72-million-pushed-below-poverty-line-in-pakistan-in-7-years-3602931/",
+   "date": "Thu, 17 Dec 2026 08:21:47 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T09:50:44.257615+00:00"
+  },
+  {
+   "id": "8f56e04f0df9",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Marine Corps stage regular live-fire drills across western border islands",
+   "link": "https://www.koreatimes.co.kr/southkorea/defense/20261217/marine-corps-stage-regular-live-fire-drills-across-western-border-islands?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 09:47:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-17T09:50:57.235258+00:00"
+  },
+  {
+   "id": "cf0aba3de77d",
+   "site": "Associated Press of Pakistan",
+   "country": "Pakistan",
+   "title": "LSMI output posts 1.06% growth in four months of FY2026.27",
+   "link": "https://www.app.com.pk/national/lsmi-output-posts-1-06-growth-in-four-months-of-fy2026-27/",
+   "date": "Thu, 17 Dec 2026 08:31:12 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T09:51:04.376421+00:00"
+  },
+  {
+   "id": "ac402ea3bf4a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "UAE introduces 10-day matrimonial leave for federal govt employees",
+   "link": "https://www.dawn.com/news/2051857/uae-introduces-10-day-matrimonial-leave-for-federal-govt-employees",
+   "date": "Thu, 17 Dec 2026 14:34:03 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-17T09:51:06.635172+00:00"
+  },
+  {
+   "id": "81f67f120742",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پاکستان میں گیس اور تیل کے بڑے ذخائر دریافت",
+   "link": "https://www.humnews.pk/news/1000715/",
+   "date": "Thu, 17 Dec 2026 13:04:28 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-17T09:51:07.709029+00:00"
+  },
+  {
+   "id": "1e6e3e9d5076",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+   "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+   "date": "Thu, 17 Dec 2026 08:55:55 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T09:51:39.515826+00:00"
+  },
   {
    "id": "c370efc19f3d",
    "site": "Sydney Morning Herald",
