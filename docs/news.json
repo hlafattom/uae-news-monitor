@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T04:36:57Z",
+ "updated": "2026-12-17T07:07:17Z",
  "articles": [
+  {
+   "id": "c370efc19f3d",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Starc sets the tone with fast wicket",
+   "link": "https://www.smh.com.au/national/starc-sets-the-tone-with-fast-wicket-20261217-p61ne8.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Thu, 17 Dec 2026 17:19:24 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T07:04:46.401666+00:00"
+  },
+  {
+   "id": "89e95c4e9235",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Umpire struck during Australia's celebrations",
+   "link": "https://www.smh.com.au/national/umpire-struck-during-australias-celebrations-20261217-p61nd2.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Thu, 17 Dec 2026 17:19:18 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T07:04:46.401712+00:00"
+  },
+  {
+   "id": "c54de201df6c",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Ishan Kishan lauds Mohammed Siraj’s work ethic",
+   "link": "https://www.siasat.com/ishan-kishan-lauds-mohammed-sirajs-work-ethic-3602820/",
+   "date": "Thu, 17 Dec 2026 05:18:10 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T07:05:06.800567+00:00"
+  },
+  {
+   "id": "6288f958e721",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "MC Mong announces marriage: 'She gave me strength during difficult times'",
+   "link": "https://www.koreatimes.co.kr/entertainment/20261217/mc-mong-announces-marriage-she-gave-me-strength-during-difficult-times?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 06:57:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T07:05:22.204312+00:00"
+  },
+  {
+   "id": "81477971d587",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
+   "link": "https://www.dawn.com/news/2051844/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026",
+   "date": "Thu, 17 Dec 2026 11:45:06 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T07:05:29.255877+00:00"
+  },
+  {
+   "id": "59281f6840b6",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Jansen, Marsh pullouts suggest IPL’s attraction may be waning",
+   "link": "https://www.dawn.com/news/2051780/jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning",
+   "date": "Thu, 17 Dec 2026 10:16:29 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-17T07:05:29.256271+00:00"
+  },
+  {
+   "id": "4af3206d3632",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکی سینیٹ نے 2042 تک چینی گاڑیوں پر پابندی کا بل منظور کر لیا",
+   "link": "https://www.humnews.pk/news/1000708/",
+   "date": "Thu, 17 Dec 2026 10:08:49 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-17T07:05:30.044109+00:00"
+  },
+  {
+   "id": "f9a66f1a4b7c",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "وفاقی تعلیمی اداروں میں موسم سرما کی تعطیلات کا اعلان",
+   "link": "https://www.humnews.pk/news/1000709/",
+   "date": "Thu, 17 Dec 2026 10:33:08 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-17T07:05:30.044300+00:00"
+  },
+  {
+   "id": "0768808c0532",
+   "site": "Gazeta Wyborcza",
+   "country": "Poland",
+   "title": "Neurotycy lubią horrory. Co filmy mówią o naszej osobowości",
+   "link": "https://wyborcza.pl/7,75400,33179560,dlaczego-neurotycy-lubia-horrory-co-filmy-mowia-o-naszej-osobowosci.html",
+   "date": "Thu, 17 Dec 2026 05:01:00 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T07:05:36.444956+00:00"
+  },
   {
    "id": "58217b9f6128",
    "site": "Le Monde",
