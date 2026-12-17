@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-16T19:26:53Z",
+ "updated": "2026-12-17T01:01:39Z",
  "articles": [
+  {
+   "id": "edc0bc7b7b69",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Double meurtre en Seine-et-Marne : un homme, fils et frère des victimes, mis en examen et écroué",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/17/double-meurtre-en-seine-et-marne-un-homme-fils-et-frere-des-victimes-mis-en-examen-et-ecroue_6822285_3224.html",
+   "date": "Thu, 17 Dec 2026 00:25:44 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T00:59:48.343554+00:00"
+  },
+  {
+   "id": "372d151ded07",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
+   "date": "Wed, 16 Dec 2026 23:02:47 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T00:59:48.343610+00:00"
+  },
+  {
+   "id": "8bc6ef17e81a",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Asiana Airlines ends 38-year journey with final flight",
+   "link": "https://www.koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-year-journey-with-final-flight?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 00:57:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T01:00:06.790458+00:00"
+  },
+  {
+   "id": "509601f67c6e",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "IA, monnaies numériques, géopolitique : Les nouveaux défis des régulateurs arabes",
+   "link": "https://www.lavieeco.com/au-royaume/ia-monnaies-numeriques-geopolitique-les-nouveaux-defis-des-regulateurs-arabes/",
+   "date": "Wed, 16 Dec 2026 20:46:55 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T01:00:09.832778+00:00"
+  },
+  {
+   "id": "224515a5f46e",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Météo : Des chutes de neige attendues dans quatre provinces",
+   "link": "https://www.lavieeco.com/influences/climat/meteo-des-chutes-de-neige-attendues-dans-quatre-provinces/",
+   "date": "Wed, 16 Dec 2026 19:46:33 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T01:00:09.832880+00:00"
+  },
+  {
+   "id": "f839c3fcfb64",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "El rey Juan Carlos envía su propio christmas desde Abu Dabi",
+   "link": "https://www.lavanguardia.com/gente/20261216/11710284/rey-juan-carlos-envia-propio-christmas-abu-dabi.html",
+   "date": "16 Dec 2026 17:30:23 +0100",
+   "matched": [
+    "Abu Dabi"
+   ],
+   "found": "2026-12-17T01:00:35.789902+00:00"
+  },
+  {
+   "id": "342492ee21ad",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
+   "link": "https://www.sozcu.com.tr/zelenskiy-den-putin-e-rest-turkiye-yi-isaret-etti-p390255",
+   "date": "Thu, 17 Dec 2026 00:48:36 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2026-12-17T01:00:40.498542+00:00"
+  },
+  {
+   "id": "edf6549150f4",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Revealed: The Nature inFocus Photography Awards winners",
+   "link": "https://www.dailymail.com/news/article-16375215/The-Nature-inFocus-Photography-Awards-winners.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 16 Dec 2026 21:22:47 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T01:00:50.935638+00:00"
+  },
+  {
+   "id": "e0d70c6a8029",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "At half off, this spendy ‘microcurrent’ skin toner is finally more obtainable",
+   "link": "https://www.theguardian.com/thefilter-us/2026/dec/16/foreo-bear-2-skincare-deal-sale",
+   "date": "Wed, 16 Dec 2026 22:15:55 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T01:00:51.300390+00:00"
+  },
   {
    "id": "016ed6faec09",
    "site": "Le Monde",
