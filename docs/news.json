@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-17T01:01:39Z",
+ "updated": "2026-12-17T04:36:57Z",
  "articles": [
+  {
+   "id": "58217b9f6128",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
+   "date": "Wed, 16 Dec 2026 21:45:30 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:35:01.914965+00:00"
+  },
+  {
+   "id": "3c02bd242df6",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html",
+   "date": "Wed, 16 Dec 2026 20:30:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:35:01.915019+00:00"
+  },
+  {
+   "id": "58bc5ea4fd9b",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "New Zealand mayor apologises for threat to kill journalist over ‘useful idiot’ jibe",
+   "link": "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
+   "date": "Thu, 17 Dec 2026 02:41:35 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T04:35:09.679646+00:00"
+  },
+  {
+   "id": "703d905622ff",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea orders fresh review after bureaucracy delays child benefits for multicultural family",
+   "link": "https://www.koreatimes.co.kr/southkorea/society/20261217/korea-orders-fresh-review-after-bureaucracy-delays-child-benefits-for-multicultural-family?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:35:23.111748+00:00"
+  },
+  {
+   "id": "2ef38a596345",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "With time running out, UN fails to agree on successor to Guterres for 11th time",
+   "link": "https://www.koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:35:23.111875+00:00"
+  },
+  {
+   "id": "eae3e10fb727",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "FRIDAY, Dec. 18, 2026",
+   "link": "https://www.koreatimes.co.kr/opinion/todayinhistory/20261217/friday-dec-18-2026?utm_source=rss",
+   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-17T04:35:23.112766+00:00"
+  },
+  {
+   "id": "c1885d79e4b8",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "IMF says no talks with govt on new provinces",
+   "link": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+   "date": "Thu, 17 Dec 2026 07:42:48 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-17T04:35:28.234811+00:00"
+  },
+  {
+   "id": "c818cf1a8c2f",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Water treaties under siege",
+   "link": "https://www.dawn.com/news/2051766/water-treaties-under-siege",
+   "date": "Thu, 17 Dec 2026 09:08:39 +0500",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-17T04:35:28.237888+00:00"
+  },
+  {
+   "id": "91d29fa77f9b",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+   "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+   "date": "Wed, 16 Dec 2026 15:43:02 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-17T04:35:53.193234+00:00"
+  },
+  {
+   "id": "b8479a5d5199",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Dream Caribbean vacation turns to nightmare as American wife is found face down in beautiful blue lagoon… as husband accuses Club Med boat crew",
+   "link": "https://www.dailymail.com/news/article-16374753/caribbean-tourist-drowns-fears-rough-seas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 17 Dec 2026 01:59:21 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:36:03.656249+00:00"
+  },
+  {
+   "id": "c679d648c2d5",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Which of these women do you think has aged the best? One friend has had a tummy tuck, a facelift and is on fat jabs, while the other has let nature take its course. Now they reveal their beauty secrets",
+   "link": "https://www.dailymail.com/lifestyle/beauty/article-16375269/women-aged-best-tummy-facelift-nature-beauty.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 17 Dec 2026 01:00:56 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:36:07.149020+00:00"
+  },
+  {
+   "id": "90611802925f",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "House approves short-term extension of powerful surveillance law",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
+   "date": "Thu, 17 Dec 2026 03:39:25 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-17T04:36:07.547461+00:00"
+  },
   {
    "id": "edc0bc7b7b69",
    "site": "Le Monde",
