@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T19:20:39Z",
+ "updated": "2026-12-18T23:01:31Z",
  "articles": [
+  {
+   "id": "de6d76c6e051",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
+   "date": "Fri, 18 Dec 2026 21:48:24 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T22:59:08.160499+00:00"
+  },
+  {
+   "id": "98474bb66caf",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "P&G Korea pivots to bet on people in AI era",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261219/pg-korea-pivots-to-bet-on-people-in-ai-era?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 22:57:02 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-18T22:59:35.736427+00:00"
+  },
+  {
+   "id": "80a0330d459e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+   "link": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+   "date": "Fri, 18 Dec 2026 21:35:27 GMT",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-18T23:00:42.415820+00:00"
+  },
   {
    "id": "3c60b58616a1",
    "site": "Sydney Morning Herald",
