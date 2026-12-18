@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-17T22:52:41Z",
+ "updated": "2026-12-18T01:59:28Z",
  "articles": [
+  {
+   "id": "7824ea95264d",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Adelaide Test day two LIVE updates: Steve Smith takes all-time classic catch as Neser claims ascendancy for Australia",
+   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-two-live-updates-new-zealand-return-to-the-crease-as-australian-bowlers-hunt-for-wickets-20261218-p61ngp.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Fri, 18 Dec 2026 11:00:16 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T01:57:15.548653+00:00"
+  },
+  {
+   "id": "9fe489c2748b",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "Si ayer Rajoy, ahora Vox: la 'queimada' de Feijóo",
+   "link": "https://www.elmundo.es/espana/2026/12/18/6b2404de21efa0b3418b459e.html",
+   "date": "Fri, 18 Dec 2026 01:50:00 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-18T01:58:18.293257+00:00"
+  },
+  {
+   "id": "502be771a850",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Activist who hailed 'beautiful' October 7 massacre of Israelis moans that there were no keffiyehs at Stop Asian Hate march for subway stomp victim Jacky Liang",
+   "link": "https://www.dailymail.com/news/article-16377077/Activist-Harsha-Walia-keffiyehs-Jacky-Liang-protest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 18 Dec 2026 00:29:38 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T01:58:31.571444+00:00"
+  },
   {
    "id": "4d05da5b6727",
    "site": "Le Monde",
