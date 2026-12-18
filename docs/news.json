@@ -1,6 +1,273 @@
 {
- "updated": "2026-12-18T07:56:43Z",
+ "updated": "2026-12-18T14:44:22Z",
  "articles": [
+  {
+   "id": "79dc86bd1753",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Magnitude 7.2 earthquake strikes off Japan",
+   "link": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 19 Dec 2026 00:48:47 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:10.752175+00:00"
+  },
+  {
+   "id": "ccc1fcaa70d4",
+   "site": "The Reporter",
+   "country": "Ethiopia",
+   "title": "AI and consumer demand seen as sustaining resilience",
+   "link": "https://www.thereporterethiopia.com/54096/",
+   "date": "Fri, 18 Dec 2026 12:24:58 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:14.562835+00:00"
+  },
+  {
+   "id": "72ebd6830bc7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html",
+   "date": "Fri, 18 Dec 2026 08:57:49 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:16.751749+00:00"
+  },
+  {
+   "id": "4f8a39a3fdcd",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
+   "link": "https://www.spiegel.de/netzwelt/netzpolitik/vorratsdatenspeicherung-bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-a-dcc0ca2f-de52-42e6-b00a-1db828a60daf#ref=rss",
+   "date": "Fri, 18 Dec 2026 12:09:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:21.155989+00:00"
+  },
+  {
+   "id": "5381fafc0ce8",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "When fame becomes deadly: Mexican influencers caught in cartel crossfire",
+   "link": "https://www.scmp.com/news/world/americas/article/3378657/when-fame-becomes-deadly-mexican-influencers-caught-cartel-crossfire",
+   "date": "Fri, 18 Dec 2026 13:04:12 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:24.461599+00:00"
+  },
+  {
+   "id": "d039acb75289",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong to launch screening drive for up to 120,000 elderly residents a year",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3378617/hong-kong-launch-screening-drive-120000-elderly-residents-year",
+   "date": "Fri, 18 Dec 2026 09:11:25 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:24.462675+00:00"
+  },
+  {
+   "id": "ea87d358be8d",
+   "site": "Siasat",
+   "country": "India",
+   "title": "UAE busts international drug network, seizes Rs 226 cr in assets",
+   "link": "https://www.siasat.com/uae-busts-international-drug-network-seizes-rs-226-cr-in-assets-3603705/",
+   "date": "Fri, 18 Dec 2026 09:58:41 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-18T14:42:26.348696+00:00"
+  },
+  {
+   "id": "c183244d3ce6",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM",
+   "link": "https://www.koreatimes.co.kr/world/20261218/ai-powering-data-centres-deepen-water-stress-in-asia-pacific-says-former-mongolian-pm?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 14:42:03 GMT",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-18T14:42:40.654708+00:00"
+  },
+  {
+   "id": "de85176f033e",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea updates inflation yardstick to capture changing consumer habits",
+   "link": "https://www.koreatimes.co.kr/economy/policy/20261218/korea-updates-inflation-yardstick-to-capture-changing-consumer-habits?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 14:42:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:40.655083+00:00"
+  },
+  {
+   "id": "5216c183b26b",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Alerte météo: Chutes de neige et fortes rafales de vent",
+   "link": "https://www.lavieeco.com/influences/climat/alerte-meteo-chutes-de-neige-et-fortes-rafales-de-vent/",
+   "date": "Fri, 18 Dec 2026 13:21:52 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:43.471456+00:00"
+  },
+  {
+   "id": "3bf3feef6128",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Tourisme : L’ONMT vise 21,8 millions d’arrivées en 2027",
+   "link": "https://www.lavieeco.com/affaires/tourisme-lonmt-vise-218-millions-darrivees-en-2027/",
+   "date": "Fri, 18 Dec 2026 10:28:54 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:43.471649+00:00"
+  },
+  {
+   "id": "33fc891e2dce",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Industrie : Le Maroc accélère sa marche vers la souveraineté",
+   "link": "https://www.lavieeco.com/au-royaume/evenement/industrie-le-maroc-accelere-sa-marche-vers-la-souverainete/",
+   "date": "Fri, 18 Dec 2026 09:33:04 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:43.471761+00:00"
+  },
+  {
+   "id": "2d9d872f350b",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Stress hydrique : Errachidia-Tinejdad prépare son contrat de nappe",
+   "link": "https://www.lavieeco.com/au-royaume/scans/stress-hydrique-errachidia-tinejdad-prepare-son-contrat-de-nappe/",
+   "date": "Fri, 18 Dec 2026 08:55:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:43.471808+00:00"
+  },
+  {
+   "id": "04928ebf467c",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "‘Keep it to sports’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
+   "link": "https://www.dawn.com/news/2052118/keep-it-to-sports-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars",
+   "date": "Fri, 18 Dec 2026 17:49:52 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T14:42:46.777854+00:00"
+  },
+  {
+   "id": "4b8076ffc2e7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
+   "link": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases",
+   "date": "Fri, 18 Dec 2026 18:22:49 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:46.779236+00:00"
+  },
+  {
+   "id": "08e579130089",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
+   "link": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+   "date": "Fri, 18 Dec 2026 15:31:38 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:42:46.779783+00:00"
+  },
+  {
+   "id": "7fe64b90a987",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
+   "link": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+   "date": "Fri, 18 Dec 2026 14:19:48 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T14:42:46.780013+00:00"
+  },
+  {
+   "id": "b8dbda6e83df",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "„Wybory nie czynią z ekstremisty demokraty”. Bundesrat chce zbadać możliwość delegalizacji AfD",
+   "link": "https://www.rp.pl/polityka/art45658431-wybory-nie-czynia-z-ekstremisty-demokraty-bundesrat-chce-zbadac-mozliwosc-delegalizacji-afd",
+   "date": "Fri, 18 Dec 2026 13:53:00 +0100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T14:42:57.234291+00:00"
+  },
+  {
+   "id": "7a0a919b5dc3",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "'Qualified surgeons think BBLs are too risky': Coroner calls for government crackdown on dangerous cosmetic procedures by beauticians after mother-of-five died after Brazilian Butt Lift",
+   "link": "https://www.dailymail.com/news/article-16379795/BBL-risky-coroner-government-crackdown-Brazilian-Butt-Lift.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 18 Dec 2026 13:55:48 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:43:26.236997+00:00"
+  },
+  {
+   "id": "6565ac6d0ee0",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+   "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+   "date": "Fri, 18 Dec 2026 12:57:51 GMT",
+   "matched": [
+    "EAU",
+    "UEA"
+   ],
+   "found": "2026-12-18T14:43:26.991308+00:00"
+  },
+  {
+   "id": "f271bf36292c",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
+   "link": "https://www.theguardian.com/film/2026/dec/18/dunesday-huge-box-office-returns-avengers-doomsday-dune-3",
+   "date": "Fri, 18 Dec 2026 12:12:00 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:43:26.991428+00:00"
+  },
+  {
+   "id": "0dfeb19fb597",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
+   "date": "Fri, 18 Dec 2026 11:00:08 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T14:43:26.991487+00:00"
+  },
   {
    "id": "ed25a07e5ec5",
    "site": "Le Monde",
