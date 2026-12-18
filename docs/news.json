@@ -1,6 +1,261 @@
 {
- "updated": "2026-12-18T01:59:28Z",
+ "updated": "2026-12-18T07:56:43Z",
  "articles": [
+  {
+   "id": "ed25a07e5ec5",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
+   "link": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
+   "date": "Fri, 18 Dec 2026 08:24:09 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:43.724804+00:00"
+  },
+  {
+   "id": "0058f41e0709",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les beaux livres d’illustration, BD et mangas sélectionnés par « Le Monde des livres » pour Noël",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/18/les-beaux-livres-d-illustration-bd-et-mangas-selectionnes-par-le-monde-des-livres-pour-noel-sempe-masereel-morris_6822760_3246.html",
+   "date": "Fri, 18 Dec 2026 05:35:21 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:43.724957+00:00"
+  },
+  {
+   "id": "e0c0eb42d8f6",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Que faire en famille à Paris et alentours pendant les vacances de Noël ?",
+   "link": "https://www.lemonde.fr/intimites/article/2026/12/18/que-faire-en-famille-a-paris-et-alentours-pendant-les-vacances-de-noel_6822780_6190330.html",
+   "date": "Fri, 18 Dec 2026 08:00:11 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:43.725280+00:00"
+  },
+  {
+   "id": "4aa5709d5f01",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Silvester: Tierschutzbeauftragte Silvia Breher fordert strengere Regeln fürs Böllern",
+   "link": "https://www.spiegel.de/politik/deutschland/silvester-tierschutzbeauftragte-silvia-breher-fordert-strengere-regeln-fuers-boellern-a-a7dccb4b-5d37-4308-9b2a-6738b575183a#ref=rss",
+   "date": "Fri, 18 Dec 2026 06:22:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:47.578202+00:00"
+  },
+  {
+   "id": "450e880c3d27",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
+   "date": "Fri, 18 Dec 2026 03:08:40 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:51.155282+00:00"
+  },
+  {
+   "id": "042716515c64",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "China’s youth unemployment rate falls again as Beijing steps up jobs push",
+   "link": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
+   "date": "Fri, 18 Dec 2026 03:04:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:51.155363+00:00"
+  },
+  {
+   "id": "9f607b511d5b",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Rahul urges students to attend ‘Chhatron ki Goonj’ in Goa",
+   "link": "https://www.siasat.com/rahul-urges-students-to-attend-chhatron-ki-goonj-in-goa-3603439/",
+   "date": "Fri, 18 Dec 2026 02:22:36 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:54:53.340648+00:00"
+  },
+  {
+   "id": "8d93548d15e3",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Once his 'enemy,' snow leopards now  lifelong mission for Nepali conservationist",
+   "link": "https://www.koreatimes.co.kr/foreignaffairs/20261222/once-his-enemy-snow-leopards-now-lifelong-mission-for-nepali-conservationist?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T07:55:08.028900+00:00"
+  },
+  {
+   "id": "9f1c318fb695",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea takes 10 beauty brands to Peru to tap Latin American market",
+   "link": "https://www.koreatimes.co.kr/southkorea/20261218/korea-takes-10-beauty-brands-to-peru-in-push-to-tap-latin-american-market?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:08.030555+00:00"
+  },
+  {
+   "id": "8aab0e999017",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Bae Doo-na returns to confront her past in 'Family Matters' Season 2",
+   "link": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261218/bae-doo-na-returns-to-confront-her-past-in-family-matters-season-2?utm_source=rss",
+   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-18T07:55:08.031107+00:00"
+  },
+  {
+   "id": "74aba60aa0d9",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "DPM Dar, Ed Miliband discuss next UN chief selection",
+   "link": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
+   "date": "Fri, 18 Dec 2026 07:40:21 +0500",
+   "matched": [
+    "UAE",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-18T07:55:14.573771+00:00"
+  },
+  {
+   "id": "6d7192010127",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Indian merchant facing fraud charges acting as ‘intermediary’ in Iran talks, newspaper says",
+   "link": "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says",
+   "date": "Fri, 18 Dec 2026 10:01:06 +0500",
+   "matched": [
+    "Emirati",
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:14.574648+00:00"
+  },
+  {
+   "id": "6b3085201abb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Textile exports rise 7.21pc",
+   "link": "https://www.dawn.com/news/2052026/textile-exports-rise-721pc",
+   "date": "Fri, 18 Dec 2026 08:15:27 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:14.575581+00:00"
+  },
+  {
+   "id": "11f744412733",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا نے کیوبا میں ممکنہ فوجی آپریشن کی تیاری کر لی، سی این این کا دعویٰ",
+   "link": "https://www.humnews.pk/news/1000749/",
+   "date": "Fri, 18 Dec 2026 10:45:24 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-18T07:55:15.678895+00:00"
+  },
+  {
+   "id": "1525a8bf13d9",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Galatasaray'ın tüm planları bozuldu: Yıldız oyuncudan beklenmeyen karar",
+   "link": "https://www.sozcu.com.tr/galatasarayin-tum-planlari-bozuldu-yildiz-oyuncudan-beklenmeyen-karar-p390635",
+   "date": "Fri, 18 Dec 2026 09:27:36 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-18T07:55:39.081524+00:00"
+  },
+  {
+   "id": "7c9d23d3f466",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Kylie Jenner steps out in glamorous fur coat and curve-hugging pants ahead of beau Timothee Chalamet's SNL hosting gig",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16378831/kylie-jenner-fur-coat-nyc-outing-timothee-chalamet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 18 Dec 2026 04:38:19 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:51.157382+00:00"
+  },
+  {
+   "id": "a8ccaa371f08",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+   "link": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+   "date": "Fri, 18 Dec 2026 05:00:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:53.866739+00:00"
+  },
+  {
+   "id": "f91eb85b044b",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
+   "link": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
+   "date": "Thu, 17 Dec 2026 23:09:08 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-18T07:55:53.866891+00:00"
+  },
+  {
+   "id": "2ca492c9a513",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+   "link": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
+   "date": "Fri, 18 Dec 2026 06:00:02 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-18T07:55:53.868530+00:00"
+  },
+  {
+   "id": "95319b9d56c0",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026",
+   "link": "https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026",
+   "date": "Fri, 18 Dec 2026 07:00:01 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:53.868631+00:00"
+  },
+  {
+   "id": "e1831b191a6e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "How hype culture came for the humble hairbrush",
+   "link": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
+   "date": "Fri, 18 Dec 2026 07:00:01 GMT",
+   "matched": [
+    "Dubai",
+    "EAU"
+   ],
+   "found": "2026-12-18T07:55:53.868699+00:00"
+  },
   {
    "id": "7824ea95264d",
    "site": "Sydney Morning Herald",
