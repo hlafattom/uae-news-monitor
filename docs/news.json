@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-19T17:58:04Z",
+ "updated": "2026-12-19T20:59:12Z",
  "articles": [
+  {
+   "id": "4c7cc99ba16d",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Inside ‘world’s largest beauty salon for birds’ as Australia’s oldest museum prepares for 200th birthday",
+   "link": "https://www.smh.com.au/culture/art-and-design/inside-world-s-largest-beauty-salon-for-birds-as-australia-s-oldest-museum-prepares-for-200th-birthday-20261220-p61k82.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 20 Dec 2026 05:00:00 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T20:57:18.908066+00:00"
+  },
+  {
+   "id": "4dd1d94e6215",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
+   "date": "Sat, 19 Dec 2026 15:00:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T20:57:21.614564+00:00"
+  },
+  {
+   "id": "3465e3a8ab27",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
+   "date": "Sat, 19 Dec 2026 18:07:52 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T20:57:21.614797+00:00"
+  },
+  {
+   "id": "bb8fe46091c2",
+   "site": "India TV News",
+   "country": "India",
+   "title": "OPINION | Why Mohan Bhagwat said, Hindus need 'hosh' with 'josh'?",
+   "link": "https://www.indiatvnews.com/news/india/why-mohan-bhagwat-said-hindus-need-hosh-with-josh-aaj-ki-baat-with-rajat-sharma-opinion-piece-blogpost-2026-12-19-1062319",
+   "date": "Sat, 19 Dec 2026 16:19:12 +0530",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T20:57:31.231790+00:00"
+  },
+  {
+   "id": "2b96fbfb18c2",
+   "site": "India TV News",
+   "country": "India",
+   "title": "Travis Head matches Bradman, Ponting and Steve Waugh's record with 151 vs New Zealand in Adelaide",
+   "link": "https://www.indiatvnews.com/sports/cricket/travis-head-matches-bradman-ponting-and-steve-waugh-s-record-with-151-vs-new-zealand-in-adelaide-2026-12-19-1062318",
+   "date": "Sat, 19 Dec 2026 16:12:35 +0530",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T20:57:31.231837+00:00"
+  },
   {
    "id": "6e2a7c64b9b7",
    "site": "Le Monde",
