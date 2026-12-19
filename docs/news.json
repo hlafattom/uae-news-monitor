@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-19T02:00:57Z",
+ "updated": "2026-12-19T07:44:50Z",
  "articles": [
+  {
+   "id": "0fe30066c527",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
+   "date": "Sat, 19 Dec 2026 05:30:06 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T07:43:25.872499+00:00"
+  },
+  {
+   "id": "8d776bf70f01",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+   "date": "Sat, 19 Dec 2026 08:04:53 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T07:43:25.872550+00:00"
+  },
+  {
+   "id": "2d7b15cfd899",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong’s plastic bottle return scheme isn’t perfect but deserves support",
+   "link": "https://www.scmp.com/opinion/letters/article/3378557/hong-kongs-plastic-bottle-return-scheme-isnt-perfect-deserves-support",
+   "date": "Sat, 19 Dec 2026 03:30:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T07:43:29.287876+00:00"
+  },
+  {
+   "id": "77a4d328a05c",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Seoul museum to display ancient Baekje gilt-bronze cap, shoes",
+   "link": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261219/seoul-museum-to-display-ancient-baekje-gilt-bronze-cap-shoes?utm_source=rss",
+   "date": "Sat, 19 Dec 2026 07:37:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-19T07:43:37.371016+00:00"
+  },
+  {
+   "id": "11843f0a9682",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ٹرمپ انتظامیہ نے کانگریس کی مخالفت کے باوجود اسرائیل کو 6 ارب ڈالر کے ہتھیار فروخت کرنے کی منظوری دے دی",
+   "link": "https://www.humnews.pk/news/1000784/",
+   "date": "Sat, 19 Dec 2026 12:12:03 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-19T07:43:41.828308+00:00"
+  },
+  {
+   "id": "3dd6e8a56932",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "نئے سیکرٹری جنرل پر اتفاق نہ ہو سکا، اقوام متحدہ میں عبوری سربراہ لانے کی تیاری",
+   "link": "https://www.humnews.pk/news/1000780/",
+   "date": "Sat, 19 Dec 2026 09:15:29 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-19T07:43:41.828940+00:00"
+  },
+  {
+   "id": "c653fa51080f",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کچھوا، عقاب، اور گنجا سر: عظیم المیہ نگار کی ڈرامائی موت کا قصہ جو آج بھی معما ہے",
+   "link": "https://www.humnews.pk/news/1000786/",
+   "date": "Sat, 19 Dec 2026 11:54:26 +0500",
+   "matched": [
+    "دبی",
+    "دوب"
+   ],
+   "found": "2026-12-19T07:43:41.829355+00:00"
+  },
+  {
+   "id": "504cbf2b458e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "حوثیوں کا سعودی عرب کی تیل و گیس تنصیبات اور پاور پلانٹس پر حملوں کا دعویٰ",
+   "link": "https://www.humnews.pk/news/1000779/",
+   "date": "Sat, 19 Dec 2026 09:03:22 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-19T07:43:41.829762+00:00"
+  },
+  {
+   "id": "e2fc7e050f0c",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
+   "link": "https://www.theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
+   "date": "Sat, 19 Dec 2026 06:00:29 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T07:44:04.215609+00:00"
+  },
   {
    "id": "1f1b00b90d93",
    "site": "Sydney Morning Herald",
