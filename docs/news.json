@@ -1,6 +1,213 @@
 {
- "updated": "2026-12-19T07:44:50Z",
+ "updated": "2026-12-19T13:40:11Z",
  "articles": [
+  {
+   "id": "6f831a3b325d",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Minors among 79 arrested in 3-day Hong Kong anti-triad operation",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378705/minors-among-79-arrested-3-day-hong-kong-anti-triad-operation",
+   "date": "Sat, 19 Dec 2026 08:58:25 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:38:03.233554+00:00"
+  },
+  {
+   "id": "e9fadb677daf",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Senior Korean, US diplomats meet to discuss NK nuclear issue",
+   "link": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/senior-korean-us-diplomats-meet-to-discuss-nk-nuclear-issue?utm_source=rss",
+   "date": "Sat, 19 Dec 2026 13:37:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:38:22.064581+00:00"
+  },
+  {
+   "id": "c59a85229b11",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
+   "link": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
+   "date": "Sat, 19 Dec 2026 15:28:31 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:38:29.990845+00:00"
+  },
+  {
+   "id": "f3367cf12b36",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "US approves $6bn in arms sales to Israel",
+   "link": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+   "date": "Sat, 19 Dec 2026 11:52:18 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-19T13:38:29.991706+00:00"
+  },
+  {
+   "id": "e0b258e426b3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بھارتی فوج کی قصور سرحد پر فائرنگ، شہری شہید، پاکستان کا شدید اظہار مذمت",
+   "link": "https://www.humnews.pk/news/1000793/",
+   "date": "Sat, 19 Dec 2026 13:48:58 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-19T13:38:31.722504+00:00"
+  },
+  {
+   "id": "21d75e3700c3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "لاہور ہائیکورٹ نے افغان میڈیکل طلبہ کی بے دخلی کا حکم غیر قانونی قرار دے دیا",
+   "link": "https://www.humnews.pk/news/1000807/",
+   "date": "Sat, 19 Dec 2026 17:49:53 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-19T13:38:31.722700+00:00"
+  },
+  {
+   "id": "5210e4cc2c1a",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "'پاکستان نے گزشتہ پانچ ماہ میں ایک ہزار 752 ارب روپے کے قرضے لیے'",
+   "link": "https://www.humnews.pk/news/1000789/",
+   "date": "Sat, 19 Dec 2026 13:28:20 +0500",
+   "matched": [
+    "دبئی"
+   ],
+   "found": "2026-12-19T13:38:31.725077+00:00"
+  },
+  {
+   "id": "ec6a258bc5d3",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "153 beygir gücündeki araç görücüye çıktı: Baştan aşağı yenilendi",
+   "link": "https://www.sozcu.com.tr/153-beygir-gucundeki-arac-gorucuye-cikti-bastan-asagi-yenilendi-p391967",
+   "date": "Sat, 19 Dec 2026 12:27:12 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri",
+    "BAE"
+   ],
+   "found": "2026-12-19T13:39:00.350634+00:00"
+  },
+  {
+   "id": "27d31ea410f2",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "China cancels Dune 3 premiere in Beijing after costume designer said Timothee Chalamet's costume was inspired by the Dalai Lama",
+   "link": "https://www.dailymail.com/news/article-16381749/China-cancels-Dune-3-premiere-Beijing-costume-Timothee-Chalamets-costume-Dalai-Lama.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 19 Dec 2026 10:47:14 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:09.377446+00:00"
+  },
+  {
+   "id": "df45eb822187",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘It’s me but not me’: can AI give good beauty advice?",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+   "date": "Sat, 19 Dec 2026 12:00:38 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:10.137655+00:00"
+  },
+  {
+   "id": "c52e07bc5f5c",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+   "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+   "date": "Sat, 19 Dec 2026 12:00:38 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T13:39:10.137725+00:00"
+  },
+  {
+   "id": "cd24f801044d",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+   "date": "Sat, 19 Dec 2026 13:00:37 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-19T13:39:10.138299+00:00"
+  },
+  {
+   "id": "7853ec604951",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+   "date": "Sat, 19 Dec 2026 12:00:37 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:10.139091+00:00"
+  },
+  {
+   "id": "156d7bca4ddf",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "date": "Fri, 18 Dec 2026 19:13:43 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:10.140526+00:00"
+  },
+  {
+   "id": "600251a7054d",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
+   "link": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+   "date": "Sat, 19 Dec 2026 08:00:07 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:13.496178+00:00"
+  },
+  {
+   "id": "f9b2900e18c0",
+   "site": "The New Yorker",
+   "country": "USA",
+   "title": "Olivia Reavey’s Aggressively Bodily Portraits",
+   "link": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits",
+   "date": "Sat, 19 Dec 2026 11:00:00 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:58.519062+00:00"
+  },
+  {
+   "id": "2af8efaf3bd5",
+   "site": "The New Yorker",
+   "country": "USA",
+   "title": "The Remarkable “La Gradiva” Finds Beauty and Despair in the Ashes of Pompeii",
+   "link": "https://www.newyorker.com/culture/the-current-cinema/the-remarkable-la-gradiva-finds-beauty-and-despair-in-the-ashes-of-pompeii",
+   "date": "Sat, 19 Dec 2026 11:00:00 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T13:39:58.519161+00:00"
+  },
   {
    "id": "0fe30066c527",
    "site": "Le Monde",
