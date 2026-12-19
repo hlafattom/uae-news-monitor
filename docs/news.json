@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-19T20:59:12Z",
+ "updated": "2026-12-19T23:49:02Z",
  "articles": [
+  {
+   "id": "822c9c7ad900",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+   "date": "Sun, 20 Dec 2026 00:25:51 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T23:47:17.606919+00:00"
+  },
+  {
+   "id": "cb6598a4b10a",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Say no to skincare panic: why just before a big event isn’t the time for a new beauty regimen",
+   "link": "https://www.scmp.com/magazines/style/beauty/trends/article/3378621/say-no-skincare-panic-why-just-big-event-isnt-time-new-beauty-regimen",
+   "date": "Sat, 19 Dec 2026 22:00:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T23:47:23.061204+00:00"
+  },
+  {
+   "id": "9fbbe166f0f9",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "K-beauty showdown in Seongsu: Musinsa bets on indie brands, Olive Young on scale",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261220/k-beauty-showdown-in-seongsu-musinsa-bets-on-indie-brands-olive-young-on-scale?utm_source=rss",
+   "date": "Sat, 19 Dec 2026 23:47:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T23:47:38.362874+00:00"
+  },
+  {
+   "id": "ff7273067779",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "'Beautiful' young couple among three killed in house fire in Londonderry are pictured",
+   "link": "https://www.dailymail.com/news/article-16382719/Beautiful-young-couple-three-killed-house-fire-Londonderry-pictured.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 19 Dec 2026 23:05:14 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T23:48:12.289841+00:00"
+  },
   {
    "id": "4c7cc99ba16d",
    "site": "Sydney Morning Herald",
