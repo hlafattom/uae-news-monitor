@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-18T23:01:31Z",
+ "updated": "2026-12-19T02:00:57Z",
  "articles": [
+  {
+   "id": "1f1b00b90d93",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Head brings up another century in Adelaide",
+   "link": "https://www.smh.com.au/national/head-brings-up-another-century-in-adelaide-20261219-p61nps.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 19 Dec 2026 12:55:45 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T01:58:44.425786+00:00"
+  },
+  {
+   "id": "92cd4cf25e29",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Adelaide Test day three LIVE updates: Travis Head hits century in fifth-straight Adelaide Test after Steve Smith departs",
+   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-three-live-updates-travis-head-chases-a-century-steve-smith-just-chases-runs-for-australia-20261219-p61noq.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 19 Dec 2026 10:58:14 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T01:58:44.425874+00:00"
+  },
+  {
+   "id": "60d331498dea",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
+   "date": "Sat, 19 Dec 2026 00:48:55 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T01:58:47.596089+00:00"
+  },
+  {
+   "id": "1e88709cd090",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Princess Eugenie 'is quitting the UK for Dubai imminently' amid scandals surrounding her disgraced father Andrew Mountbatten-Windsor",
+   "link": "https://www.dailymail.com/news/royals/article-16381109/Princess-Eugenie-quitting-UK-Dubai-imminently-amid-scandals-surrounding-disgraced-father-Andrew-Mountbatten-Windsor.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Sat, 19 Dec 2026 00:12:23 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-19T02:00:04.205598+00:00"
+  },
+  {
+   "id": "010d27df00c3",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Look 10% hotter... in a hurry. The hero beauty products that will transform limp hair, unmanicured nails and tired eyes during peak party season",
+   "link": "https://www.dailymail.com/lifestyle/beauty/article-16368323/Look-10-hotter-hurry-hero-beauty-products-transform-limp-hair-unmanicured-nails-tired-eyes-peak-party-season.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 19 Dec 2026 00:51:12 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T02:00:05.686000+00:00"
+  },
+  {
+   "id": "870fe8ab875b",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Princess Eugenie 'is quitting the UK for Dubai imminently' amid scandals surrounding her disgraced father Andrew Mountbatten-Windsor",
+   "link": "https://www.dailymail.com/news/royals/article-16381109/Princess-Eugenie-quitting-UK-Dubai-imminently-amid-scandals-surrounding-disgraced-father-Andrew-Mountbatten-Windsor.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 19 Dec 2026 00:12:23 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-19T02:00:05.686096+00:00"
+  },
+  {
+   "id": "6cd3e038e708",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+   "date": "Sat, 19 Dec 2026 01:57:55 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T02:00:06.068322+00:00"
+  },
+  {
+   "id": "f600b4c9238e",
+   "site": "Business Insider",
+   "country": "USA",
+   "title": "Congressman urges investigation into organ-donation groups, cites our reporting",
+   "link": "https://www.businessinsider.com/congressman-urges-investigation-organ-donation-tissue-beauty-injections-2026-12",
+   "date": "2026-12-19T01:05:08Z",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T02:00:10.418833+00:00"
+  },
   {
    "id": "de6d76c6e051",
    "site": "Le Monde",
