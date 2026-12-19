@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-19T13:40:11Z",
+ "updated": "2026-12-19T17:58:04Z",
  "articles": [
+  {
+   "id": "6e2a7c64b9b7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
+   "date": "Sat, 19 Dec 2026 06:30:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:55:59.213160+00:00"
+  },
+  {
+   "id": "722e79262777",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
+   "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
+   "date": "Sat, 19 Dec 2026 14:00:23 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:55:59.213505+00:00"
+  },
+  {
+   "id": "f6dc5c658ef0",
+   "site": "Siasat",
+   "country": "India",
+   "title": "ACB nabs Tehsildar, driver among three for Rs 20,000 bribe",
+   "link": "https://www.siasat.com/acb-nabs-tehsildar-driver-among-three-for-rs-20000-bribe-3604424/",
+   "date": "Sat, 19 Dec 2026 13:54:10 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:56:10.323068+00:00"
+  },
+  {
+   "id": "19f478884858",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Bassin du Sebou : la demande en eau en hausse de 44 % d’ici 2050",
+   "link": "https://www.lavieeco.com/au-royaume/bassin-du-sebou-la-demande-en-eau-en-hausse-de-44-dici-2050/",
+   "date": "Sat, 19 Dec 2026 15:50:24 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:56:29.619780+00:00"
+  },
+  {
+   "id": "fb261b97b95a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
+   "link": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
+   "date": "Sat, 19 Dec 2026 19:54:22 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:56:32.567810+00:00"
+  },
+  {
+   "id": "aaa97eb4b9c5",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا نے ایرانی تیل کی مبینہ اسمگلنگ میں ملوث 6 کمپنیوں اور 9 آئل ٹینکرز پر پابندیاں ختم کر دیں",
+   "link": "https://www.humnews.pk/news/1000815/",
+   "date": "Sat, 19 Dec 2026 19:56:05 +0500",
+   "matched": [
+    "دبئی"
+   ],
+   "found": "2026-12-19T17:56:34.242151+00:00"
+  },
+  {
+   "id": "a7f8cda418f9",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "Policjanci ranni podczas zamachu w Krakowie złożyli zeznania",
+   "link": "https://www.rp.pl/przestepczosc/art45661411-policjanci-ranni-podczas-zamachu-w-krakowie-zlozyli-zeznania",
+   "date": "Sat, 19 Dec 2026 16:12:30 +0100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-19T17:56:41.213703+00:00"
+  },
+  {
+   "id": "816c64d5371d",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Lucy Beaumont reveals she's been getting 'a lot of work' after revealing herself as David Walliams' whistleblower but says she's 'apprehensive about the long term'",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16382265/Lucy-Beaumont-r-David-Walliams-whistleblower.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 19 Dec 2026 17:48:21 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:57:10.190071+00:00"
+  },
+  {
+   "id": "4d4879ce772c",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+   "date": "Sat, 19 Dec 2026 15:55:16 GMT",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-19T17:57:10.842347+00:00"
+  },
+  {
+   "id": "c8d0952aabe6",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "‘Santa Claus Is Comin’ to Town’ voice actor led secret double life working for feds: son",
+   "link": "https://www.foxnews.com/entertainment/santa-claus-comin-town-voice-actor-led-secret-double-life-working-feds-son",
+   "date": "Sat, 19 Dec 2026 11:00:02 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-19T17:57:13.553743+00:00"
+  },
   {
    "id": "6f831a3b325d",
    "site": "South China Morning Post",
