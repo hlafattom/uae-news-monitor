@@ -1,6 +1,215 @@
 {
- "updated": "2026-12-20T03:49:32Z",
+ "updated": "2026-12-20T09:58:01Z",
  "articles": [
+  {
+   "id": "20b066841892",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "The hurt locker: Australia’s Test team is breaking up in real time. It’s painful to watch",
+   "link": "https://www.smh.com.au/sport/cricket/the-hurt-locker-australia-s-test-team-is-breaking-up-in-real-time-it-s-painful-to-watch-20261220-p61nt6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 20 Dec 2026 19:49:02 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-20T09:55:50.100008+00:00"
+  },
+  {
+   "id": "0f5a8e87e95a",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : le pont de Crimée de nouveau attaqué par l’armée ukrainienne, selon les autorités russes",
+   "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
+   "date": "Sun, 20 Dec 2026 05:31:58 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:55:54.891100+00:00"
+  },
+  {
+   "id": "5647330a29f6",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+   "date": "Sun, 20 Dec 2026 06:00:41 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:55:54.891196+00:00"
+  },
+  {
+   "id": "f69ce2a51946",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Wahnsinn in Frankreich - 30.310 Fans in der 6. Liga!",
+   "link": "https://www.bild.de/sport/fussball/wahnsinn-in-frankreich-30-310-fans-in-der-6-liga-6b278f6860f3c1b8955aa4e8",
+   "date": "Sun, 20 Dec 2026 09:44:12 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:55:56.560454+00:00"
+  },
+  {
+   "id": "18b847cdae5d",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Knaller-Duell bei der Darts-WM - Diese Frau will unseren Gaga schlagen",
+   "link": "https://www.bild.de/sport/mehr-sport/darts-wm-gegnerin-von-gabriel-clemens-beau-greaves-spielte-schon-mit-zehn-jahren-in-kneipen-6b269bd98046f03a1d38d8ff",
+   "date": "Sun, 20 Dec 2026 08:00:23 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:55:56.561083+00:00"
+  },
+  {
+   "id": "345deb15d5df",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Bahrain, UAE mourn victims of deadly West Bengal coal mine blast",
+   "link": "https://www.siasat.com/bahrain-uae-mourn-victims-of-deadly-west-bengal-coal-mine-blast-3604780/",
+   "date": "Sun, 20 Dec 2026 09:40:06 +0000",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-20T09:56:01.848603+00:00"
+  },
+  {
+   "id": "ce04d997dc36",
+   "site": "Siasat",
+   "country": "India",
+   "title": "SRK recreates iconic pose as ‘King’ gets Burj Khalifa showcase",
+   "link": "https://www.siasat.com/srk-recreates-iconic-pose-as-king-gets-burj-khalifa-showcase-3604675/",
+   "date": "Sun, 20 Dec 2026 06:13:19 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T09:56:01.849271+00:00"
+  },
+  {
+   "id": "77a3d6078655",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "K-content helps exporters break in, yet costs stall growth",
+   "link": "https://www.koreatimes.co.kr/entertainment/others/20261220/k-content-helps-exporters-break-in-yet-costs-stall-growth?utm_source=rss",
+   "date": "Sun, 20 Dec 2026 09:52:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:56:15.007684+00:00"
+  },
+  {
+   "id": "b412d124af4b",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "link": "https://www.koreatimes.co.kr/world/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire?utm_source=rss",
+   "date": "Sun, 20 Dec 2026 09:52:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:56:15.007775+00:00"
+  },
+  {
+   "id": "ba179f44d98a",
+   "site": "Associated Press of Pakistan",
+   "country": "Pakistan",
+   "title": "NAB assures full support for retrieval and protection of government-owned lands; joint efforts to resolve long-standing land issues",
+   "link": "https://www.app.com.pk/business/nab-assures-full-support-for-retrieval-and-protection-of-government-owned-lands-joint-efforts-to-resolve-long-standing-land-issues/",
+   "date": "Sun, 20 Dec 2026 08:36:54 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:56:21.643651+00:00"
+  },
+  {
+   "id": "17e681dd4692",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
+   "link": "https://www.dawn.com/news/2052539/israels-eisenkot-holds-first-call-with-uae-president-discusses-deepening-cooperation",
+   "date": "Sun, 20 Dec 2026 10:30:18 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Emirati",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-20T09:56:22.808620+00:00"
+  },
+  {
+   "id": "78720f17d765",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "SMOKERS’ CORNER: THE INFLUENCER ILLUSION",
+   "link": "https://www.dawn.com/news/2052083/smokers-corner-the-influencer-illusion",
+   "date": "Sun, 20 Dec 2026 10:17:31 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:56:22.812654+00:00"
+  },
+  {
+   "id": "026f7a73f7bb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "COMMENT: PSL must seize the opportunity to become a global brand",
+   "link": "https://www.dawn.com/news/2052390/comment-psl-must-seize-the-opportunity-to-become-a-global-brand",
+   "date": "Sun, 20 Dec 2026 10:00:41 +0500",
+   "matched": [
+    "UAE",
+    "ZEA"
+   ],
+   "found": "2026-12-20T09:56:22.813026+00:00"
+  },
+  {
+   "id": "30c90fe0a60f",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پی آئی اے کی نجکاری بطور بزنس کیس اسٹڈی طلبہ کو پڑھائی جائے گی، مشیر وزیر اعظم",
+   "link": "https://www.humnews.pk/news/1000833/",
+   "date": "Sun, 20 Dec 2026 12:34:32 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-20T09:56:23.902290+00:00"
+  },
+  {
+   "id": "3b8feaa646b9",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Un beso, un regalo: así es la nueva línea de Herrera Beauty",
+   "link": "https://www.lavanguardia.com/magazine/20261220/11709210/beso-regalo-asi-nueva-linea-herrera-beauty-brl.html",
+   "date": "20 Dec 2026 05:50:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:57:00.488834+00:00"
+  },
+  {
+   "id": "74e1455fa824",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Man who bought time-warp house with no plumbing in Transylvania for £27,000 - and found Communist report card when he moved in - says living in remote beauty makes up for it",
+   "link": "https://www.dailymail.com/travel/article-16377043/Transylvania-property-renovation-Communist-paperwork.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 20 Dec 2026 08:54:48 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:57:10.695168+00:00"
+  },
+  {
+   "id": "7a86a57773a5",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "It's the world's starriest winter resort - where Kate and William went public with their romance and Gene Kelly danced on tables - but what's 'old money' Klosters actually like to ski in?",
+   "link": "https://www.dailymail.com/travel/article-16377183/Klosters-Kate-William-went-ski-celebrity.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 20 Dec 2026 08:35:27 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T09:57:10.695349+00:00"
+  },
   {
    "id": "200469b6384f",
    "site": "Sydney Morning Herald",
@@ -3424,210 +3633,6 @@
     "ZEA"
    ],
    "found": "2026-12-15T19:40:04Z"
-  },
-  {
-   "id": "9d246a4f2e66",
-   "site": "India TV News",
-   "country": "India",
-   "title": "Air India crash investigation report in final stage, SC directs AAIB to submit findings",
-   "link": "https://www.indiatvnews.com/news/india/air-india-crash-investigation-report-in-final-stage-sc-directs-aaib-to-submit-findings-in-sealed-cover-2026-12-15-1061925",
-   "date": "Tue, 15 Dec 2026 15:39:45 +0530",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:04Z"
-  },
-  {
-   "id": "10b0a4abbe0a",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Enabel et le Groupe LabelVie s’engagent pour une coopération en faveur de l’inclusion économique et du développement durable au Maroc",
-   "link": "https://www.lavieeco.com/comese/enabel-et-le-groupe-labelvie-sengagent-pour-une-cooperation-en-faveur-de-linclusion-economique-et-du-developpement-durable-au-maroc/",
-   "date": "Tue, 15 Dec 2026 15:32:53 +0000",
-   "keywords": [
-    "VAE"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "f0e2c4a3c364",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Watec à la Bourse pour changer de dimension",
-   "link": "https://www.lavieeco.com/argent/watec-a-la-bourse-pour-changer-de-dimension/",
-   "date": "Tue, 15 Dec 2026 08:41:09 +0000",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "10c0ef872cc6",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Haute Autorité de Santé et AMMPS : Qui sont les nouveaux responsables ?",
-   "link": "https://www.lavieeco.com/affaires/secteurs/haute-autorite-de-sante-et-ammps-qui-sont-les-des-nouveaux-responsables/",
-   "date": "Mon, 14 Dec 2026 22:34:38 +0000",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "2db8d422caf8",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Groupements sanitaires territoriaux : Parcours des six nouveaux patrons",
-   "link": "https://www.lavieeco.com/affaires/secteurs/groupements-sanitaires-territoriaux-parcours-des-six-nouveaux-patrons/",
-   "date": "Mon, 14 Dec 2026 22:30:37 +0000",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "16c22546f84a",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Souss-Massa : La recherche scientifique au service de la sécurité hydrique",
-   "link": "https://www.lavieeco.com/affaires/secteurs/souss-massa-la-recherche-scientifique-au-service-de-la-securite-hydrique/",
-   "date": "Mon, 14 Dec 2026 22:14:03 +0000",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "7ed8f62298e1",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "BCE : Feu vert à la nomination de Pablo Hernandez de Cos à la présidence",
-   "link": "https://www.lavieeco.com/au-royaume/scans/bce-feu-vert-a-la-nomination-de-pablo-hernandez-de-cos-a-la-presidence/",
-   "date": "Mon, 14 Dec 2026 18:13:29 +0000",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:17Z"
-  },
-  {
-   "id": "a7720e3b9c60",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "PSL attracts more overseas stars as Mitchell, Bracewell and Nissanka join franchises",
-   "link": "https://www.dawn.com/news/2051443/psl-attracts-more-overseas-stars-as-mitchell-bracewell-and-nissanka-join-franchises",
-   "date": "Tue, 15 Dec 2026 22:20:45 +0500",
-   "keywords": [
-    "ZEA"
-   ],
-   "found": "2026-12-15T19:40:20Z"
-  },
-  {
-   "id": "e146ac9cd741",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Asif urges against politicising debate on provinces, says maintaining status quo could be ‘very disruptive’",
-   "link": "https://www.dawn.com/news/2051386/asif-urges-against-politicising-debate-on-provinces-says-maintaining-status-quo-could-be-very-disruptive",
-   "date": "Tue, 15 Dec 2026 19:07:05 +0500",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:20Z"
-  },
-  {
-   "id": "c0ab1e766853",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Plea seeking framework for ‘administrative devolution’ filed in FCC",
-   "link": "https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc",
-   "date": "Tue, 15 Dec 2026 21:13:36 +0500",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:20Z"
-  },
-  {
-   "id": "1b79fc804ffa",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "'Typing error' stalls production, sales at India's biggest power bank maker",
-   "link": "https://www.dawn.com/news/2051435/typing-error-stalls-production-sales-at-indias-biggest-power-bank-maker",
-   "date": "Tue, 15 Dec 2026 20:41:27 +0500",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:20Z"
-  },
-  {
-   "id": "3bb7644b8383",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "کون سے بڑے نام اب تک پی ایس ایل کا حصہ بن چکے، مزید کتنے کھلاڑی آئی پی ایل چھوڑنے کو تیار؟",
-   "link": "https://www.humnews.pk/news/1000655/",
-   "date": "Tue, 15 Dec 2026 23:21:15 +0500",
-   "keywords": [
-    "ZEA"
-   ],
-   "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "f769d332e4b6",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پاک فوج کا پہلا ڈرون مقابلہ، جدید جنگی ٹیکنالوجی کا عملی مظاہرہ",
-   "link": "https://www.humnews.pk/news/1000654/",
-   "date": "Tue, 15 Dec 2026 22:28:57 +0500",
-   "keywords": [
-    "یو اے ای"
-   ],
-   "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "c4e07c7b181f",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "4 سالوں میں 500 ارب ڈالر امریکا لانے ہونگے، ٹرمپ نے مودی کیساتھ تجارتی معاہدہ کر لیا",
-   "link": "https://www.humnews.pk/news/1000622/",
-   "date": "Tue, 15 Dec 2026 09:34:28 +0500",
-   "keywords": [
-    "دوب"
-   ],
-   "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "6d7addc6009f",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ترکیہ روسی ایس 400 نظام سے دستبرداری پر رضامند، امریکا سے ایف 35 طیاروں کے حصول کی راہ ہموار",
-   "link": "https://www.humnews.pk/news/1000623/",
-   "date": "Tue, 15 Dec 2026 09:48:18 +0500",
-   "keywords": [
-    "دوب"
-   ],
-   "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "6473ed4a43d8",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "شمالی کوریا نے جاپان کو جوہری حملے کی دھمکی دے دی",
-   "link": "https://www.humnews.pk/news/1000634/",
-   "date": "Tue, 15 Dec 2026 15:48:27 +0500",
-   "keywords": [
-    "دوب"
-   ],
-   "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "57bc851b459e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "کیا نیند بھی پیسوں کی طرح جمع کی جا سکتی ہے؟ ماہرین نے دلچسپ حقیقت بتا دی",
-   "link": "https://www.humnews.pk/news/1000629/",
-   "date": "Tue, 15 Dec 2026 13:00:28 +0500",
-   "keywords": [
-    "دوب"
-   ],
-   "found": "2026-12-15T19:40:21Z"
   }
  ]
 }
