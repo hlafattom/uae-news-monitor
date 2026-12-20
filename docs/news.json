@@ -1,6 +1,128 @@
 {
- "updated": "2026-12-20T15:36:59Z",
+ "updated": "2026-12-20T19:38:08Z",
  "articles": [
+  {
+   "id": "13e0bc3a29e7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+   "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
+   "date": "Sun, 20 Dec 2026 20:19:31 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:02.397737+00:00"
+  },
+  {
+   "id": "76241a2d1b82",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Cendrillon » réenchantée en podcast sur Radio France, avec une marraine féministe et un prince déconstruit",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/20/cendrillon-reenchantee-en-podcast-sur-radio-france-avec-une-marraine-feministe-et-un-prince-deconstruit_6823765_3246.html",
+   "date": "Sun, 20 Dec 2026 17:00:21 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:02.397819+00:00"
+  },
+  {
+   "id": "88419a53b560",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
+   "link": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html",
+   "date": "Sun, 20 Dec 2026 16:08:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:02.397856+00:00"
+  },
+  {
+   "id": "2ca1c964265d",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Battu par Sochaux, pensionnaire de Ligue 2, l’ambitieux Paris FC tombe de haut en Coupe de France",
+   "link": "https://www.lemonde.fr/sport/article/2026/12/20/battu-par-sochaux-pensionnaire-de-ligue-2-l-ambitieux-paris-fc-tombe-de-haut-en-coupe-de-france_6823778_3242.html",
+   "date": "Sun, 20 Dec 2026 19:02:23 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:02.397972+00:00"
+  },
+  {
+   "id": "8c353810db89",
+   "site": "Associated Press of Pakistan",
+   "country": "Pakistan",
+   "title": "Saudi Ambassador lauds Murree’s scenic beauty, development efforts during visit",
+   "link": "https://www.app.com.pk/domestic/saudi-ambassador-lauds-murrees-scenic-beauty-development-efforts-during-visit/",
+   "date": "Sun, 20 Dec 2026 16:38:53 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:31.807300+00:00"
+  },
+  {
+   "id": "2bf3fb07a7fc",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "آئی ایل ٹی 20 فائنل، ابو ظہبی نائٹ رائیڈر نے گلف جائنٹس کو ہرا کر ٹائٹل جیت لیا",
+   "link": "https://www.humnews.pk/news/1000865/",
+   "date": "Sun, 20 Dec 2026 23:58:15 +0500",
+   "matched": [
+    "ابوظبی",
+    "دبئی",
+    "ابو ظہبی"
+   ],
+   "found": "2026-12-20T19:36:34.142160+00:00"
+  },
+  {
+   "id": "c3e4e2a66d37",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Los mejores cómics de diciembre: nombrar a los desaparecidos, pequeños gestos tras el apocalipsis y el indispensable Krazy Kat",
+   "link": "https://elpais.com/babelia/2026-12-19/los-mejores-comics-de-diciembre-nombrar-a-los-desaparecidos-pequenos-gestos-tras-el-apocalipsis-y-el-indispensable-krazy-kat.html",
+   "date": "Sat, 19 Dec 2026 04:30:01 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-20T19:36:53.221308+00:00"
+  },
+  {
+   "id": "1ac45550ad69",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "2019 yılında futbolu bırakmıştı, zor durumdaki kulüp için 40 yaşında geri döndü",
+   "link": "https://www.sozcu.com.tr/2019-yilinda-futbolu-birakmisti-zor-durumdaki-kulup-icin-40-yasinda-geri-dondu-p392256",
+   "date": "Sun, 20 Dec 2026 19:23:01 +0300",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:36:57.588204+00:00"
+  },
+  {
+   "id": "7b8891b9a9ae",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
+   "link": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts",
+   "date": "Sun, 20 Dec 2026 18:32:20 GMT",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-20T19:37:09.137883+00:00"
+  },
+  {
+   "id": "b694d4e39ff9",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "Senate extends surveillance power without new safeguards for Americans",
+   "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
+   "date": "Sun, 20 Dec 2026 12:46:44 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T19:37:12.299743+00:00"
+  },
   {
    "id": "3f1189b0d1e1",
    "site": "Le Monde",
@@ -3511,127 +3633,6 @@
     "ZEA"
    ],
    "found": "2026-12-16T05:55:28.233525+00:00"
-  },
-  {
-   "id": "a207a829f5a8",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-   "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-   "date": "Wed, 16 Dec 2026 04:44:00 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T05:55:28.747246+00:00"
-  },
-  {
-   "id": "2f79ce04d7db",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "3 otomotiv devinin efsane tasarımcısı hayatını kaybetti",
-   "link": "https://www.sozcu.com.tr/3-otomotiv-devinin-efsane-tasarimcisi-hayatini-kaybetti-p390010",
-   "date": "Wed, 16 Dec 2026 08:38:53 +0300",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T05:55:58.716923+00:00"
-  },
-  {
-   "id": "0cb146ed20e4",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
-   "link": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict",
-   "date": "Wed, 16 Dec 2026 00:45:11 GMT",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-16T05:56:09.343307+00:00"
-  },
-  {
-   "id": "7ee14b55a0cd",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong to test emergency mobile alerts after response time cut to 15 minutes",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378246/hong-kong-test-15-minute-emergency-mobile-alerts-sai-kung",
-   "date": "Wed, 16 Dec 2026 03:45:03 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T04:07:32.721268+00:00"
-  },
-  {
-   "id": "f1100d64f194",
-   "site": "El País",
-   "country": "Spain",
-   "title": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-   "link": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
-   "date": "Tue, 15 Dec 2026 11:32:06 GMT",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-16T04:08:09.267764+00:00"
-  },
-  {
-   "id": "8d00df3e680b",
-   "site": "El País",
-   "country": "Spain",
-   "title": "Los 10 mejores cómics de 2026",
-   "link": "https://elpais.com/babelia/2026-12-12/los-10-mejores-comics-de-2026.html",
-   "date": "Sat, 12 Dec 2026 04:30:01 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T04:08:09.268173+00:00"
-  },
-  {
-   "id": "47b2df43169d",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-   "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-   "date": "Wed, 16 Dec 2026 01:50:29 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T04:08:20.981059+00:00"
-  },
-  {
-   "id": "7d307551b305",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Cummins ruled out of Adelaide Test, Kiwis lose pace ace for series",
-   "link": "https://www.smh.com.au/sport/cricket/pat-cummins-ruled-out-of-adelaide-test-20261216-p61mtw.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Wed, 16 Dec 2026 14:08:06 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T03:42:51.034525+00:00"
-  },
-  {
-   "id": "50f3392647dc",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-   "link": "https://www.smh.com.au/world/oceania/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster-20261216-p61myb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Wed, 16 Dec 2026 13:23:21 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T03:42:51.034694+00:00"
-  },
-  {
-   "id": "599a59b6fbf5",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Vapiano team opens Ascot restaurant – and it’s definitely not a Vapiano",
-   "link": "https://www.smh.com.au/goodfood/brisbane-eating-out/vapiano-team-opens-ascot-restaurant-and-it-s-definitely-not-a-vapiano-20261216-p61hop.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Wed, 16 Dec 2026 12:48:00 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T03:42:51.034798+00:00"
   }
  ]
 }
