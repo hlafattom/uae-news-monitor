@@ -1,6 +1,234 @@
 {
- "updated": "2026-12-20T09:58:01Z",
+ "updated": "2026-12-20T15:36:59Z",
  "articles": [
+  {
+   "id": "3f1189b0d1e1",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les escargots de mer, tels des décorateurs attentifs, choisissent eux-mêmes leurs plus beaux atours",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/20/les-escargots-de-mer-tels-des-decorateurs-attentifs-choisissent-eux-memes-leurs-plus-beaux-atours_6823752_1650684.html",
+   "date": "Sun, 20 Dec 2026 15:30:05 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:07.450420+00:00"
+  },
+  {
+   "id": "e2938b2e0bf6",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
+   "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
+   "date": "Sun, 20 Dec 2026 11:00:09 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:07.450708+00:00"
+  },
+  {
+   "id": "6d4a87197d4b",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "„Nicht normales Niveau“ - Poulsen schonungslos ehrlich über den HSV",
+   "link": "https://www.bild.de/sport/fussball/hsv-poulsen-schonungslos-ehrlich-nicht-normales-niveau-6b279c580cf392f75acba023",
+   "date": "Sun, 20 Dec 2026 14:26:05 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:10.049861+00:00"
+  },
+  {
+   "id": "97112f2cb4d2",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "»Tatort« heute mit Ulrich Tukur: »Murot und das Gespenst« im Schnellcheck",
+   "link": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss",
+   "date": "Sun, 20 Dec 2026 15:28:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:12.012068+00:00"
+  },
+  {
+   "id": "635e2beadcc8",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Hendrik Holt: Der Herr Konsul ist auf der Flucht. Und lebt unter Palmen und in Luxussuiten",
+   "link": "https://www.spiegel.de/panorama/justiz/hendrik-holt-spiegel-trifft-fluechtigen-millionenbetrueger-in-dubai-a-5174af45-5b2e-439b-888e-d5f653871a6c#ref=rss",
+   "date": "Sun, 20 Dec 2026 11:41:00 +0100",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T15:35:12.012843+00:00"
+  },
+  {
+   "id": "a5fd7d448188",
+   "site": "Siasat",
+   "country": "India",
+   "title": "India U-19 women win Asia Cup, refuse trophy from ACC chief Naqvi",
+   "link": "https://www.siasat.com/india-u-19-women-win-asia-cup-refuse-trophy-from-acc-chief-naqvi-3605055/",
+   "date": "Sun, 20 Dec 2026 15:16:31 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T15:35:15.453633+00:00"
+  },
+  {
+   "id": "e19ac9094dce",
+   "site": "Siasat",
+   "country": "India",
+   "title": "NCB seizes 101 kg hybrid ganja worth Rs 36 cr at Bengaluru airport",
+   "link": "https://www.siasat.com/ncb-seizes-101-kg-hybrid-ganja-worth-rs-36-cr-at-bengaluru-airport-3605026/",
+   "date": "Sun, 20 Dec 2026 14:18:47 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:15.453981+00:00"
+  },
+  {
+   "id": "0888966770b3",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Indian couple found dead at Dubai home, police investigate",
+   "link": "https://www.siasat.com/indian-couple-found-dead-at-dubai-home-police-investigate-3604813/",
+   "date": "Sun, 20 Dec 2026 10:35:28 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T15:35:15.454806+00:00"
+  },
+  {
+   "id": "261a4435c90b",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Les femmes candidates prises pour cible sur les réseaux sociaux",
+   "link": "https://www.lavieeco.com/pouvoirs/les-femmes-candidates-prises-pour-cible-sur-les-reseaux-sociaux/",
+   "date": "Sun, 20 Dec 2026 15:16:36 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:35:30.816906+00:00"
+  },
+  {
+   "id": "7bfc818548f5",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
+   "link": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+   "date": "Sun, 20 Dec 2026 19:49:53 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T15:35:33.709661+00:00"
+  },
+  {
+   "id": "0079fcea45da",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+   "link": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "date": "Sun, 20 Dec 2026 17:57:14 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-20T15:35:33.710903+00:00"
+  },
+  {
+   "id": "1d5994d26683",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایئر انڈیا کے طیاروں کے پرزے غائب، مبینہ چوری کا نیٹ ورک کیسے چلتا رہا؟",
+   "link": "https://www.humnews.pk/news/1000849/",
+   "date": "Sun, 20 Dec 2026 17:34:20 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-20T15:35:35.774246+00:00"
+  },
+  {
+   "id": "b29f8570ab15",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بھارت کی انڈر 19 ویمنز ٹیم نے ایشیا کپ جیت لیا، محسن نقوی سے ٹرافی لینے سے انکار",
+   "link": "https://www.humnews.pk/news/1000851/",
+   "date": "Sun, 20 Dec 2026 18:27:48 +0500",
+   "matched": [
+    "دبئی"
+   ],
+   "found": "2026-12-20T15:35:35.774956+00:00"
+  },
+  {
+   "id": "97f0a9d34427",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "حوثیوں کا سعودی گیس کمپنی پر حملہ، اتحاد نے راس عیسیٰ میں 3 بحری جہاز تباہ کر دیے",
+   "link": "https://www.humnews.pk/news/1000843/",
+   "date": "Sun, 20 Dec 2026 15:20:12 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-20T15:35:35.775416+00:00"
+  },
+  {
+   "id": "e1403346fbee",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+   "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+   "date": "Sun, 20 Dec 2026 10:59:25 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-20T15:35:43.921767+00:00"
+  },
+  {
+   "id": "940646cdc1cc",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Un fisio estará con Lamine Yamal en sus vacaciones de Navidad en Dubai",
+   "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261220/11713294/lamine-yamal-navidad-dubai-globe-soccer-awards.html",
+   "date": "20 Dec 2026 10:26:25 +0100",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T15:35:56.078674+00:00"
+  },
+  {
+   "id": "9250b39fb1a6",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
+   "date": "Sun, 20 Dec 2026 12:00:10 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:36:10.157702+00:00"
+  },
+  {
+   "id": "c7577bd58a85",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "College Football Playoff delivers everything we love about this beautifully chaotic sport in one wild weekend",
+   "link": "https://www.foxnews.com/outkick-sports/college-football-playoff-delivers-everything-love-beautifully-chaotic-sport-wild-weekend",
+   "date": "Sun, 20 Dec 2026 08:05:33 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:36:13.162360+00:00"
+  },
+  {
+   "id": "8d882345e4df",
+   "site": "CBS News",
+   "country": "USA",
+   "title": "Senate approves spy authority while defense bill falls short",
+   "link": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+   "date": "Sun, 20 Dec 2026 09:08:54 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T15:36:14.894225+00:00"
+  },
   {
    "id": "20b066841892",
    "site": "Sydney Morning Herald",
@@ -3404,235 +3632,6 @@
     "EAU"
    ],
    "found": "2026-12-16T03:42:51.034798+00:00"
-  },
-  {
-   "id": "3b4ed34a04e2",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html",
-   "date": "Tue, 15 Dec 2026 22:55:25 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T03:42:55.505249+00:00"
-  },
-  {
-   "id": "b3fb664d0cff",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
-   "date": "Tue, 15 Dec 2026 21:40:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T03:42:55.505303+00:00"
-  },
-  {
-   "id": "ce68cea18a82",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-   "link": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
-   "date": "Wed, 16 Dec 2026 01:48:05 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T03:43:02.103844+00:00"
-  },
-  {
-   "id": "31c56b2ce71b",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "'X The League' creator bets on social media for new K-brand marketplace",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261216/x-the-league-creator-bets-on-social-media-for-new-k-brand-marketplace?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 03:42:04 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T03:43:16.966938+00:00"
-  },
-  {
-   "id": "aea16eafff52",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘A long time coming’: 29 manslaughter charges laid 16 years after New Zealand Pike River mine disaster",
-   "link": "https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
-   "date": "Wed, 16 Dec 2026 03:14:35 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T03:44:02.196597+00:00"
-  },
-  {
-   "id": "2c0d6b3d2f4a",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
-   "link": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
-   "date": "Tue, 15 Dec 2026 21:58:42 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T03:44:04.323083+00:00"
-  },
-  {
-   "id": "6ce7bc2f70be",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "UE : le Parlement européen sonde son avenir, dans un exercice de politique-fiction très noir",
-   "link": "https://www.lemonde.fr/international/article/2026/12/15/ue-le-parlement-europeen-sonde-son-avenir-dans-un-exercice-de-politique-fiction-tres-noir_6821861_3210.html",
-   "date": "Tue, 15 Dec 2026 16:30:05 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-15T23:09:33.727488+00:00"
-  },
-  {
-   "id": "e5686c471966",
-   "site": "La Vanguardia",
-   "country": "Spain",
-   "title": "Los actores y actrices de 'La bola negra' celebran las 20 nominaciones a los Goya: “¡Viva el cine español!”",
-   "link": "https://www.lavanguardia.com/gente/20261215/11709437/actores-actrices-bola-negra-celebran-20-nominaciones-goya-viva-cine-espanol.html",
-   "date": "15 Dec 2026 23:06:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-15T23:10:33.317628+00:00"
-  },
-  {
-   "id": "2d6cdf3e7a9b",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Winners of 15th Global Korea Awards — 1",
-   "link": "https://www.koreatimes.co.kr/southkorea/society/20261216/winners-of-15th-global-korea-awards-1?utm_source=rss",
-   "date": "Tue, 15 Dec 2026 22:22:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-15T22:22:08.059384+00:00"
-  },
-  {
-   "id": "babbcc75a5e3",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
-   "date": "Tue, 15 Dec 2026 20:00:09 +0100",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T21:23:43Z"
-  },
-  {
-   "id": "9adf8035a59f",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "L’Europe est submergée par les effets d’un « tsunami » de cocaïne, selon le rapport d’une agence internationale",
-   "link": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
-   "date": "Tue, 15 Dec 2026 19:48:27 +0100",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T21:23:43Z"
-  },
-  {
-   "id": "694777b175fc",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Russia and Ukraine free 1,000 prisoners of war",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-   "date": "Tue, 15 Dec 2026 19:58:29 +0000",
-   "keywords": [
-    "UAE"
-   ],
-   "found": "2026-12-15T21:24:15Z"
-  },
-  {
-   "id": "57c073f22b98",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "We tested thousands of holiday gifts. These 150 made the cut",
-   "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
-   "date": "Fri, 04 Dec 2026 16:04:08 GMT",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T21:24:58Z"
-  },
-  {
-   "id": "6de848368a38",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Six mois dans la maison rose et bleue » : souvenirs arc-en-ciel dans le Mexico des années 1990",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/15/six-mois-dans-la-maison-rose-et-bleue-souvenirs-arc-en-ciel-dans-le-mexico-des-annees-1990_6821872_3246.html",
-   "date": "Tue, 15 Dec 2026 17:00:12 +0100",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:39:53Z"
-  },
-  {
-   "id": "f7088747b613",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Russia and Ukraine undertake major prisoner swap in Belarus",
-   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
-   "date": "Tue, 15 Dec 2026 15:07:14 +0000",
-   "keywords": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-15T19:40:01Z"
-  },
-  {
-   "id": "c7728f9a4c83",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "From a rapper to US lawmakers, anti-Chinese  rhetoric often ignores the facts",
-   "link": "https://www.scmp.com/opinion/world-opinion/article/3378106/rapper-us-lawmakers-anti-chinese-rhetoric-often-ignores-facts",
-   "date": "Tue, 15 Dec 2026 12:30:05 +0000",
-   "keywords": [
-    "ZEA"
-   ],
-   "found": "2026-12-15T19:40:01Z"
-  },
-  {
-   "id": "367c0f2dcca6",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong ends Dubai’s streak to win ‘world’s leading airport’ in 2026 travel awards",
-   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378201/hong-kong-ends-dubais-streak-win-worlds-leading-airport-2026-travel-awards",
-   "date": "Tue, 15 Dec 2026 12:26:16 +0000",
-   "keywords": [
-    "Dubai"
-   ],
-   "found": "2026-12-15T19:40:01Z"
-  },
-  {
-   "id": "6ae3ad036e65",
-   "site": "Siasat",
-   "country": "India",
-   "title": "UAE: Indian student dies hours before receiving sports awards",
-   "link": "https://www.siasat.com/uae-indian-student-dies-hours-before-receiving-sports-awards-3602040/",
-   "date": "Tue, 15 Dec 2026 15:38:13 +0000",
-   "keywords": [
-    "UAE",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-15T19:40:02Z"
-  },
-  {
-   "id": "c462eb2c3d37",
-   "site": "India TV News",
-   "country": "India",
-   "title": "Jonathan Trott officially takes charge as Bangladesh head coach after Phil Simmons' exit",
-   "link": "https://www.indiatvnews.com/sports/cricket/jonathan-trott-officially-takes-charge-as-bangladesh-head-coach-after-phil-simmons-exit-2026-12-15-1061932",
-   "date": "Tue, 15 Dec 2026 16:01:32 +0530",
-   "keywords": [
-    "ZEA"
-   ],
-   "found": "2026-12-15T19:40:04Z"
   }
  ]
 }
