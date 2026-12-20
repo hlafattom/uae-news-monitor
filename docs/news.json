@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-19T23:49:02Z",
+ "updated": "2026-12-20T03:49:32Z",
  "articles": [
+  {
+   "id": "200469b6384f",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Adelaide Test day four LIVE updates: Boland strikes first ball after lunch as pitch shows worrying signs; Aussies sweat on star injured duo",
+   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-four-live-updates-aussies-out-for-quick-wickets-as-black-caps-look-to-build-lead-20261220-p61npx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 20 Dec 2026 14:22:57 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-20T03:47:42.094894+00:00"
+  },
+  {
+   "id": "8acb6e1ae16b",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Home Affairs architect demands answers from Burke over ‘serious flaws’ exposed by Bondi inquiry",
+   "link": "https://www.smh.com.au/politics/federal/home-affairs-architect-demands-answers-from-burke-over-serious-flaws-exposed-by-bondi-inquiry-20261220-p61nrg.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
+   "date": "Sun, 20 Dec 2026 11:48:07 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T03:47:42.335074+00:00"
+  },
+  {
+   "id": "37deb105d633",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Plus de 30 000 spectateurs au stade Chaban-Delmas pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau record",
+   "link": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html",
+   "date": "Sun, 20 Dec 2026 04:26:03 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T03:47:45.142946+00:00"
+  },
+  {
+   "id": "b4c505de364b",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Nach Beauty-Eingriff - Fiese Haar-Witze über Jimi Blue bei „Schlag den Star“",
+   "link": "https://www.bild.de/unterhaltung/nach-beauty-eingriff-fiese-haar-witze-ueber-jimi-blue-bei-schlag-den-star-6b27219ab95cbfb855acca0a",
+   "date": "Sun, 20 Dec 2026 02:02:49 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T03:47:46.819437+00:00"
+  },
+  {
+   "id": "e48cdf266c12",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Bustling City returns sooner than expected as Hayes scratches turf itch with dirt specialist",
+   "link": "https://www.scmp.com/sport/racing/article/3378733/bustling-city-returns-sooner-expected-hayes-scratches-turf-itch-dirt-specialist",
+   "date": "Sun, 20 Dec 2026 01:48:50 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-20T03:47:52.435262+00:00"
+  },
+  {
+   "id": "941d40d68625",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Food exports surge 23.96pc",
+   "link": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc",
+   "date": "Sun, 20 Dec 2026 07:20:29 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T03:48:12.918621+00:00"
+  },
+  {
+   "id": "c5c61ae2970d",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "UN deadlock opens door to historic interim appointment",
+   "link": "https://www.dawn.com/news/2052484/un-deadlock-opens-door-to-historic-interim-appointment",
+   "date": "Sun, 20 Dec 2026 08:23:15 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-20T03:48:12.918801+00:00"
+  },
+  {
+   "id": "492697e2960d",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Rice proceeds cross $1bn",
+   "link": "https://www.dawn.com/news/2052499/rice-proceeds-cross-1bn",
+   "date": "Sun, 20 Dec 2026 04:51:39 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-20T03:48:12.918958+00:00"
+  },
+  {
+   "id": "3b50c3626252",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Iconic Guggenheim Museum lays off 14 percent of its New York staff just a week after opening $1 billion boondoggle in Abu Dhabi",
+   "link": "https://www.dailymail.com/news/article-16382289/Guggenheim-Museum-lays-billion-Abu-Dhabi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Sun, 20 Dec 2026 02:32:05 GMT",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-20T03:48:41.817701+00:00"
+  },
   {
    "id": "822c9c7ad900",
    "site": "Le Monde",
@@ -3520,67 +3628,6 @@
     "دوب"
    ],
    "found": "2026-12-15T19:40:21Z"
-  },
-  {
-   "id": "9efcf7ec016d",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Russia and Ukraine conduct largest prisoner swap of war",
-   "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-   "date": "Tue, 15 Dec 2026 16:18:17 +0000",
-   "keywords": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-15T19:40:29Z"
-  },
-  {
-   "id": "d51cea47c391",
-   "site": "La Vanguardia",
-   "country": "Spain",
-   "title": "La banca bloquea movimientos sospechosos con tarjetas ante el ciberataque a Redsys",
-   "link": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
-   "date": "15 Dec 2026 13:00:58 +0100",
-   "keywords": [
-    "UEA"
-   ],
-   "found": "2026-12-15T19:40:42Z"
-  },
-  {
-   "id": "4c9affce39cc",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Trump official who revoked visas charged with stealing passport database information",
-   "link": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
-   "date": "Tue, 15 Dec 2026 17:45:26 GMT",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:57Z"
-  },
-  {
-   "id": "4d99537c6a85",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "I’m a professional cat-sitter. Here are the gifts I’d give the cat lovers in my life",
-   "link": "https://www.theguardian.com/thefilter-us/2026/dec/15/best-gifts-cat-lovers",
-   "date": "Tue, 15 Dec 2026 16:15:01 GMT",
-   "keywords": [
-    "EAU"
-   ],
-   "found": "2026-12-15T19:40:57Z"
-  },
-  {
-   "id": "74f6654bb9a0",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘I know what it means to wake up without water’: the growing crisis of scarcity",
-   "link": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-   "date": "Mon, 14 Dec 2026 19:20:29 GMT",
-   "keywords": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-15T19:40:57Z"
   }
  ]
 }
