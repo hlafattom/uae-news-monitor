@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T22:53:31Z",
+ "updated": "2026-12-21T01:53:31Z",
  "articles": [
+  {
+   "id": "3ce56e07f64f",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Black Caps star misses 'crucial' catch",
+   "link": "https://www.smh.com.au/national/black-caps-star-misses-crucial-catch-20261221-p61nza.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Mon, 21 Dec 2026 12:18:30 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T01:51:34.986650+00:00"
+  },
+  {
+   "id": "a8d845cc0e1e",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
+   "link": "https://www.scmp.com/presented/news/hong-kong/topics/principals-forum/article/3378639/principals-forum-unites-school-leaders-strengthen-youth-wellbeing-ai-driven-era",
+   "date": "Sun, 20 Dec 2026 23:00:11 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T01:51:43.528159+00:00"
+  },
+  {
+   "id": "dc9f6faf01bb",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Not at your service... staff shortage means cathedrals don't have enough bishops",
+   "link": "https://www.dailymail.com/news/article-16384291/shortage-cathedrals-bishops.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 20 Dec 2026 22:46:16 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T01:52:37.100086+00:00"
+  },
   {
    "id": "a01c31f09274",
    "site": "Sydney Morning Herald",
@@ -3598,42 +3634,6 @@
     "EAU"
    ],
    "found": "2026-12-16T07:40:31.632297+00:00"
-  },
-  {
-   "id": "cf46ec15f081",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "’میں نے سوچ لیا تھا آج گھر واپس جانا ممکن نہیں‘، اے پی ایس پشاور سانحے میں زندہ بچ جانے والے طالب علم کی آپ بیتی",
-   "link": "https://www.humnews.pk/news/1000670/",
-   "date": "Wed, 16 Dec 2026 12:37:29 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-16T07:40:31.632620+00:00"
-  },
-  {
-   "id": "ed872f570944",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Sane'den Galatasaray'ı şaşırtan karar: Biletleri iptal etti",
-   "link": "https://www.sozcu.com.tr/saneden-galatasarayi-sasirtan-karar-biletleri-iptal-etti-p390024",
-   "date": "Wed, 16 Dec 2026 09:07:43 +0300",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-16T07:40:52.174961+00:00"
-  },
-  {
-   "id": "ab7db4ca39c7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Les films à l’affiche : « Dune », « Route algéricaine », « Carmen, l’oiseau rebelle », « La Bola Negra », « Avengers : Doomsday »…",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/16/les-films-a-l-affiche-dune-route-algericaine-carmen-l-oiseau-rebelle-la-bola-negra-avengers-doomsday_6822094_3246.html",
-   "date": "Wed, 16 Dec 2026 04:30:09 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T05:54:56.804033+00:00"
   }
  ]
 }
