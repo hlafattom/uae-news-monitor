@@ -1,6 +1,295 @@
 {
- "updated": "2026-12-21T01:53:31Z",
+ "updated": "2026-12-21T08:29:32Z",
  "articles": [
+  {
+   "id": "4f1a9a61b213",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Black Caps make history: Unproven attack leads NZ to first Adelaide Test win",
+   "link": "https://www.smh.com.au/sport/cricket/live-australia-hoping-for-more-head-heroics-in-adelaide-as-kiwis-set-record-run-chase-20261221-p61nw1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Mon, 21 Dec 2026 19:24:55 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T08:26:54.032896+00:00"
+  },
+  {
+   "id": "735c96d81915",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+   "link": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
+   "date": "Mon, 21 Dec 2026 05:30:52 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:00.734437+00:00"
+  },
+  {
+   "id": "ac4be0a24a9f",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+   "date": "Mon, 21 Dec 2026 06:41:26 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:00.734514+00:00"
+  },
+  {
+   "id": "55e66132895c",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
+   "date": "Mon, 21 Dec 2026 06:00:25 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:00.734578+00:00"
+  },
+  {
+   "id": "841ecd8f829f",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Hausse de la mortalité infantile : « Le débat, tel qu’il est politisé, masque l’éléphant dans la pièce : l’état des services de soins critiques néonatals »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/21/hausse-de-la-mortalite-infantile-le-debat-tel-qu-il-est-politise-masque-l-elephant-dans-la-piece-l-etat-des-services-de-soins-critiques-neonatals_6824045_3224.html",
+   "date": "Mon, 21 Dec 2026 08:02:30 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:00.734754+00:00"
+  },
+  {
+   "id": "efcc1b46945b",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Quallen-Invasion vor Philippinen - Goldene, lebende Wolke im Ozean",
+   "link": "https://www.bild.de/leben-wissen/haustiere/quallen-invasion-vor-philippinen-goldene-lebende-wolke-im-ozean-6b28d207b95cbfb855ace35a",
+   "date": "Mon, 21 Dec 2026 08:45:49 CET",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T08:27:02.185070+00:00"
+  },
+  {
+   "id": "76ef55565aea",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Why Amanpuri, Aman’s first resort, remains a luxury landmark in Phuket 38 years on",
+   "link": "https://www.scmp.com/magazines/style/lifestyle/travel-hotels/article/3378795/why-amanpuri-amans-first-resort-remains-luxury-landmark-phuket-38-years",
+   "date": "Mon, 21 Dec 2026 04:00:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:08.944866+00:00"
+  },
+  {
+   "id": "2a50c14929fd",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea taps J-Pop sensation CUTIE STREET to attract young Japanese tourists",
+   "link": "https://www.koreatimes.co.kr/entertainment/music/20261221/korea-taps-j-pop-sensation-cutie-street-to-attract-young-japanese-tourists?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:28.765561+00:00"
+  },
+  {
+   "id": "f8bfbaaec8da",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "[PHOTO] Inaugural French-Korean scientific prize awarded for quantum research",
+   "link": "https://www.koreatimes.co.kr/lifestyle/people-events/20261221/photo-inaugural-french-korean-scientific-prize-awarded-for-quantum-research?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:28.765745+00:00"
+  },
+  {
+   "id": "1364a5842eed",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Outfielder Bae Jung-dae joins Bears in sign-and-trade",
+   "link": "https://www.koreatimes.co.kr/sports/20261221/outfielder-bae-jung-dae-joins-bears-in-sign-and-trade?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-21T08:27:28.765833+00:00"
+  },
+  {
+   "id": "230f08dfff54",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Gangnam Unni opens 2nd Seoul center to woo beauty tourists",
+   "link": "https://www.koreatimes.co.kr/lifestyle/trends/20261221/gangnam-unni-opens-2nd-seoul-center-to-woo-beauty-tourists?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:28.766077+00:00"
+  },
+  {
+   "id": "7369b0c7824b",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Olive Young opens 3rd US store as K-beauty popularity booms",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261221/olive-young-opens-3rd-us-store-as-k-beauty-popularity-booms?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:28.766305+00:00"
+  },
+  {
+   "id": "9670b7f884d0",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "TUESDAY, Dec. 22, 2026",
+   "link": "https://www.koreatimes.co.kr/opinion/todayinhistory/20261221/tuesday-dec-22-2026?utm_source=rss",
+   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:28.766781+00:00"
+  },
+  {
+   "id": "166eb6979135",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Hafeez questions PSL’s overseas spending, says local players being undervalued",
+   "link": "https://www.dawn.com/news/2052768/hafeez-questions-psls-overseas-spending-says-local-players-being-undervalued",
+   "date": "Mon, 21 Dec 2026 10:52:26 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T08:27:38.981299+00:00"
+  },
+  {
+   "id": "b8d0d302f375",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "5 killed, 4 injured as van plunges into ravine in Lower Kohistan",
+   "link": "https://www.dawn.com/news/2052776/5-killed-4-injured-as-van-plunges-into-ravine-in-lower-kohistan",
+   "date": "Mon, 21 Dec 2026 12:20:38 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-21T08:27:38.981619+00:00"
+  },
+  {
+   "id": "baeb0056297b",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Multan Sultans coach Tim Paine says reported $15m offer for Travis Head is 'staggering'",
+   "link": "https://www.dawn.com/news/2052762/multan-sultans-coach-tim-paine-says-reported-15m-offer-for-travis-head-is-staggering",
+   "date": "Mon, 21 Dec 2026 10:19:43 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T08:27:38.982094+00:00"
+  },
+  {
+   "id": "e4d736e93565",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
+   "link": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
+   "date": "Mon, 21 Dec 2026 09:23:20 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T08:27:38.982711+00:00"
+  },
+  {
+   "id": "b4ba674fc5e4",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
+   "link": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+   "date": "Mon, 21 Dec 2026 08:15:51 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:38.983258+00:00"
+  },
+  {
+   "id": "10f027ed16d7",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "آبنائے ہرمز میں دو بحری جہازوں پر میزائل حملے، جہازوں نے آگ پکڑ لی",
+   "link": "https://www.humnews.pk/news/1000871/",
+   "date": "Mon, 21 Dec 2026 11:20:50 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-21T08:27:40.391493+00:00"
+  },
+  {
+   "id": "813143cb2b28",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "وسیم اکرم اور نوجوت سنگھ سدھو کی ایک اور ویڈیو وائرل ہو گئی",
+   "link": "https://www.humnews.pk/news/1000873/",
+   "date": "Mon, 21 Dec 2026 12:28:21 +0500",
+   "matched": [
+    "دبئی",
+    "EAU"
+   ],
+   "found": "2026-12-21T08:27:40.392187+00:00"
+  },
+  {
+   "id": "d50a2fd2348f",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Britain's prettiest villages to visit this winter, from the charming Cotswolds to Scottish lochs - with cosy cottages, traditional pubs with roaring fires and barely a tourist in sight",
+   "link": "https://www.dailymail.com/travel/article-16379891/uk-prettiest-villages-winter-england-wales-scotland.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Mon, 21 Dec 2026 08:12:54 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:28:41.293338+00:00"
+  },
+  {
+   "id": "89e02addfca2",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "How posh is YOUR Christmas? Find out with LADY SYBILLA HART's ultimate quiz if your friends think old-money or nouveau (and the tree, meat and gifts are SUCH a giveaway). You may be shocked...",
+   "link": "https://www.dailymail.com/lifestyle/article-16373643/How-posh-Christmas-LADY-SYBILLA-HARTs-ultimate-quiz-friends-think-old-money-nouveau-tree-meat-gifts-giveaway-You-shocked.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Mon, 21 Dec 2026 01:12:23 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T08:28:41.294052+00:00"
+  },
+  {
+   "id": "e4f1aa83de26",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Premier League: 10 talking points from the weekend’s action",
+   "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+   "date": "Mon, 21 Dec 2026 06:00:30 GMT",
+   "matched": [
+    "Emirates"
+   ],
+   "found": "2026-12-21T08:28:41.973550+00:00"
+  },
+  {
+   "id": "e355b19c085b",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/21/2027-war-fatigue-peace-ukraine-gaza-sudan-iran-conflict",
+   "date": "Mon, 21 Dec 2026 06:00:30 GMT",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-21T08:28:41.974838+00:00"
+  },
   {
    "id": "3ce56e07f64f",
    "site": "Sydney Morning Herald",
@@ -3340,300 +3629,6 @@
     "Dubai"
    ],
    "found": "2026-12-16T11:50:04.486785+00:00"
-  },
-  {
-   "id": "38bc4196f356",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Minéraux critiques : L’IMIS propose une doctrine pour faire du Maroc un pays « connecteur »",
-   "link": "https://www.lavieeco.com/affaires/secteurs/mineraux-critiques-limis-propose-une-doctrine-pour-faire-du-maroc-un-pays-connecteur/",
-   "date": "Wed, 16 Dec 2026 11:23:36 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:50:26.217392+00:00"
-  },
-  {
-   "id": "943ad0bce169",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Cummins ruled out of Adelaide Test",
-   "link": "https://www.smh.com.au/national/cummins-ruled-out-of-adelaide-test-20261216-p61n3q.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Wed, 16 Dec 2026 21:04:40 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T11:22:32.708899+00:00"
-  },
-  {
-   "id": "7b2b58cb9036",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n’a pas décidé si elle défilera",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/16/manifestation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-entre-la-place-de-la-republique-et-de-la-nation_6822171_3224.html",
-   "date": "Wed, 16 Dec 2026 10:15:24 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:22:38.402740+00:00"
-  },
-  {
-   "id": "b2a0a9f7edcc",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Fregatte F126: Damen-Werft verklagt Bund auf knapp 2,3 Milliarden Euro",
-   "link": "https://www.spiegel.de/politik/deutschland/fregatte-f126-damen-werft-verklagt-bund-auf-knapp-2-3-milliarden-euro-a-a1b3deb0-1539-4918-bc3b-09acc96d623f#ref=rss",
-   "date": "Wed, 16 Dec 2026 11:29:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:22:42.599787+00:00"
-  },
-  {
-   "id": "dea3e0c63d27",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong, mainland China and Australia seize 100m illicit cigarettes in huge bust",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378342/hong-kong-mainland-china-and-australia-seize-100m-illicit-cigarettes-huge-bust",
-   "date": "Wed, 16 Dec 2026 11:20:45 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:22:46.003662+00:00"
-  },
-  {
-   "id": "d5a30e5f433d",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Shah Rukh Khan to light up Burj Khalifa with King’s Arabic song",
-   "link": "https://www.siasat.com/shah-rukh-khan-to-light-up-burj-khalifa-with-kings-arabic-song-3602440/",
-   "date": "Wed, 16 Dec 2026 09:11:08 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-16T11:22:47.033918+00:00"
-  },
-  {
-   "id": "812c27a9febe",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Economic Coordination Committee approves grants worth Rs93bn for housing, security-related expenses",
-   "link": "https://www.dawn.com/news/2051647/economic-coordination-committee-approves-grants-worth-rs93bn-for-housing-security-related-expenses",
-   "date": "Wed, 16 Dec 2026 16:05:47 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:23:10.742473+00:00"
-  },
-  {
-   "id": "661b2a4f985e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "انگلی، ہاتھ یا بازو جتنا؟ دنیا کا سب سے بڑا بچھو کتنا لمبا نکلا؟",
-   "link": "https://www.humnews.pk/news/1000677/",
-   "date": "Wed, 16 Dec 2026 14:51:05 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-16T11:23:13.368114+00:00"
-  },
-  {
-   "id": "81dcf267c780",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The 50 best TV shows of 2026: No 4 – Small Prophets",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
-   "date": "Wed, 16 Dec 2026 10:00:34 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:23:49.095122+00:00"
-  },
-  {
-   "id": "b73bb8527713",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
-   "link": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
-   "date": "Wed, 16 Dec 2026 09:00:33 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:23:49.095224+00:00"
-  },
-  {
-   "id": "ada16c9e6209",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "EN DIRECT, guerre en Ukraine : Steve Witkoff et Jared Kushner attendus en Biélorussie à l’occasion d’un échange de prisonniers entre Moscou et Kiev",
-   "link": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html",
-   "date": "Wed, 16 Dec 2026 09:57:46 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T08:59:35.812528+00:00"
-  },
-  {
-   "id": "73acb520e4d9",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Juicy goose, pasta, wine: Morocco-born chef’s top Hong Kong restaurants",
-   "link": "https://www.scmp.com/lifestyle/food-drink/article/3378279/juicy-goose-pasta-wine-morocco-born-chefs-top-hong-kong-restaurants",
-   "date": "Wed, 16 Dec 2026 08:15:07 +0000",
-   "matched": [
-    "Dubai",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-16T08:59:44.822387+00:00"
-  },
-  {
-   "id": "213038be806d",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Woowa Brothers to change name to Baemin for customer convenience",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261216/woowa-brothers-to-change-name-to-baemin-for-customer-convenience?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 08:52:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-16T08:59:57.284247+00:00"
-  },
-  {
-   "id": "8f36fc620c16",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE",
-   "link": "https://www.dawn.com/news/2051628/lawmakers-urge-govt-to-issue-clear-policy-statement-on-suspension-of-ubl-operations-in-uae",
-   "date": "Wed, 16 Dec 2026 13:44:05 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates"
-   ],
-   "found": "2026-12-16T09:00:08.370446+00:00"
-  },
-  {
-   "id": "1cb94832d5a0",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "آپ جناح کو کتنا جانتے ہیں؟ کراچی کی منفرد نمائش میں جانیے!",
-   "link": "https://www.humnews.pk/news/1000653/",
-   "date": "Wed, 16 Dec 2026 12:45:13 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-16T09:00:09.412064+00:00"
-  },
-  {
-   "id": "d7365c4c96f0",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Trinny Woodall, 62, confirms she's 'met someone' after joining a dating app three years on from Charles Saatchi split",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16373187/Trinny-Woodall-62-confirms-shes-met-joining-dating-app-three-years-Charles-Saatchi-split.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 16 Dec 2026 08:31:21 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T09:00:48.416649+00:00"
-  },
-  {
-   "id": "64bd3ef52597",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "These are the 20 best new luxury hotels in the world, from a spectacular French private island to a beachfront in Dubai - plus two high-end hideaways in the UK",
-   "link": "https://www.dailymail.com/travel/article-16370919/best-new-luxury-hotels-2026-uk-france-italy-japan.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 16 Dec 2026 07:04:46 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-16T09:00:48.417023+00:00"
-  },
-  {
-   "id": "492e03b9bbb4",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Au Texas, les pom-pom girls des Cowboys de Dallas bataillent pour leurs droits",
-   "link": "https://www.lemonde.fr/international/article/2026/12/16/au-texas-les-pom-pom-girls-des-cowboys-de-dallas-bataillent-pour-leurs-droits_6822030_3210.html",
-   "date": "Wed, 16 Dec 2026 03:30:02 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T07:40:03.711958+00:00"
-  },
-  {
-   "id": "b265e7bf22da",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Violences du 17 octobre : les directeurs de la police et de la gendarmerie nationales défendent l’action de leurs troupes",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/16/violences-du-17-octobre-les-directeurs-de-la-police-et-de-la-gendarmerie-nationales-defendent-l-action-de-leurs-troupes_6822127_3224.html",
-   "date": "Wed, 16 Dec 2026 05:00:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T07:40:03.712124+00:00"
-  },
-  {
-   "id": "20dd26216b30",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "5 Hong Kong civil servants forced to retire under new procedures for underperformers",
-   "link": "https://www.scmp.com/news/hong-kong/politics/article/3378274/5-hong-kong-civil-servants-forced-retire-under-new-procedures-underperformers",
-   "date": "Wed, 16 Dec 2026 06:14:24 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T07:40:10.534715+00:00"
-  },
-  {
-   "id": "0f53ff9b21db",
-   "site": "Siasat",
-   "country": "India",
-   "title": "UAE commits USD 11 million to UN funds for Nepal, Colombia relief",
-   "link": "https://www.siasat.com/uae-commits-usd-11-million-to-un-funds-for-nepal-colombia-relief-3602237/",
-   "date": "Wed, 16 Dec 2026 06:30:40 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-16T07:40:13.021249+00:00"
-  },
-  {
-   "id": "44d02652022e",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Gov't mulling integrating its free AI services with US AI agent Pickle: science minister",
-   "link": "https://www.koreatimes.co.kr/business/tech-science/20261216/govt-mulling-integrating-its-free-ai-services-with-us-ai-agent-pickle-science-minister?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 07:37:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-16T07:40:24.854141+00:00"
-  },
-  {
-   "id": "41a8a6a83328",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Lotte-KAIST Design Center opens",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261216/lotte-kaist-design-center-opens?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 07:37:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-16T07:40:24.854515+00:00"
-  },
-  {
-   "id": "159bb0f7fa74",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پیوٹن کا خطاب، شی جن پنگ کی مہمان نوازی اور مودی کے 'چرچے'، جی 20 میں کیا کچھ ہوا؟",
-   "link": "https://www.humnews.pk/news/1000666/",
-   "date": "Wed, 16 Dec 2026 11:17:11 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T07:40:31.632297+00:00"
   }
  ]
 }
