@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-21T08:29:32Z",
+ "updated": "2026-12-21T18:09:43Z",
  "articles": [
+  {
+   "id": "33ca7b676ddb",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
+   "date": "Mon, 21 Dec 2026 17:30:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T18:07:32.725634+00:00"
+  },
+  {
+   "id": "1199f7f7fb21",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Quallen-Invasion vor Philippinen - Goldene, lebende Wolke im Ozean",
+   "link": "https://www.bild.de/leben-wissen/haustiere/farbspektakel-im-meer-gigantischer-quallenschwarm-vor-den-philippinen-6b28d207b95cbfb855ace35a",
+   "date": "Mon, 21 Dec 2026 18:41:53 CET",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-21T18:07:35.188088+00:00"
+  },
+  {
+   "id": "ac0b2f0eaf10",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+   "link": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
+   "date": "Mon, 21 Dec 2026 13:23:03 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T18:07:39.267031+00:00"
+  },
+  {
+   "id": "3d2b554d35af",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Barid Al-Maghrib et l’UNESCO célèbrent le 70ᵉ anniversaire de l’adhésion du Maroc à l’Organisation",
+   "link": "https://www.lavieeco.com/comese/barid-al-maghrib-et-lunesco-celebrent-le-70%e1%b5%89-anniversaire-de-ladhesion-du-maroc-a-lorganisation/",
+   "date": "Mon, 21 Dec 2026 16:53:59 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T18:07:59.776523+00:00"
+  },
+  {
+   "id": "639383043cbb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
+   "link": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+   "date": "Mon, 21 Dec 2026 20:13:20 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T18:08:03.274810+00:00"
+  },
+  {
+   "id": "27969ce4dc20",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
+   "link": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
+   "date": "Mon, 21 Dec 2026 19:24:26 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Emirati",
+    "Dubai"
+   ],
+   "found": "2026-12-21T18:08:03.275847+00:00"
+  },
+  {
+   "id": "7d01d3afb219",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "What is MERS, the deadly virus detected again in China?",
+   "link": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
+   "date": "Mon, 21 Dec 2026 23:04:56 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-21T18:08:03.276628+00:00"
+  },
+  {
+   "id": "f4ff84094e73",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ڈی جی آئی ایس پی آر کی پریس بریفنگ کے دوران بی ایل اے کے بانی رکن شریف جتوئی کے اہم انکشافات",
+   "link": "https://www.humnews.pk/news/1000891/",
+   "date": "Mon, 21 Dec 2026 22:40:31 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-21T18:08:05.281875+00:00"
+  },
+  {
+   "id": "5d58ad10b889",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "مدینہ منورہ کوکین اسمگل کرنے کی کوشش کرنے والے ملزمان خاتون و مرد کی ضمانتیں مسترد",
+   "link": "https://www.humnews.pk/news/1000882/",
+   "date": "Mon, 21 Dec 2026 15:02:21 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-21T18:08:05.282503+00:00"
+  },
+  {
+   "id": "fa9dbfd29cf6",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "چین میں کورونا وائرس کی الگ قسم نے سر اٹھا لیا، عالمی ادارہ صحت کی تصدیق",
+   "link": "https://www.humnews.pk/news/1000875/",
+   "date": "Mon, 21 Dec 2026 14:55:47 +0500",
+   "matched": [
+    "دبی"
+   ],
+   "found": "2026-12-21T18:08:05.283452+00:00"
+  },
+  {
+   "id": "8abf4c75258c",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Roy Keane is wrong - this is why Mauricio Pochettino must make Marcus Rashford his main man to rescue Man United from relegation, writes OLIVER HOLT",
+   "link": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Mon, 21 Dec 2026 18:07:10 +0000",
+   "matched": [
+    "Emirates"
+   ],
+   "found": "2026-12-21T18:08:50.334882+00:00"
+  },
+  {
+   "id": "32fef485d8a1",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The NEW Queen of Ally Pally: Window cleaner's daughter Beau Greaves, 22, has made history at the World Darts Championship and insiders believe she is destined for the top - so, how far can she go?",
+   "link": "https://www.dailymail.com/sport/darts/article-16384391/beau-greaves-alexandra-palace-pdc-world-darts-championship-round.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Mon, 21 Dec 2026 17:53:58 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-21T18:08:50.335060+00:00"
+  },
+  {
+   "id": "5bc2227a4340",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The great British culinary quiz: do you know your aubergines and stargazy pies?",
+   "link": "https://www.theguardian.com/food/2026/dec/21/the-great-british-culinary-quiz-do-you-know-your-aubergines-and-stargazy-pies",
+   "date": "Mon, 21 Dec 2026 16:00:38 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-21T18:08:50.921769+00:00"
+  },
   {
    "id": "4f1a9a61b213",
    "site": "Sydney Morning Herald",
@@ -3472,163 +3633,6 @@
     "EAU"
    ],
    "found": "2026-12-16T19:24:36.350390+00:00"
-  },
-  {
-   "id": "dd3962b5fd71",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces",
-   "link": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces",
-   "date": "Thu, 17 Dec 2026 00:19:09 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:39.164262+00:00"
-  },
-  {
-   "id": "a7cdad08cbb1",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "PM Shehbaz has formed high-level committee on devolution of ministries, Senate panel told",
-   "link": "https://www.dawn.com/news/2051650/pm-shehbaz-has-formed-high-level-committee-on-devolution-of-ministries-senate-panel-told",
-   "date": "Wed, 16 Dec 2026 18:12:38 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:39.168391+00:00"
-  },
-  {
-   "id": "e7070509f444",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "23 سال تک ضمیر کی خلش نے چین سے جینے نہ دیا، کراچی میں خاتون کے قتل کا ملزم تھانے پہنچ گیا",
-   "link": "https://www.humnews.pk/news/1000703/",
-   "date": "Wed, 16 Dec 2026 23:42:19 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-16T19:24:40.078003+00:00"
-  },
-  {
-   "id": "a49e90d0fbbb",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "اسرائیل میں نئی حکومت کے خلاف مظاہرے، وزیراعظم آئزنکوٹ کا کریک ڈاؤن کا اعلان",
-   "link": "https://www.humnews.pk/news/1000686/",
-   "date": "Wed, 16 Dec 2026 18:51:02 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-16T19:24:40.080192+00:00"
-  },
-  {
-   "id": "ffebee48082b",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "María Bernardeau, actriz: \"Ver cómo mi hermano se posiciona políticamente me impulsa a hacerlo también\"",
-   "link": "https://www.elmundo.es/papel/cultura/2026/12/15/6b20f693e9cf4ac4718b45a7.html",
-   "date": "Tue, 15 Dec 2026 23:18:55 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:25:32.797249+00:00"
-  },
-  {
-   "id": "6e57f4730964",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Justin Trudeau opens up about falling in love with Katy Perry for the first time and reveals they met following 10 days of texting after a friend set them up",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16373757/Justin-Trudeau-opens-falling-love-Katy-Perry-time-reveals-met-following-10-days-texting-friend-set-up.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Wed, 16 Dec 2026 18:55:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:26:02.545948+00:00"
-  },
-  {
-   "id": "8554deb900c6",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Oprah Winfrey 'spoke very beautifully' as she eulogized best friend Gayle King's late son-in-law Virgil",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16374705/oprah-winfrey-gayle-king-virgil.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Wed, 16 Dec 2026 18:23:17 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:26:02.546099+00:00"
-  },
-  {
-   "id": "64f889bf2797",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Jordon Hudson appears to take brutal swipe at ex-boyfriend Bill Belichick... months after age-gap relationship secretly ended",
-   "link": "https://www.dailymail.com/sport/college-football/article-16374001/jordon-hudson-bill-belichick-split.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Wed, 16 Dec 2026 15:25:46 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:26:02.546999+00:00"
-  },
-  {
-   "id": "972737ab4bac",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Justin Trudeau opens up about falling in love with Katy Perry for the first time and reveals they met following 10 days of texting after a friend set them up",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16373757/Justin-Trudeau-opens-falling-love-Katy-Perry-time-reveals-met-following-10-days-texting-friend-set-up.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 16 Dec 2026 18:55:03 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:26:03.912447+00:00"
-  },
-  {
-   "id": "36d1878a2473",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Outrage as it emerges Andy Burnham met with Manchester City chairman Khaldoon Al Mubarak this week",
-   "link": "https://www.dailymail.com/news/article-16374887/Andy-Burnham-held-undisclosed-meeting-Manchester-City-chairman-week-G20.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 16 Dec 2026 17:58:19 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-16T19:26:03.912681+00:00"
-  },
-  {
-   "id": "2820cd05f36c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘The counter-revolution in person’: the secretive rightwing US organization forging ties with Trump allies",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
-   "date": "Wed, 16 Dec 2026 12:00:38 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:26:04.268821+00:00"
-  },
-  {
-   "id": "a8a7722b84d0",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "„Ich konnte nicht mehr schlafen“ - Stalking! Internet-Star litt unter Panikattacken",
-   "link": "https://www.bild.de/unterhaltung/bildgg/mrs-bella-stalking-albtraum-influencerin-hatte-panikattacken-6b210e7af68742fe093efeba",
-   "date": "Wed, 16 Dec 2026 12:31:33 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T11:49:55.680509+00:00"
-  },
-  {
-   "id": "25fe72209afe",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Indian expat nurse, teen daughter found dead at home in Oman",
-   "link": "https://www.siasat.com/indian-expat-nurse-teen-daughter-found-dead-at-home-in-oman-3602530/",
-   "date": "Wed, 16 Dec 2026 11:40:47 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-16T11:50:04.486785+00:00"
   }
  ]
 }
