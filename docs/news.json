@@ -1,6 +1,175 @@
 {
- "updated": "2026-12-21T18:09:43Z",
+ "updated": "2026-12-22T00:37:05Z",
  "articles": [
+  {
+   "id": "f803e630622f",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "South-east to face a wet few days, Christmas Eve could bring a storm",
+   "link": "https://www.smh.com.au/national/queensland/south-east-to-face-a-wet-few-days-christmas-eve-could-bring-a-storm-20261222-p61o51.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Tue, 22 Dec 2026 11:19:55 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:14.688424+00:00"
+  },
+  {
+   "id": "2691b3386678",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape again",
+   "link": "https://www.smh.com.au/world/north-america/looksmaxxing-influencer-clavicular-pleads-not-guilty-to-rape-again-20261222-p61o3t.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Tue, 22 Dec 2026 09:29:52 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:14.688760+00:00"
+  },
+  {
+   "id": "ba1f9728d4e2",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Starc sidelined for Boxing Day Test",
+   "link": "https://www.smh.com.au/national/starc-sidelined-for-boxing-day-test-20261222-p61o44.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Tue, 22 Dec 2026 06:59:20 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-22T00:35:14.688958+00:00"
+  },
+  {
+   "id": "e1afb7dbfc0a",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+   "link": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+   "date": "Mon, 21 Dec 2026 19:50:03 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:18.931924+00:00"
+  },
+  {
+   "id": "52fcd320d233",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Fantasieausweise gezeigt - Hells-Angels-Boss fliegt als falscher Diplomat auf",
+   "link": "https://www.bild.de/regional/nordrhein-westfalen/an-der-deutschen-grenze-rocker-boss-als-falscher-diplomat-aufgeflogen-6b1e9796f3313e1952cca892",
+   "date": "Mon, 21 Dec 2026 21:56:35 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:20.619591+00:00"
+  },
+  {
+   "id": "c2786c1abe1f",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Milliarden aus den Emiraten - Scheichs planen Mega-Rechenzentrum bei Berlin",
+   "link": "https://www.bild.de/politik/inland/scheichs-aus-abu-dhabi-planen-mega-rechenzentrum-bei-berlin-6b2965d49418357c2b2fbc83",
+   "date": "Mon, 21 Dec 2026 20:33:48 CET",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-22T00:35:20.619932+00:00"
+  },
+  {
+   "id": "80f8380b2d99",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "5 holiday beauty drops for your Christmas glow, from Chanel to Dior",
+   "link": "https://www.scmp.com/magazines/style/beauty/beauty-news/article/3378807/5-holiday-beauty-drops-your-christmas-glow-chanel-dior",
+   "date": "Mon, 21 Dec 2026 22:00:06 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:24.009269+00:00"
+  },
+  {
+   "id": "9acf6e76c052",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "The rise of Korean youth",
+   "link": "https://www.koreatimes.co.kr/opinion/20261222/the-rise-of-korean-youth?utm_source=rss",
+   "date": "Tue, 22 Dec 2026 00:32:04 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:35.676794+00:00"
+  },
+  {
+   "id": "f98e17d5fc07",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "link": "https://www.koreatimes.co.kr/world/20261222/an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight?utm_source=rss",
+   "date": "Tue, 22 Dec 2026 00:32:04 GMT",
+   "matched": [
+    "UAE",
+    "Emirati"
+   ],
+   "found": "2026-12-22T00:35:35.677020+00:00"
+  },
+  {
+   "id": "349e7cb69b4e",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Grand Stade de Marrakech : 42 équipements, le lot discret à 45,5 MDH qui prépare le Mondial 2030",
+   "link": "https://www.lavieeco.com/sport/grand-stade-de-marrakech-42-equipements-le-lot-discret-a-455-mdh-qui-prepare-le-mondial-2030/",
+   "date": "Mon, 21 Dec 2026 21:25:36 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:39.462425+00:00"
+  },
+  {
+   "id": "9e0b68633782",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Broken record: Quaid’s message of strength, shifting GHQ to Karachi, and Ike’s victory foretold",
+   "link": "https://www.dawn.com/news/2052843/broken-record-quaids-message-of-strength-shifting-ghq-to-karachi-and-ikes-victory-foretold",
+   "date": "Mon, 21 Dec 2026 23:45:21 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:35:41.120845+00:00"
+  },
+  {
+   "id": "487aa57de8a1",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پنجاب کے سرکاری و نجی کالجز میں موسمِ سرما کی تعطیلات کا اعلان",
+   "link": "https://www.humnews.pk/news/1000895/",
+   "date": "Mon, 21 Dec 2026 23:18:35 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T00:35:42.667256+00:00"
+  },
+  {
+   "id": "81d8b960720c",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "Boże Narodzenie na ostrym dyżurze. Lekarze przeanalizowali przypadki z 80 lat",
+   "link": "https://www.rp.pl/spoleczenstwo/art45671111-boze-narodzenie-na-ostrym-dyzurze-lekarze-przeanalizowali-przypadki-z-80-lat",
+   "date": "Mon, 21 Dec 2026 19:32:52 +0100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-22T00:35:50.376085+00:00"
+  },
+  {
+   "id": "a31c63470b15",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Man accused of stabbing film student Finbar Sullivan to death at Primrose Hill as part of gang attack appears in court",
+   "link": "https://www.dailymail.com/news/article-16385957/Man-accused-stabbing-film-student-Finbar-Sullivan-death-busy-beauty-spot-gang-attack-appears-court.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Mon, 21 Dec 2026 19:58:16 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T00:36:13.583950+00:00"
+  },
   {
    "id": "33ca7b676ddb",
    "site": "Le Monde",
@@ -3465,174 +3634,6 @@
     "EAU"
    ],
    "found": "2026-12-17T01:00:09.832778+00:00"
-  },
-  {
-   "id": "224515a5f46e",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Météo : Des chutes de neige attendues dans quatre provinces",
-   "link": "https://www.lavieeco.com/influences/climat/meteo-des-chutes-de-neige-attendues-dans-quatre-provinces/",
-   "date": "Wed, 16 Dec 2026 19:46:33 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T01:00:09.832880+00:00"
-  },
-  {
-   "id": "f839c3fcfb64",
-   "site": "La Vanguardia",
-   "country": "Spain",
-   "title": "El rey Juan Carlos envía su propio christmas desde Abu Dabi",
-   "link": "https://www.lavanguardia.com/gente/20261216/11710284/rey-juan-carlos-envia-propio-christmas-abu-dabi.html",
-   "date": "16 Dec 2026 17:30:23 +0100",
-   "matched": [
-    "Abu Dabi"
-   ],
-   "found": "2026-12-17T01:00:35.789902+00:00"
-  },
-  {
-   "id": "342492ee21ad",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
-   "link": "https://www.sozcu.com.tr/zelenskiy-den-putin-e-rest-turkiye-yi-isaret-etti-p390255",
-   "date": "Thu, 17 Dec 2026 00:48:36 +0300",
-   "matched": [
-    "Birleşik Arap Emirlikleri"
-   ],
-   "found": "2026-12-17T01:00:40.498542+00:00"
-  },
-  {
-   "id": "edf6549150f4",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Revealed: The Nature inFocus Photography Awards winners",
-   "link": "https://www.dailymail.com/news/article-16375215/The-Nature-inFocus-Photography-Awards-winners.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 16 Dec 2026 21:22:47 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T01:00:50.935638+00:00"
-  },
-  {
-   "id": "e0d70c6a8029",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "At half off, this spendy ‘microcurrent’ skin toner is finally more obtainable",
-   "link": "https://www.theguardian.com/thefilter-us/2026/dec/16/foreo-bear-2-skincare-deal-sale",
-   "date": "Wed, 16 Dec 2026 22:15:55 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T01:00:51.300390+00:00"
-  },
-  {
-   "id": "016ed6faec09",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
-   "date": "Wed, 16 Dec 2026 17:00:07 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:15.869006+00:00"
-  },
-  {
-   "id": "968cdcf88525",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/16/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-souhaite-une-entree-en-vigueur-le-1er-avril_6822251_4408996.html",
-   "date": "Wed, 16 Dec 2026 18:35:55 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:15.869335+00:00"
-  },
-  {
-   "id": "84b7421672c4",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
-   "date": "Wed, 16 Dec 2026 18:19:26 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:15.869556+00:00"
-  },
-  {
-   "id": "863aac2a25c9",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "HKU ordered to give clear account over degree recognition row in mainland China",
-   "link": "https://www.scmp.com/news/hong-kong/education/article/3378357/hku-ordered-give-clear-account-over-degree-recognition-row-mainland-china",
-   "date": "Wed, 16 Dec 2026 13:09:52 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:21.246097+00:00"
-  },
-  {
-   "id": "e33f043a082e",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
-   "date": "Wed, 16 Dec 2026 12:02:35 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-16T19:24:21.246388+00:00"
-  },
-  {
-   "id": "27568f237ce2",
-   "site": "Siasat",
-   "country": "India",
-   "title": "ACB catches Narayanpet mines official taking Rs 2.5L bribe",
-   "link": "https://www.siasat.com/acb-catches-narayanpet-mines-official-taking-rs-2-5l-bribe-3602720/",
-   "date": "Wed, 16 Dec 2026 16:23:29 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:22.189542+00:00"
-  },
-  {
-   "id": "127852d421e9",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
-   "link": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 19:17:02 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-16T19:24:32.951896+00:00"
-  },
-  {
-   "id": "78eff0eafd41",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Asiana Airlines ends 38-yr journey with final flight",
-   "link": "https://www.koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-yr-journey-with-final-flight?utm_source=rss",
-   "date": "Wed, 16 Dec 2026 19:17:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:32.952476+00:00"
-  },
-  {
-   "id": "1aa9fa3b5306",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Casablanca : inauguration d’un réservoir d’eau potable de 70.000 m³ à Hay Hassani",
-   "link": "https://www.lavieeco.com/au-royaume/casablanca-inauguration-dun-reservoir-deau-potable-de-70-000-m%c2%b3-a-hay-hassani/",
-   "date": "Wed, 16 Dec 2026 16:25:58 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-16T19:24:36.350390+00:00"
   }
  ]
 }
