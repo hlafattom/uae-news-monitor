@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-22T00:37:05Z",
+ "updated": "2026-12-22T07:06:09Z",
  "articles": [
+  {
+   "id": "6ce000ffc9ab",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "SpaceX récupère le premier étage de Starship, et attend le retour du vaisseau",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html",
+   "date": "Tue, 22 Dec 2026 07:06:28 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T07:04:06.949760+00:00"
+  },
+  {
+   "id": "6def413f056e",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "APR sets sights on CES 2027 with new MAXTRI beauty device",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261222/apr-sets-sights-on-ces-2027-with-new-maxtri-beauty-device?utm_source=rss",
+   "date": "Tue, 22 Dec 2026 06:57:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T07:04:27.424336+00:00"
+  },
+  {
+   "id": "23be3a5fe48a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Interior ministry yet to nominate FIA officer to probe police lapses in Mir Raza murder case, SHC told",
+   "link": "https://www.dawn.com/news/2052901/interior-ministry-yet-to-nominate-fia-officer-to-probe-police-lapses-in-mir-raza-murder-case-shc-told",
+   "date": "Tue, 22 Dec 2026 09:28:21 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T07:04:32.248856+00:00"
+  },
+  {
+   "id": "0049461e8abf",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "All’s fair in love, war, and franchise cricket",
+   "link": "https://www.dawn.com/news/2052994/alls-fair-in-love-war-and-franchise-cricket",
+   "date": "Tue, 22 Dec 2026 10:34:54 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T07:04:32.251456+00:00"
+  },
+  {
+   "id": "5b124a6ed9f8",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا کا سعودی عرب کو 12 ارب ڈالر کی جدید دفاعی مصنوعات فراہم کرنے کا فیصلہ",
+   "link": "https://www.humnews.pk/news/1000899/",
+   "date": "Tue, 22 Dec 2026 11:48:35 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T07:04:33.049312+00:00"
+  },
+  {
+   "id": "2e477df16c86",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Nicole Kidman, 59, is labelled a 'goddess' as she shows off her line-free face in incredible new beauty video: 'Absolutely stunning'",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16386765/Nicole-Kidman-line-free-incredible-new-video.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 22 Dec 2026 06:02:06 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T07:05:08.144768+00:00"
+  },
   {
    "id": "f803e630622f",
    "site": "Sydney Morning Herald",
@@ -3562,78 +3634,6 @@
     "EAU"
    ],
    "found": "2026-12-17T04:36:03.656249+00:00"
-  },
-  {
-   "id": "c679d648c2d5",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Which of these women do you think has aged the best? One friend has had a tummy tuck, a facelift and is on fat jabs, while the other has let nature take its course. Now they reveal their beauty secrets",
-   "link": "https://www.dailymail.com/lifestyle/beauty/article-16375269/women-aged-best-tummy-facelift-nature-beauty.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Thu, 17 Dec 2026 01:00:56 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:36:07.149020+00:00"
-  },
-  {
-   "id": "90611802925f",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "House approves short-term extension of powerful surveillance law",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
-   "date": "Thu, 17 Dec 2026 03:39:25 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:36:07.547461+00:00"
-  },
-  {
-   "id": "edc0bc7b7b69",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Double meurtre en Seine-et-Marne : un homme, fils et frère des victimes, mis en examen et écroué",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/17/double-meurtre-en-seine-et-marne-un-homme-fils-et-frere-des-victimes-mis-en-examen-et-ecroue_6822285_3224.html",
-   "date": "Thu, 17 Dec 2026 00:25:44 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T00:59:48.343554+00:00"
-  },
-  {
-   "id": "372d151ded07",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
-   "date": "Wed, 16 Dec 2026 23:02:47 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T00:59:48.343610+00:00"
-  },
-  {
-   "id": "8bc6ef17e81a",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Asiana Airlines ends 38-year journey with final flight",
-   "link": "https://www.koreatimes.co.kr/southkorea/20261217/asiana-airlines-ends-38-year-journey-with-final-flight?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 00:57:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T01:00:06.790458+00:00"
-  },
-  {
-   "id": "509601f67c6e",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "IA, monnaies numériques, géopolitique : Les nouveaux défis des régulateurs arabes",
-   "link": "https://www.lavieeco.com/au-royaume/ia-monnaies-numeriques-geopolitique-les-nouveaux-defis-des-regulateurs-arabes/",
-   "date": "Wed, 16 Dec 2026 20:46:55 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T01:00:09.832778+00:00"
   }
  ]
 }
