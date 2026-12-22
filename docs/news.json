@@ -1,6 +1,213 @@
 {
- "updated": "2026-12-22T07:06:09Z",
+ "updated": "2026-12-22T15:01:59Z",
  "articles": [
+  {
+   "id": "998f07a99ce1",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
+   "date": "Tue, 22 Dec 2026 05:45:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T14:59:36.795262+00:00"
+  },
+  {
+   "id": "0a51995649b2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
+   "date": "Tue, 22 Dec 2026 12:23:24 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T14:59:36.795314+00:00"
+  },
+  {
+   "id": "1bb4ba7e3e61",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
+   "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
+   "date": "Tue, 22 Dec 2026 13:30:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T14:59:43.569902+00:00"
+  },
+  {
+   "id": "f0e5b28394f1",
+   "site": "Siasat",
+   "country": "India",
+   "title": "ACB nabs Sadashivpet sub-registrar for taking Rs 5L bribe",
+   "link": "https://www.siasat.com/acb-nabs-sadashivpet-sub-registrar-for-taking-rs-5l-bribe-3606202/",
+   "date": "Tue, 22 Dec 2026 14:24:51 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T14:59:45.788151+00:00"
+  },
+  {
+   "id": "a0854ebb2ef4",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Efforts on to repatriate remains of Sharjah crash victims: MEA",
+   "link": "https://www.siasat.com/efforts-on-to-repatriate-remains-of-victims-of-sharjah-crash-mea-3606181/",
+   "date": "Tue, 22 Dec 2026 13:32:51 +0000",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2026-12-22T14:59:45.788329+00:00"
+  },
+  {
+   "id": "9326d2a06924",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Telangana IPS Officer Vinayak Apte passes away, CM mourns loss",
+   "link": "https://www.siasat.com/telangana-ips-officer-vinayak-apte-passes-away-cm-mourns-loss-3606130/",
+   "date": "Tue, 22 Dec 2026 11:40:39 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T14:59:45.788541+00:00"
+  },
+  {
+   "id": "5535debd3a7c",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+   "link": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+   "date": "Tue, 22 Dec 2026 17:19:17 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T15:00:26.550343+00:00"
+  },
+  {
+   "id": "7350b773e93d",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "National Assembly passes resolution paying homage to Quaid-i-Azam ahead of his 150th birth anniversary",
+   "link": "https://www.dawn.com/news/2053016/national-assembly-passes-resolution-paying-homage-to-quaid-i-azam-ahead-of-his-150th-birth-anniversary",
+   "date": "Tue, 22 Dec 2026 14:10:18 +0500",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-22T15:00:26.551670+00:00"
+  },
+  {
+   "id": "c8a49004c44e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "افغانستان پریمیئر لیگ کا نیا شیڈول جاری، افتتاحی میچ 7 جنوری کو شارجہ میں کھیلا جائے گا",
+   "link": "https://www.humnews.pk/news/1000919/",
+   "date": "Tue, 22 Dec 2026 18:29:30 +0500",
+   "matched": [
+    "UAE",
+    "Emirates",
+    "دبئی"
+   ],
+   "found": "2026-12-22T15:00:27.721615+00:00"
+  },
+  {
+   "id": "bf7f500e8edc",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "عراقی صوبے ذی قار میں امریکی ڈرون حملہ، کتائب حزب اللہ کے کمانڈر اور 3 ایرانی جاں بحق",
+   "link": "https://www.humnews.pk/news/1000905/",
+   "date": "Tue, 22 Dec 2026 15:40:27 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T15:00:27.722114+00:00"
+  },
+  {
+   "id": "c59003230cc4",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "برطانیہ: بیوی کو ریپ کیلیے اجنبیوں کے سامنے پیش کرنے والے 'کیمیکل ریپسٹ' کو 24 سال قید",
+   "link": "https://www.humnews.pk/news/1000901/",
+   "date": "Tue, 22 Dec 2026 12:43:24 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T15:00:27.722903+00:00"
+  },
+  {
+   "id": "78f09e7ae7de",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+   "date": "Tue, 22 Dec 2026 10:18:30 +0000",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-22T15:00:36.366378+00:00"
+  },
+  {
+   "id": "f6d0ca1ef7c6",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Washington endurece los controles sobre las exportaciones de chips y desata la ira de China",
+   "link": "https://www.lavanguardia.com/economia/20261222/11714959/washington-endurece-controles-sobre-exportaciones-chips-desata-ira-china.html",
+   "date": "22 Dec 2026 13:49:38 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-22T15:00:50.549329+00:00"
+  },
+  {
+   "id": "bc0e01d50931",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Channel 4 hires David Walliams whistleblower Lucy Beaumont to deliver annual Alternative Christmas Message after fury surrounding their Huw Edwards documentary",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16388003/Channel-4-hires-David-Walliams-whistleblower-Lucy-Beaumont-deliver-annual-Alternative-Christmas-Message-fury-surrounding-Huw-Edwards-documentary.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 22 Dec 2026 11:53:33 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T15:01:03.218674+00:00"
+  },
+  {
+   "id": "49a78e3effb6",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "US man who raised money off cancer diagnosis had no such illness, post-mortem report finds",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide",
+   "date": "Tue, 22 Dec 2026 11:00:01 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-22T15:01:04.594823+00:00"
+  },
+  {
+   "id": "265297385904",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The 10 best Black Christmas movies of all time",
+   "link": "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
+   "date": "Tue, 22 Dec 2026 12:00:05 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T15:01:04.595447+00:00"
+  },
+  {
+   "id": "e8516b998b1e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+   "link": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+   "date": "Tue, 22 Dec 2026 10:00:50 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-22T15:01:04.596363+00:00"
+  },
   {
    "id": "6ce000ffc9ab",
    "site": "Le Monde",
@@ -3430,210 +3637,6 @@
     "ZEA"
    ],
    "found": "2026-12-17T07:04:46.401712+00:00"
-  },
-  {
-   "id": "c54de201df6c",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Ishan Kishan lauds Mohammed Siraj’s work ethic",
-   "link": "https://www.siasat.com/ishan-kishan-lauds-mohammed-sirajs-work-ethic-3602820/",
-   "date": "Thu, 17 Dec 2026 05:18:10 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T07:05:06.800567+00:00"
-  },
-  {
-   "id": "6288f958e721",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "MC Mong announces marriage: 'She gave me strength during difficult times'",
-   "link": "https://www.koreatimes.co.kr/entertainment/20261217/mc-mong-announces-marriage-she-gave-me-strength-during-difficult-times?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 06:57:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T07:05:22.204312+00:00"
-  },
-  {
-   "id": "81477971d587",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
-   "link": "https://www.dawn.com/news/2051844/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026",
-   "date": "Thu, 17 Dec 2026 11:45:06 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T07:05:29.255877+00:00"
-  },
-  {
-   "id": "59281f6840b6",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Jansen, Marsh pullouts suggest IPL’s attraction may be waning",
-   "link": "https://www.dawn.com/news/2051780/jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning",
-   "date": "Thu, 17 Dec 2026 10:16:29 +0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-17T07:05:29.256271+00:00"
-  },
-  {
-   "id": "4af3206d3632",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکی سینیٹ نے 2042 تک چینی گاڑیوں پر پابندی کا بل منظور کر لیا",
-   "link": "https://www.humnews.pk/news/1000708/",
-   "date": "Thu, 17 Dec 2026 10:08:49 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T07:05:30.044109+00:00"
-  },
-  {
-   "id": "f9a66f1a4b7c",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "وفاقی تعلیمی اداروں میں موسم سرما کی تعطیلات کا اعلان",
-   "link": "https://www.humnews.pk/news/1000709/",
-   "date": "Thu, 17 Dec 2026 10:33:08 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T07:05:30.044300+00:00"
-  },
-  {
-   "id": "0768808c0532",
-   "site": "Gazeta Wyborcza",
-   "country": "Poland",
-   "title": "Neurotycy lubią horrory. Co filmy mówią o naszej osobowości",
-   "link": "https://wyborcza.pl/7,75400,33179560,dlaczego-neurotycy-lubia-horrory-co-filmy-mowia-o-naszej-osobowosci.html",
-   "date": "Thu, 17 Dec 2026 05:01:00 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T07:05:36.444956+00:00"
-  },
-  {
-   "id": "58217b9f6128",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
-   "date": "Wed, 16 Dec 2026 21:45:30 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:35:01.914965+00:00"
-  },
-  {
-   "id": "3c02bd242df6",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html",
-   "date": "Wed, 16 Dec 2026 20:30:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:35:01.915019+00:00"
-  },
-  {
-   "id": "58bc5ea4fd9b",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "New Zealand mayor apologises for threat to kill journalist over ‘useful idiot’ jibe",
-   "link": "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
-   "date": "Thu, 17 Dec 2026 02:41:35 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T04:35:09.679646+00:00"
-  },
-  {
-   "id": "703d905622ff",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Korea orders fresh review after bureaucracy delays child benefits for multicultural family",
-   "link": "https://www.koreatimes.co.kr/southkorea/society/20261217/korea-orders-fresh-review-after-bureaucracy-delays-child-benefits-for-multicultural-family?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:35:23.111748+00:00"
-  },
-  {
-   "id": "2ef38a596345",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "With time running out, UN fails to agree on successor to Guterres for 11th time",
-   "link": "https://www.koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:35:23.111875+00:00"
-  },
-  {
-   "id": "eae3e10fb727",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "FRIDAY, Dec. 18, 2026",
-   "link": "https://www.koreatimes.co.kr/opinion/todayinhistory/20261217/friday-dec-18-2026?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 04:32:03 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T04:35:23.112766+00:00"
-  },
-  {
-   "id": "c1885d79e4b8",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "IMF says no talks with govt on new provinces",
-   "link": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
-   "date": "Thu, 17 Dec 2026 07:42:48 +0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-17T04:35:28.234811+00:00"
-  },
-  {
-   "id": "c818cf1a8c2f",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Water treaties under siege",
-   "link": "https://www.dawn.com/news/2051766/water-treaties-under-siege",
-   "date": "Thu, 17 Dec 2026 09:08:39 +0500",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-17T04:35:28.237888+00:00"
-  },
-  {
-   "id": "91d29fa77f9b",
-   "site": "El País",
-   "country": "Spain",
-   "title": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
-   "link": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
-   "date": "Wed, 16 Dec 2026 15:43:02 GMT",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-17T04:35:53.193234+00:00"
-  },
-  {
-   "id": "b8479a5d5199",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Dream Caribbean vacation turns to nightmare as American wife is found face down in beautiful blue lagoon… as husband accuses Club Med boat crew",
-   "link": "https://www.dailymail.com/news/article-16374753/caribbean-tourist-drowns-fears-rough-seas.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Thu, 17 Dec 2026 01:59:21 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T04:36:03.656249+00:00"
   }
  ]
 }
