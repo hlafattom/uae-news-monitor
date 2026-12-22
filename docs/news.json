@@ -1,6 +1,165 @@
 {
- "updated": "2026-12-22T15:01:59Z",
+ "updated": "2026-12-22T20:49:21Z",
  "articles": [
+  {
+   "id": "010b79d7a462",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
+   "link": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+   "date": "Tue, 22 Dec 2026 16:53:51 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:46:57.212729+00:00"
+  },
+  {
+   "id": "85c0640798c4",
+   "site": "Siasat",
+   "country": "India",
+   "title": "11 Indians nationals among dead in UAE road accident: MEA",
+   "link": "https://www.siasat.com/11-indians-nationals-among-dead-in-uae-road-accident-mea-3606295/",
+   "date": "Tue, 22 Dec 2026 16:42:34 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2026-12-22T20:47:09.159260+00:00"
+  },
+  {
+   "id": "d8d9809d29ad",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Yemen's Houthis say they carried out multiple attacks across Saudi Arabia",
+   "link": "https://www.koreatimes.co.kr/world/20261223/yemens-houthis-say-they-carried-out-multiple-attacks-across-saudi-arabia?utm_source=rss",
+   "date": "Tue, 22 Dec 2026 20:47:03 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-22T20:47:42.146244+00:00"
+  },
+  {
+   "id": "5d524519e3fe",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Song Hye-kyo shares her morning beauty routine for camera-ready skin",
+   "link": "https://www.koreatimes.co.kr/entertainment/20261223/song-hye-kyo-shares-her-morning-beauty-routine-for-camera-ready-skin?utm_source=rss",
+   "date": "Tue, 22 Dec 2026 20:47:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:47:42.146576+00:00"
+  },
+  {
+   "id": "a724d2d6da03",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Régulation financière : L’AMMC scelle un partenariat avec son homologue émirati",
+   "link": "https://www.lavieeco.com/argent/regulation-financiere-lammc-scelle-un-partenariat-avec-son-homologue-emirati/",
+   "date": "Tue, 22 Dec 2026 19:31:02 +0000",
+   "matched": [
+    "Émirats arabes unis"
+   ],
+   "found": "2026-12-22T20:47:46.305960+00:00"
+  },
+  {
+   "id": "10cec338b2cb",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Bulletin officiel : le SGG lance un nouveau moteur de recherche couvrant près d’un million de pages",
+   "link": "https://www.lavieeco.com/au-royaume/bulletin-officiel-le-sgg-lance-un-nouveau-moteur-de-recherche-couvrant-pres-dun-million-de-pages/",
+   "date": "Tue, 22 Dec 2026 16:30:31 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:47:46.306122+00:00"
+  },
+  {
+   "id": "21ce5b46c0df",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Office des changes : Un nouveau régime de change plus souple pour les entreprises de Casablanca Finance City",
+   "link": "https://www.lavieeco.com/au-royaume/office-des-changes-un-nouveau-regime-de-change-plus-souple-pour-les-entreprises-de-casablanca-finance-city/",
+   "date": "Tue, 22 Dec 2026 15:53:21 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:47:46.306163+00:00"
+  },
+  {
+   "id": "74e00a4c1345",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Le Groupe LabelVie inaugure un nouvel hypermarché Carrefour à Meknès",
+   "link": "https://www.lavieeco.com/comese/le-groupe-labelvie-inaugure-un-nouvel-hypermarche-carrefour-a-meknes/",
+   "date": "Tue, 22 Dec 2026 15:14:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:47:46.306231+00:00"
+  },
+  {
+   "id": "3fb381490e60",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ٹرمپ اور اسرائیل کے نئے وزیراعظم کی پہلی ملاقات، ایران کا معاملہ اہم ترین موضوع",
+   "link": "https://www.humnews.pk/news/1000935/",
+   "date": "Wed, 23 Dec 2026 00:17:19 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T20:47:49.661950+00:00"
+  },
+  {
+   "id": "05f205f95e73",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "صنم سعید نے آمنہ شیخ سے معافی مانگ لی",
+   "link": "https://www.humnews.pk/news/1000926/",
+   "date": "Tue, 22 Dec 2026 21:41:18 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T20:47:49.663268+00:00"
+  },
+  {
+   "id": "0d4157e34c2b",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بھارت نے پہلے ٹی 20 میں سری لنکا کو 5 وکٹوں سے شکست دے دی",
+   "link": "https://www.humnews.pk/news/1000927/",
+   "date": "Tue, 22 Dec 2026 22:42:45 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-22T20:47:49.663572+00:00"
+  },
+  {
+   "id": "ea995da06112",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Having trouble changing your last name after getting married? Trump just launched a simple solution to help newlyweds",
+   "link": "https://www.dailymail.com/news/article-16388943/married-Trump-solution-newlyweds.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Tue, 22 Dec 2026 18:16:42 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-22T20:48:29.788717+00:00"
+  },
+  {
+   "id": "188f264611cb",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Love Island star Jasmine Muller breaks down in tears on business class flight as she reflects on her 'unfair' career",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16389153/Love-Island-Jasmine-Muller-tears-business-class-career.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 22 Dec 2026 20:37:05 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-22T20:48:32.055324+00:00"
+  },
   {
    "id": "998f07a99ce1",
    "site": "Le Monde",
@@ -3479,164 +3638,6 @@
     "دوب"
    ],
    "found": "2026-12-17T14:22:53.818856+00:00"
-  },
-  {
-   "id": "30d5ecea6098",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "The 'new money' hotspot of Knutsford: £125m Dubai-backed hotel where WAGS, influencers and The Rooneys are flocking",
-   "link": "https://www.dailymail.com/lifestyle/article-16376531/Cheshire-luxury-hotel-Gordon-Ramsay-Rooneys-WAGS.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Thu, 17 Dec 2026 12:54:49 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-17T14:23:25.104315+00:00"
-  },
-  {
-   "id": "454216e6500b",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The gift that changed me: the 2-metre pole that showed my boyfriend cared",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/17/the-gift-that-changed-me-the-2-metre-pole-that-showed-my-boyfriend-cared",
-   "date": "Thu, 17 Dec 2026 12:22:27 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:23:25.508147+00:00"
-  },
-  {
-   "id": "9749fbe7040f",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
-   "link": "https://www.foxnews.com/politics/standalone-fisa-reauthorization-bill-clears-house-representatives-despite-bipartisan-opposition",
-   "date": "Thu, 17 Dec 2026 07:34:33 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:23:27.646369+00:00"
-  },
-  {
-   "id": "a12a5ff3e15e",
-   "site": "Business Insider",
-   "country": "USA",
-   "title": "My kids weren't interested in reading, so I started paying them to finish books. Now they read for pleasure.",
-   "link": "https://www.businessinsider.com/paying-kids-to-read-books-develop-love-reading-2026-12",
-   "date": "2026-12-17T13:57:01Z",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:23:28.193171+00:00"
-  },
-  {
-   "id": "eb3deacf93a0",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Savez-vous ce qui émet un peu ou beaucoup de CO₂ : prendre l’avion, manger de la viande ou utiliser un sèche-linge pendant un an ?",
-   "link": "https://www.lemonde.fr/les-decodeurs/article/2025/02/17/savez-vous-ce-qui-emet-un-peu-ou-beaucoup-de-co-prendre-l-avion-manger-de-la-viande-ou-utiliser-un-seche-linge-pendant-un-an_6145983_4355771.html",
-   "date": "Mon, 17 Feb 2025 10:10:11 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T09:50:35.925419+00:00"
-  },
-  {
-   "id": "3986b3071f17",
-   "site": "Siasat",
-   "country": "India",
-   "title": "72 million pushed below poverty line in Pakistan in 7 years",
-   "link": "https://www.siasat.com/72-million-pushed-below-poverty-line-in-pakistan-in-7-years-3602931/",
-   "date": "Thu, 17 Dec 2026 08:21:47 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T09:50:44.257615+00:00"
-  },
-  {
-   "id": "8f56e04f0df9",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Marine Corps stage regular live-fire drills across western border islands",
-   "link": "https://www.koreatimes.co.kr/southkorea/defense/20261217/marine-corps-stage-regular-live-fire-drills-across-western-border-islands?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 09:47:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-17T09:50:57.235258+00:00"
-  },
-  {
-   "id": "cf0aba3de77d",
-   "site": "Associated Press of Pakistan",
-   "country": "Pakistan",
-   "title": "LSMI output posts 1.06% growth in four months of FY2026.27",
-   "link": "https://www.app.com.pk/national/lsmi-output-posts-1-06-growth-in-four-months-of-fy2026-27/",
-   "date": "Thu, 17 Dec 2026 08:31:12 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T09:51:04.376421+00:00"
-  },
-  {
-   "id": "ac402ea3bf4a",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "UAE introduces 10-day matrimonial leave for federal govt employees",
-   "link": "https://www.dawn.com/news/2051857/uae-introduces-10-day-matrimonial-leave-for-federal-govt-employees",
-   "date": "Thu, 17 Dec 2026 14:34:03 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates"
-   ],
-   "found": "2026-12-17T09:51:06.635172+00:00"
-  },
-  {
-   "id": "81f67f120742",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پاکستان میں گیس اور تیل کے بڑے ذخائر دریافت",
-   "link": "https://www.humnews.pk/news/1000715/",
-   "date": "Thu, 17 Dec 2026 13:04:28 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T09:51:07.709029+00:00"
-  },
-  {
-   "id": "1e6e3e9d5076",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-   "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-   "date": "Thu, 17 Dec 2026 08:55:55 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T09:51:39.515826+00:00"
-  },
-  {
-   "id": "c370efc19f3d",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Starc sets the tone with fast wicket",
-   "link": "https://www.smh.com.au/national/starc-sets-the-tone-with-fast-wicket-20261217-p61ne8.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Thu, 17 Dec 2026 17:19:24 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T07:04:46.401666+00:00"
-  },
-  {
-   "id": "89e95c4e9235",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Umpire struck during Australia's celebrations",
-   "link": "https://www.smh.com.au/national/umpire-struck-during-australias-celebrations-20261217-p61nd2.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Thu, 17 Dec 2026 17:19:18 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T07:04:46.401712+00:00"
   }
  ]
 }
