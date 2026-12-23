@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-23T07:17:30Z",
+ "updated": "2026-12-23T15:00:25Z",
  "articles": [
+  {
+   "id": "fdf0f2a3e009",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong to tighten grip on claw machines with licences for devices and premises",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379116/hong-kong-tighten-grip-claw-machines-licences-devices-and-premises",
+   "date": "Wed, 23 Dec 2026 08:46:48 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:58:27.614293+00:00"
+  },
+  {
+   "id": "a6ca45d8a063",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Telangana man dies in Dubai, efforts on to bring body home",
+   "link": "https://www.siasat.com/telangana-man-dies-in-dubai-efforts-on-to-bring-body-home-3606846/",
+   "date": "Wed, 23 Dec 2026 13:39:39 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-23T14:58:28.922941+00:00"
+  },
+  {
+   "id": "08f92a037a8f",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Keralam businessperson offers Rs 2.52 cr after Sharjah accident",
+   "link": "https://www.siasat.com/sharjah-road-accident-uae-firm-offers-rs-2-52-cr-for-victims-families-3606725/",
+   "date": "Wed, 23 Dec 2026 11:29:57 +0000",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2026-12-23T14:58:28.924157+00:00"
+  },
+  {
+   "id": "d815f7dfd695",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Pour ses 7 ans, Win by inwi enrichit ses forfaits avec du roaming et dévoile son programme Win Deals",
+   "link": "https://www.lavieeco.com/comese/pour-ses-7-ans-win-by-inwi-enrichit-ses-forfaits-avec-du-roaming-et-devoile-son-programme-win-deals/",
+   "date": "Wed, 23 Dec 2026 14:48:54 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:58:47.532170+00:00"
+  },
+  {
+   "id": "fd3fc3614e37",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Agadir : Les urgences du nouveau ministre du Tourisme",
+   "link": "https://www.lavieeco.com/affaires/secteurs/agadir-les-urgences-du-nouveau-ministre-du-tourisme/",
+   "date": "Wed, 23 Dec 2026 12:00:41 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:58:47.532420+00:00"
+  },
+  {
+   "id": "d0c47decffa9",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Moroccan Dreams : 300 pages au cœur du Maroc contemporain",
+   "link": "https://www.lavieeco.com/influences/culture/moroccan-dreams-300-pages-au-coeur-du-maroc-contemporain/",
+   "date": "Wed, 23 Dec 2026 11:44:32 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:58:47.532522+00:00"
+  },
+  {
+   "id": "5b71d7c2d2df",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "متحدہ عرب امارات نے 2027 کو ’سالِ استقامت‘ کیوں قرار دیا؟",
+   "link": "https://www.humnews.pk/news/1000958/",
+   "date": "Wed, 23 Dec 2026 16:32:50 +0500",
+   "matched": [
+    "UAE",
+    "محمد بن زاید"
+   ],
+   "found": "2026-12-23T14:58:51.763270+00:00"
+  },
+  {
+   "id": "fa2e2950908a",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "خلائی مشن پاک چین تعاون کے نئے دور کا آغاز ہے، پاکستانی خلاباز ذیشان علی",
+   "link": "https://www.humnews.pk/news/1000953/",
+   "date": "Wed, 23 Dec 2026 14:48:28 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-23T14:58:51.763707+00:00"
+  },
+  {
+   "id": "bb20e0070dde",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "Na lotnisku znaleźli w walizce głowę demona. Jest warta co najmniej 100 tys. funtów",
+   "link": "https://www.rp.pl/przestepczosc/art45679101-na-lotnisku-znalezli-w-walizce-glowe-demona-jest-warta-co-najmniej-100-tys-funtow",
+   "date": "Wed, 23 Dec 2026 14:43:46 +0100",
+   "matched": [
+    "Dubaj"
+   ],
+   "found": "2026-12-23T14:58:58.875668+00:00"
+  },
+  {
+   "id": "84d0b067c508",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "Un vocal denuncia injerencias políticas en el sector progresista para bloquear los nombramientos del Supremo: \"Ningún ministro puede dirigir a los vocales\"",
+   "link": "https://www.elmundo.es/espana/2026/12/23/6b2ba5cee4d4d8403b8b456d.html",
+   "date": "Wed, 23 Dec 2026 12:16:22 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-23T14:59:13.015487+00:00"
+  },
+  {
+   "id": "f86be70054e1",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Bored of the Cotswolds? The beautiful British regions with just as much charm - but without the high prices and tourist crowds",
+   "link": "https://www.dailymail.com/travel/article-16388177/cotswolds-swaps-cheaper-quieter-uk.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 23 Dec 2026 12:30:12 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:59:31.539163+00:00"
+  },
+  {
+   "id": "86f6fc738b06",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+   "link": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+   "date": "Wed, 23 Dec 2026 14:38:20 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T14:59:32.583289+00:00"
+  },
   {
    "id": "0da6593f77df",
    "site": "Sydney Morning Herald",
@@ -3495,155 +3641,6 @@
     "ZEA"
    ],
    "found": "2026-12-17T22:50:49.183218+00:00"
-  },
-  {
-   "id": "d9a84451acc5",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Migrant mother reclaims confidence to dream, believe",
-   "link": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/migrant-mother-reclaims-confidence-to-dream-believe?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 22:42:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:51:04.675418+00:00"
-  },
-  {
-   "id": "4f604323f7a0",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "How pageants redefine Filipino migrant lives in Korea",
-   "link": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261218/how-pageants-redefine-filipino-migrant-lives-in-korea?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 22:42:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:51:04.675638+00:00"
-  },
-  {
-   "id": "960c69fe071f",
-   "site": "Somali Guardian",
-   "country": "Somalia",
-   "title": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
-   "link": "https://www.somaliguardian.com/news/somalia-news/uae-envoy-presents-credentials-somaliland-somalia-condemnation/",
-   "date": "Thu, 17 Dec 2026 19:56:44 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-17T22:51:37.521852+00:00"
-  },
-  {
-   "id": "a232a462d746",
-   "site": "Somali Guardian",
-   "country": "Somalia",
-   "title": "Comment on Somalia orders UAE ambassador to leave within 72 hours, recalls own envoy by UAE envoy presents credentials in Somaliland, sparking Somalia condemnation | Somali Guardian",
-   "link": "https://www.somaliguardian.com/news/somalia-news/somalia-orders-uae-ambassador-leave-72-hours-recalls-envoy/#comment-12153",
-   "date": "Thu, 17 Dec 2026 20:00:15 +0000",
-   "matched": [
-    "UAE",
-    "Emirati",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-17T22:51:37.836194+00:00"
-  },
-  {
-   "id": "4843a3a51421",
-   "site": "El País",
-   "country": "Spain",
-   "title": "Justin Trudeau habla por primera vez sobre cómo conoció a Katy Perry: un amigo en común, 10 días de mensajes y una cita en Montreal",
-   "link": "https://elpais.com/gente/2026-12-17/justin-trudeau-habla-por-primera-vez-sobre-como-conocio-a-katy-perry-un-amigo-en-comun-10-dias-de-mensajes-y-una-cita-en-montreal.html",
-   "date": "Thu, 17 Dec 2026 04:30:00 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:51:40.187057+00:00"
-  },
-  {
-   "id": "2ef78c2976d3",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "More people leaving US than arriving in reversal of historical immigration trend",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
-   "date": "Thu, 17 Dec 2026 19:19:09 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:51:54.239208+00:00"
-  },
-  {
-   "id": "059cce06810b",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Danielle Alvarez’s unfussy tips to help save your sanity this party season",
-   "link": "https://www.smh.com.au/goodfood/tips-and-advice/danielle-alvarez-s-party-season-tips-20261218-p61g21.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Fri, 18 Dec 2026 05:00:00 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:40.931093+00:00"
-  },
-  {
-   "id": "a2eb295a578d",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
-   "link": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
-   "date": "Thu, 17 Dec 2026 19:26:49 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:44.980131+00:00"
-  },
-  {
-   "id": "89cf84f66e12",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Colonies en Cisjordanie : l’autorisation d’Israël pour 3 000 nouveaux logements jugé « préoccupant » par le Quai d’Orsay",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/colonies-en-cisjordanie-le-feu-vert-d-israel-pour-3-000-nouveaux-logements-juge-preoccupant-par-le-quai-d-orsay_6822562_3210.html",
-   "date": "Thu, 17 Dec 2026 15:59:26 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:44.980211+00:00"
-  },
-  {
-   "id": "4a4201b4d2cb",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
-   "date": "Thu, 17 Dec 2026 15:10:02 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:44.980273+00:00"
-  },
-  {
-   "id": "b71c94c8f0df",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Un « Lac des Cygnes » tout en échappées frémissantes au Grand-Théâtre de Bordeaux",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/17/un-lac-des-cygnes-tout-en-echappees-fremissantes-au-grand-theatre-de-bordeaux_6822608_3246.html",
-   "date": "Thu, 17 Dec 2026 19:00:24 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:44.980331+00:00"
-  },
-  {
-   "id": "7a27ca3d024d",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le nouveau projet de loi présenté en conseil des ministres",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres_6822610_4408996.html",
-   "date": "Thu, 17 Dec 2026 19:05:47 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:12:44.980396+00:00"
   }
  ]
 }
