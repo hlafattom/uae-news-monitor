@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-23T15:00:25Z",
+ "updated": "2026-12-23T20:34:40Z",
  "articles": [
+  {
+   "id": "dd80871be8f2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+   "date": "Wed, 23 Dec 2026 13:30:11 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T20:32:43.674695+00:00"
+  },
+  {
+   "id": "f1ee967b1611",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Darren Star, réalisateur et scénariste : « Avec “Emily in Paris”, je voulais imaginer une vie ici pour un personnage, mais aussi pour moi-même »",
+   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html",
+   "date": "Wed, 23 Dec 2026 18:00:09 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T20:32:43.674852+00:00"
+  },
+  {
+   "id": "b7ccdd0f6286",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
+   "link": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html",
+   "date": "Wed, 23 Dec 2026 17:00:10 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T20:32:43.675225+00:00"
+  },
+  {
+   "id": "22ff599e1504",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Israeli bus drivers threaten strike after Arab colleague attacked in Haifa",
+   "link": "https://www.dawn.com/news/2053279/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-in-haifa",
+   "date": "Wed, 23 Dec 2026 21:55:44 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-23T20:33:12.171064+00:00"
+  },
+  {
+   "id": "dce79e59566d",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "2027: The year of unfinished wars?",
+   "link": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
+   "date": "Thu, 24 Dec 2026 01:06:31 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-23T20:33:12.173327+00:00"
+  },
+  {
+   "id": "089ea4d42694",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "شیخ حسینہ کی ہفتے کو بنگلہ دیش واپسی کا اعلان، بھارت سے زمینی راستے کے ذریعے ڈھاکا پہنچنے کا منصوبہ",
+   "link": "https://www.humnews.pk/news/1000979/",
+   "date": "Thu, 24 Dec 2026 00:01:21 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-23T20:33:13.908912+00:00"
+  },
+  {
+   "id": "960c69fe071f",
+   "site": "Somali Guardian",
+   "country": "Somalia",
+   "title": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
+   "link": "https://www.somaliguardian.com/news/somalia-news/uae-envoy-presents-credentials-somaliland-somalia-condemnation/",
+   "date": "Thu, 17 Dec 2026 19:56:44 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-23T20:33:30.609417+00:00"
+  },
+  {
+   "id": "a232a462d746",
+   "site": "Somali Guardian",
+   "country": "Somalia",
+   "title": "Comment on Somalia orders UAE ambassador to leave within 72 hours, recalls own envoy by UAE envoy presents credentials in Somaliland, sparking Somalia condemnation | Somali Guardian",
+   "link": "https://www.somaliguardian.com/news/somalia-news/somalia-orders-uae-ambassador-leave-72-hours-recalls-envoy/#comment-12153",
+   "date": "Thu, 17 Dec 2026 20:00:15 +0000",
+   "matched": [
+    "UAE",
+    "Emirati",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-23T20:33:30.950128+00:00"
+  },
+  {
+   "id": "8ac971abb54d",
+   "site": "CBS News",
+   "country": "USA",
+   "title": "UAE investors pull stake in Trump family crypto company",
+   "link": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
+   "date": "Wed, 23 Dec 2026 14:49:00 -0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-23T20:33:54.318539+00:00"
+  },
+  {
+   "id": "f2821924fef6",
+   "site": "The New Yorker",
+   "country": "USA",
+   "title": "The Fight to Pick a New United Nations Secretary-General",
+   "link": "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
+   "date": "Wed, 23 Dec 2026 18:33:42 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-23T20:34:36.634954+00:00"
+  },
   {
    "id": "fdf0f2a3e009",
    "site": "South China Morning Post",
@@ -3520,127 +3648,6 @@
     "ZEA"
    ],
    "found": "2026-12-18T07:55:53.866891+00:00"
-  },
-  {
-   "id": "2ca492c9a513",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
-   "link": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
-   "date": "Fri, 18 Dec 2026 06:00:02 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-18T07:55:53.868530+00:00"
-  },
-  {
-   "id": "95319b9d56c0",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026",
-   "link": "https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026",
-   "date": "Fri, 18 Dec 2026 07:00:01 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:53.868631+00:00"
-  },
-  {
-   "id": "e1831b191a6e",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "How hype culture came for the humble hairbrush",
-   "link": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
-   "date": "Fri, 18 Dec 2026 07:00:01 GMT",
-   "matched": [
-    "Dubai",
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:53.868699+00:00"
-  },
-  {
-   "id": "7824ea95264d",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Adelaide Test day two LIVE updates: Steve Smith takes all-time classic catch as Neser claims ascendancy for Australia",
-   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-two-live-updates-new-zealand-return-to-the-crease-as-australian-bowlers-hunt-for-wickets-20261218-p61ngp.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Fri, 18 Dec 2026 11:00:16 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T01:57:15.548653+00:00"
-  },
-  {
-   "id": "9fe489c2748b",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "Si ayer Rajoy, ahora Vox: la 'queimada' de Feijóo",
-   "link": "https://www.elmundo.es/espana/2026/12/18/6b2404de21efa0b3418b459e.html",
-   "date": "Fri, 18 Dec 2026 01:50:00 +0100",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-18T01:58:18.293257+00:00"
-  },
-  {
-   "id": "502be771a850",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Activist who hailed 'beautiful' October 7 massacre of Israelis moans that there were no keffiyehs at Stop Asian Hate march for subway stomp victim Jacky Liang",
-   "link": "https://www.dailymail.com/news/article-16377077/Activist-Harsha-Walia-keffiyehs-Jacky-Liang-protest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Fri, 18 Dec 2026 00:29:38 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T01:58:31.571444+00:00"
-  },
-  {
-   "id": "4d05da5b6727",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "L’ex-sénateur Stéphane Le Rudulier renvoyé devant le tribunal correctionnel pour violences",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/l-ex-senateur-stephane-le-rudulier-renvoye-devant-le-tribunal-correctionnel-pour-violences_6822603_823448.html",
-   "date": "Thu, 17 Dec 2026 18:37:28 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:50:39.602973+00:00"
-  },
-  {
-   "id": "584b995e2bb7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html",
-   "date": "Thu, 17 Dec 2026 23:01:38 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:50:39.603139+00:00"
-  },
-  {
-   "id": "a4c29fb29a1e",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "De la condamnation de Mounim Sabhi à l’affaire Pormanove, les premiers pas du « bannissement numérique »",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/de-la-condamnation-de-mounim-sabhi-a-l-affaire-pormanove-les-premiers-pas-du-bannissement-numerique_6822568_4408996.html",
-   "date": "Thu, 17 Dec 2026 16:34:20 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T22:50:39.603259+00:00"
-  },
-  {
-   "id": "9807ba0f80ad",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Is Asia heading for an AI-induced financial crisis in 2027?",
-   "link": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
-   "date": "Thu, 17 Dec 2026 21:30:09 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T22:50:49.183218+00:00"
   }
  ]
 }
