@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-22T20:49:21Z",
+ "updated": "2026-12-23T01:05:39Z",
  "articles": [
+  {
+   "id": "a5a65c739552",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Why New Zealand’s Adelaide win was a victory for Test cricket fundamentalism",
+   "link": "https://www.smh.com.au/sport/cricket/why-new-zealand-s-adelaide-win-was-a-victory-for-test-cricket-fundamentalism-20261223-p61o8k.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 23 Dec 2026 11:30:00 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-23T01:03:37.922640+00:00"
+  },
+  {
+   "id": "449a52cba003",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html",
+   "date": "Tue, 22 Dec 2026 21:35:59 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T01:03:40.798373+00:00"
+  },
+  {
+   "id": "e2cbb0b4a5c1",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+   "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+   "date": "Tue, 22 Dec 2026 22:51:59 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T01:03:40.798472+00:00"
+  },
+  {
+   "id": "44ec2d1d81dd",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+   "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss",
+   "date": "Tue, 22 Dec 2026 22:19:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T01:03:44.877066+00:00"
+  },
+  {
+   "id": "714df615351c",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Endurance runner, pilot and SailGP star: the Black Foils daredevil coming to Hong Kong",
+   "link": "https://www.scmp.com/sport/hong-kong/article/3379018/endurance-runner-pilot-and-sailgp-star-black-foils-daredevil-coming-hong-kong",
+   "date": "Wed, 23 Dec 2026 00:00:11 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-23T01:03:48.623695+00:00"
+  },
+  {
+   "id": "cda9fa0ed2cb",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Revealed: Princess Eugenie's fresh start in Dubai away from Epstein scandal surrounding her father... and the £700,000 'buffer' supporting her move with husband Jack Brooksbank",
+   "link": "https://www.dailymail.com/news/royals/article-16386261/What-Dubai-mean-Eugenie-husband-Jack-Brooksbanks.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 23 Dec 2026 00:10:47 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-23T01:04:39.957809+00:00"
+  },
+  {
+   "id": "219fba3aa58a",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Fugitive billionaire's son suspected of murdering beautiful student in London laughs as he hints another man was involved... but could release of more Epstein Files offer fresh hope of solving 18-year mystery?",
+   "link": "https://www.dailymail.com/crime-desk/article-16385123/Fugitive-billionaires-son-suspected-murdering-beautiful-student-London-laughs-hints-man-involved-release.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 23 Dec 2026 00:01:52 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T01:04:39.957898+00:00"
+  },
+  {
+   "id": "a8053602c565",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Thieves who hung out in car parks, attached trackers to 'desirable' vehicles and then stole them from outside owners' homes in a £2.6million scheme are jailed",
+   "link": "https://www.dailymail.com/news/article-16389175/Thieves-hung-car-parks-attached-trackers-vehicles-stole-outside-homes-jailed.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 22 Dec 2026 21:33:43 +0000",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-23T01:04:39.958255+00:00"
+  },
   {
    "id": "010b79d7a462",
    "site": "Le Monde",
@@ -3541,103 +3637,6 @@
     "EAU"
    ],
    "found": "2026-12-17T14:22:24.742643+00:00"
-  },
-  {
-   "id": "5e971be42bef",
-   "site": "Siasat",
-   "country": "India",
-   "title": "11 Indian expats win Rs 6.26L each in Big Ticket’s weekly draw",
-   "link": "https://www.siasat.com/11-indian-expats-win-rs-6-26l-each-in-big-tickets-weekly-draw-3603115/",
-   "date": "Thu, 17 Dec 2026 10:55:18 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-17T14:22:29.708082+00:00"
-  },
-  {
-   "id": "8a02e2d182c6",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Dubai Duty Free draw tickets at 25 pc off for 24 hours on Dec 20",
-   "link": "https://www.siasat.com/dubai-duty-free-draw-tickets-at-25-pc-off-for-24-hours-on-dec-20-3603090/",
-   "date": "Thu, 17 Dec 2026 10:28:23 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-17T14:22:29.708227+00:00"
-  },
-  {
-   "id": "36cff6c42f98",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Info en images. Souss-Massa : La recherche scientifique au service de la sécurité hydrique",
-   "link": "https://www.lavieeco.com/videos/info-en-images-souss-massa-la-recherche-scientifique-au-service-de-la-securite-hydrique/",
-   "date": "Thu, 17 Dec 2026 11:27:49 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:49.438116+00:00"
-  },
-  {
-   "id": "91e279dae0a2",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "La CMR et Barid Cash rapprochent l’attestation de pension des retraités",
-   "link": "https://www.lavieeco.com/comese/la-cmr-et-barid-cash-rapprochent-lattestation-de-pension-des-retraites/",
-   "date": "Thu, 17 Dec 2026 10:53:43 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:49.438215+00:00"
-  },
-  {
-   "id": "2b3b1b0d67f9",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Shahrez Khan: The man who trains for races he can't reach",
-   "link": "https://www.dawn.com/news/2051825/shahrez-khan-the-man-who-trains-for-races-he-cant-reach",
-   "date": "Thu, 17 Dec 2026 09:47:02 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T14:22:52.744301+00:00"
-  },
-  {
-   "id": "aed79c5c0ab8",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "روزگار کی تلاش: 3 سال میں 18 لاکھ پاکستانی خلیجی ممالک کے لیے رجسٹرڈ، کون سا ملک سرِفہرست رہا؟",
-   "link": "https://www.humnews.pk/news/1000722/",
-   "date": "Thu, 17 Dec 2026 17:59:13 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-17T14:22:53.817542+00:00"
-  },
-  {
-   "id": "fa57f9cc3690",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ٹرمپ نے ایپسٹین فائلز کا بل ویٹو کر دیا، کانگریس فیصلہ مسترد کرنے کیلیے متحرک",
-   "link": "https://www.humnews.pk/news/1000732/",
-   "date": "Thu, 17 Dec 2026 19:19:30 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T14:22:53.817822+00:00"
-  },
-  {
-   "id": "8a8bcc997ffe",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "مسلسل اتار چڑھاؤ کے بعد سونے کی قیمتوں میں استحکام، فی تولہ قیمت کتنی ہو گئی؟",
-   "link": "https://www.humnews.pk/news/1000720/",
-   "date": "Thu, 17 Dec 2026 15:22:28 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T14:22:53.818856+00:00"
   }
  ]
 }
