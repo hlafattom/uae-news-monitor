@@ -1,6 +1,169 @@
 {
- "updated": "2026-12-23T01:05:39Z",
+ "updated": "2026-12-23T07:17:30Z",
  "articles": [
+  {
+   "id": "0da6593f77df",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Waller homes in on magic moment and rich goal for young talent",
+   "link": "https://www.smh.com.au/sport/racing/waller-homes-in-on-magic-moment-and-rich-goal-for-young-talent-20261223-p61o9i.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 23 Dec 2026 17:00:00 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-23T07:15:10.083831+00:00"
+  },
+  {
+   "id": "a75353849014",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Soupçonné de fraude massive à l’Assurance-maladie, le cofondateur d’un réseau d’ophtalmologie a été extradé d’Israël vers la France",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/23/soupconne-de-fraude-massive-a-l-assurance-maladie-le-cofondateur-d-un-reseau-d-ophtalmologie-a-ete-extrade-d-israel-vers-la-france_6824767_3224.html",
+   "date": "Wed, 23 Dec 2026 04:27:54 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T07:15:15.864088+00:00"
+  },
+  {
+   "id": "4184a2caca88",
+   "site": "Siasat",
+   "country": "India",
+   "title": "UAE President declares 2027 as Year of Resilience",
+   "link": "https://www.siasat.com/uae-president-declares-2027-as-year-of-resilience-3606391/",
+   "date": "Wed, 23 Dec 2026 05:42:06 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Abu Dhabi",
+    "Mohamed bin Zayed"
+   ],
+   "found": "2026-12-23T07:15:23.136020+00:00"
+  },
+  {
+   "id": "a0c621e0dbf9",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Indian envoy visits Sharjah crash survivors, assures support",
+   "link": "https://www.siasat.com/indian-envoy-visits-sharjah-crash-survivors-assures-support-3606363/",
+   "date": "Wed, 23 Dec 2026 04:23:06 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2026-12-23T07:15:23.136354+00:00"
+  },
+  {
+   "id": "7e373b6b8308",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Former NEC chief to be quizzed over overseas trips with wife",
+   "link": "https://www.koreatimes.co.kr/southkorea/politics/20261223/former-nec-chief-to-be-quizzed-over-overseas-trips-with-wife?utm_source=rss",
+   "date": "Wed, 23 Dec 2026 07:12:02 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-23T07:15:57.651177+00:00"
+  },
+  {
+   "id": "39da71d3b5c3",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea urged to link casinos with tourism assets amid Osaka resort threat",
+   "link": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261223/korea-urged-to-link-casinos-with-tourism-assets-amid-osaka-resort-threat?utm_source=rss",
+   "date": "Wed, 23 Dec 2026 07:12:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T07:15:57.652598+00:00"
+  },
+  {
+   "id": "4aa7e421c0e0",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea's policing model goes global",
+   "link": "https://www.koreatimes.co.kr/southkorea/law-crime/20261223/koreas-policing-model-goes-global?utm_source=rss",
+   "date": "Wed, 23 Dec 2026 07:12:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T07:15:57.653268+00:00"
+  },
+  {
+   "id": "5553c3472ebb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Iran blames US, vows ‘revenge’ over killings in Iraq",
+   "link": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq",
+   "date": "Wed, 23 Dec 2026 08:09:50 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-23T07:16:03.685129+00:00"
+  },
+  {
+   "id": "330a7be6df00",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Karachi's expanding urban sprawl threatens sea turtle nests",
+   "link": "https://www.dawn.com/news/2053220/karachis-expanding-urban-sprawl-threatens-sea-turtle-nests",
+   "date": "Wed, 23 Dec 2026 10:35:16 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T07:16:03.686616+00:00"
+  },
+  {
+   "id": "6fdd675c0d06",
+   "site": "Gazeta Wyborcza",
+   "country": "Poland",
+   "title": "Co grozi nam w Boże Narodzenie? Naukowcy przeanalizowali niemal 80 lat świątecznych nieszczęść",
+   "link": "https://wyborcza.pl/7,75400,33191692,co-grozi-nam-w-boze-narodzenie-naukowcy-przeanalizowali-niemal.html",
+   "date": "Wed, 23 Dec 2026 05:11:00 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-23T07:16:14.383303+00:00"
+  },
+  {
+   "id": "186e69477e78",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Guerra púnica en la IA ('Anthropic delenda est')",
+   "link": "https://www.lavanguardia.com/vida/20261223/11715229/guerra-punica-ia-anthropic-delenda-est.html",
+   "date": "23 Dec 2026 06:00:00 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-23T07:16:28.109245+00:00"
+  },
+  {
+   "id": "767195964d97",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "EDEN CONFIDENTIAL: Mike Tindall reveals he's a big softy on blood sports",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16389043/EDEN-CONFIDENTIAL-Mike-Tindall-reveals-hes-big-softy-blood-sports.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Wed, 23 Dec 2026 04:26:53 +0000",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-23T07:16:41.560746+00:00"
+  },
+  {
+   "id": "eca20ea70cac",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
+   "link": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
+   "date": "Wed, 23 Dec 2026 06:00:26 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-23T07:16:42.272286+00:00"
+  },
   {
    "id": "a5a65c739552",
    "site": "Sydney Morning Herald",
@@ -3481,162 +3644,6 @@
     "EAU"
    ],
    "found": "2026-12-17T19:12:44.980396+00:00"
-  },
-  {
-   "id": "e6cb644cea67",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "USFK civilian employee charged with retaining classified defense information",
-   "link": "https://www.koreatimes.co.kr/world/20261218/usfk-civilian-employee-charged-with-retaining-classified-defense-information?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 19:12:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:13:06.622911+00:00"
-  },
-  {
-   "id": "9a73e70717e2",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "US records first net migration loss in more than 70 years, Census Bureau says",
-   "link": "https://www.koreatimes.co.kr/world/20261218/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says?utm_source=rss",
-   "date": "Thu, 17 Dec 2026 19:12:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:13:06.623133+00:00"
-  },
-  {
-   "id": "495a0d9ceff8",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full",
-   "link": "https://www.dawn.com/news/2051923/hyderabad-kingsmen-owner-fawad-sarwar-confirms-mitchell-marshs-84m-deal-says-contract-paid-in-full",
-   "date": "Thu, 17 Dec 2026 23:21:11 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T19:13:15.729604+00:00"
-  },
-  {
-   "id": "7a2993456c25",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Liam Livingstone cites ‘family circumstances’ as reason for choosing PSL over IPL",
-   "link": "https://www.dawn.com/news/2051905/liam-livingstone-cites-family-circumstances-as-reason-for-choosing-psl-over-ipl",
-   "date": "Thu, 17 Dec 2026 20:00:36 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-17T19:13:15.730975+00:00"
-  },
-  {
-   "id": "e9b58a7df1cb",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پاکستان میں ڈیجیٹل پاسپورٹ سروس کا افتتاح ، نادرا آفس میں پاسپورٹ بنوانے سمیت متعدد سہولتیں",
-   "link": "https://www.humnews.pk/news/1000736/",
-   "date": "Thu, 17 Dec 2026 21:16:58 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-17T19:13:17.988314+00:00"
-  },
-  {
-   "id": "8f618e132c25",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-   "date": "Thu, 17 Dec 2026 18:46:28 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:13:54.833335+00:00"
-  },
-  {
-   "id": "e8e463a3f09b",
-   "site": "Kyiv Independent",
-   "country": "Ukraine",
-   "title": "Ukrainian top prosecutor fired several months after being charged in major graft case",
-   "link": "https://kyivindependent.com/ukrainian-top-prosecutor-fired-several-months-after-being-charged-in-major-graft-case/",
-   "date": "Thu, 17 Dec 2026 15:34:17 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:13:57.146821+00:00"
-  },
-  {
-   "id": "4ab16029320f",
-   "site": "Business Insider",
-   "country": "USA",
-   "title": "The US population barely grew in 2026 as immigration hit a historic low",
-   "link": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
-   "date": "2026-12-17T16:17:40Z",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T19:13:59.339330+00:00"
-  },
-  {
-   "id": "a398fd7f3bcd",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour des excès de nitrates",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-   "date": "Thu, 17 Dec 2026 14:13:17 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:20.474493+00:00"
-  },
-  {
-   "id": "0b1dd59ff855",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
-   "date": "Thu, 17 Dec 2026 12:00:03 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:20.474593+00:00"
-  },
-  {
-   "id": "84fd816e011c",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028",
-   "link": "https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html",
-   "date": "Thu, 17 Dec 2026 06:00:05 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:20.474769+00:00"
-  },
-  {
-   "id": "d5b1077f5f89",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Inflation in Europa: Zentralbank EZB hebt Leitzins auf 2,75 Prozent an",
-   "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-zentralbank-ezb-hebt-leitzins-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss",
-   "date": "Thu, 17 Dec 2026 14:21:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:24.742452+00:00"
-  },
-  {
-   "id": "0c1be53288f3",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "AfD in Sachsen-Anhalt: Wie die neue Regierung Umwelt- und Klimaschutz angreift",
-   "link": "https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-wie-die-neue-regierung-umwelt-und-klimaschutz-angreift-a-6fada590-c4f0-46a8-9a62-68abc6b73b3d#ref=rss",
-   "date": "Thu, 17 Dec 2026 13:23:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-17T14:22:24.742643+00:00"
   }
  ]
 }
