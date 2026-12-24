@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-24T00:53:53Z",
+ "updated": "2026-12-24T07:06:01Z",
  "articles": [
+  {
+   "id": "90e9388febfc",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Tokyo looks to Seoul for answers to urban farming challenges",
+   "link": "https://www.koreatimes.co.kr/southkorea/society/20261224/tokyo-looks-to-seoul-for-answers-to-urban-farming-challenges?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 07:02:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T07:04:22.002689+00:00"
+  },
+  {
+   "id": "1c6f55f0e686",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Former NEC chief questioned over official overseas trips with wife",
+   "link": "https://www.koreatimes.co.kr/southkorea/politics/20261224/former-nec-chief-questioned-over-official-overseas-trips-with-wife?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 07:02:03 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-24T07:04:22.003342+00:00"
+  },
+  {
+   "id": "937e896f9fbf",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Police detain 2 students in Peshawar after ruckus at Islamia College event",
+   "link": "https://www.dawn.com/news/2053331/police-detain-2-students-in-peshawar-after-ruckus-at-islamia-college-event",
+   "date": "Thu, 24 Dec 2026 10:00:11 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T07:04:28.666253+00:00"
+  },
+  {
+   "id": "9dabcff51276",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Barrister Jinnah, for the defence: The case against faceless courts",
+   "link": "https://www.dawn.com/news/2053269/barrister-jinnah-for-the-defence-the-case-against-faceless-courts",
+   "date": "Thu, 24 Dec 2026 10:47:13 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T07:04:28.669204+00:00"
+  },
+  {
+   "id": "492feb367fe8",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Kabul’s intransigence and the future of Pakistan-Afghan relations",
+   "link": "https://www.dawn.com/news/2053250/kabuls-intransigence-and-the-future-of-pakistan-afghan-relations",
+   "date": "Thu, 24 Dec 2026 09:30:02 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-24T07:04:28.670674+00:00"
+  },
+  {
+   "id": "522129976420",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "رونالڈو کے 992 گول مکمل،النصر بھی چیمپئن بن گئی",
+   "link": "https://www.humnews.pk/news/1000983/",
+   "date": "Thu, 24 Dec 2026 09:44:19 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-24T07:04:29.595039+00:00"
+  },
+  {
+   "id": "f3556ca7619a",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Bavulun içinden 2 bin 500 yıllık 'şeytan' çıktı",
+   "link": "https://www.sozcu.com.tr/bavulun-icinden-2-bin-500-yillik-seytan-cikti-p393211",
+   "date": "Thu, 24 Dec 2026 09:34:45 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-24T07:04:57.904081+00:00"
+  },
+  {
+   "id": "36adfd1d86b9",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+   "link": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+   "date": "Wed, 23 Dec 2026 20:11:59 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-24T07:05:09.007010+00:00"
+  },
   {
    "id": "eb0d583a3e60",
    "site": "Le Monde",
@@ -3550,103 +3648,6 @@
     "EAU"
    ],
    "found": "2026-12-18T07:54:43.725280+00:00"
-  },
-  {
-   "id": "4aa5709d5f01",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Silvester: Tierschutzbeauftragte Silvia Breher fordert strengere Regeln fürs Böllern",
-   "link": "https://www.spiegel.de/politik/deutschland/silvester-tierschutzbeauftragte-silvia-breher-fordert-strengere-regeln-fuers-boellern-a-a7dccb4b-5d37-4308-9b2a-6738b575183a#ref=rss",
-   "date": "Fri, 18 Dec 2026 06:22:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:47.578202+00:00"
-  },
-  {
-   "id": "450e880c3d27",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
-   "date": "Fri, 18 Dec 2026 03:08:40 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:51.155282+00:00"
-  },
-  {
-   "id": "042716515c64",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "China’s youth unemployment rate falls again as Beijing steps up jobs push",
-   "link": "https://www.scmp.com/economy/economic-indicators/article/3378554/chinas-youth-unemployment-rate-falls-again-beijing-steps-jobs-push",
-   "date": "Fri, 18 Dec 2026 03:04:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:51.155363+00:00"
-  },
-  {
-   "id": "9f607b511d5b",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Rahul urges students to attend ‘Chhatron ki Goonj’ in Goa",
-   "link": "https://www.siasat.com/rahul-urges-students-to-attend-chhatron-ki-goonj-in-goa-3603439/",
-   "date": "Fri, 18 Dec 2026 02:22:36 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:53.340648+00:00"
-  },
-  {
-   "id": "8d93548d15e3",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Once his 'enemy,' snow leopards now  lifelong mission for Nepali conservationist",
-   "link": "https://www.koreatimes.co.kr/foreignaffairs/20261222/once-his-enemy-snow-leopards-now-lifelong-mission-for-nepali-conservationist?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T07:55:08.028900+00:00"
-  },
-  {
-   "id": "9f1c318fb695",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Korea takes 10 beauty brands to Peru to tap Latin American market",
-   "link": "https://www.koreatimes.co.kr/southkorea/20261218/korea-takes-10-beauty-brands-to-peru-in-push-to-tap-latin-american-market?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:08.030555+00:00"
-  },
-  {
-   "id": "8aab0e999017",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Bae Doo-na returns to confront her past in 'Family Matters' Season 2",
-   "link": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261218/bae-doo-na-returns-to-confront-her-past-in-family-matters-season-2?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 07:52:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-18T07:55:08.031107+00:00"
-  },
-  {
-   "id": "74aba60aa0d9",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "DPM Dar, Ed Miliband discuss next UN chief selection",
-   "link": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
-   "date": "Fri, 18 Dec 2026 07:40:21 +0500",
-   "matched": [
-    "UAE",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-18T07:55:14.573771+00:00"
   }
  ]
 }
