@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-23T20:34:40Z",
+ "updated": "2026-12-24T00:53:53Z",
  "articles": [
+  {
+   "id": "eb0d583a3e60",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html",
+   "date": "Thu, 24 Dec 2026 00:33:22 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T00:52:11.135345+00:00"
+  },
+  {
+   "id": "e32b105654d1",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+   "link": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
+   "date": "Wed, 23 Dec 2026 19:23:53 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T00:52:11.135402+00:00"
+  },
+  {
+   "id": "f150d999d924",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+   "link": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+   "date": "Wed, 23 Dec 2026 22:04:34 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T00:52:11.135574+00:00"
+  },
+  {
+   "id": "fd528a8106b5",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Daewoong Pharmaceutical CEO vows to bolster competitiveness through continued quality innovation",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261224/daewoong-pharmaceutical-ceo-vows-to-bolster-competitiveness-through-continued-quality-innovation?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 00:47:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T00:52:28.983125+00:00"
+  },
+  {
+   "id": "71734d41c4f3",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Manufacturing prowess gives global competitive edge to Daewoong's botulinum toxin",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261224/manufacturing-prowess-gives-global-competitive-edge-to-daewoongs-botulinum-toxin?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 00:47:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T00:52:28.983222+00:00"
+  },
+  {
+   "id": "d9e18216f522",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+   "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+   "date": "Wed, 23 Dec 2026 22:35:18 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-24T00:52:50.683138+00:00"
+  },
+  {
+   "id": "b2892e1a1bae",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "Paula Blasi, la nueva estrella del Movistar: \"Antes corría para mí, ahora valoro la importancia de ser un referente para las niñas\"",
+   "link": "https://www.elmundo.es/deportes/ciclismo/2026/12/23/6b2bda37e85ece9d198b457e.html",
+   "date": "Wed, 23 Dec 2026 22:13:54 +0100",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-24T00:52:50.683383+00:00"
+  },
   {
    "id": "dd80871be8f2",
    "site": "Le Monde",
@@ -3563,91 +3647,6 @@
     "Abu Dhabi"
    ],
    "found": "2026-12-18T07:55:14.573771+00:00"
-  },
-  {
-   "id": "6d7192010127",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Indian merchant facing fraud charges acting as ‘intermediary’ in Iran talks, newspaper says",
-   "link": "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says",
-   "date": "Fri, 18 Dec 2026 10:01:06 +0500",
-   "matched": [
-    "Emirati",
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:14.574648+00:00"
-  },
-  {
-   "id": "6b3085201abb",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Textile exports rise 7.21pc",
-   "link": "https://www.dawn.com/news/2052026/textile-exports-rise-721pc",
-   "date": "Fri, 18 Dec 2026 08:15:27 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:14.575581+00:00"
-  },
-  {
-   "id": "11f744412733",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکا نے کیوبا میں ممکنہ فوجی آپریشن کی تیاری کر لی، سی این این کا دعویٰ",
-   "link": "https://www.humnews.pk/news/1000749/",
-   "date": "Fri, 18 Dec 2026 10:45:24 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-18T07:55:15.678895+00:00"
-  },
-  {
-   "id": "1525a8bf13d9",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Galatasaray'ın tüm planları bozuldu: Yıldız oyuncudan beklenmeyen karar",
-   "link": "https://www.sozcu.com.tr/galatasarayin-tum-planlari-bozuldu-yildiz-oyuncudan-beklenmeyen-karar-p390635",
-   "date": "Fri, 18 Dec 2026 09:27:36 +0300",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-18T07:55:39.081524+00:00"
-  },
-  {
-   "id": "7c9d23d3f466",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Kylie Jenner steps out in glamorous fur coat and curve-hugging pants ahead of beau Timothee Chalamet's SNL hosting gig",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16378831/kylie-jenner-fur-coat-nyc-outing-timothee-chalamet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Fri, 18 Dec 2026 04:38:19 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:51.157382+00:00"
-  },
-  {
-   "id": "a8ccaa371f08",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
-   "link": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
-   "date": "Fri, 18 Dec 2026 05:00:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:55:53.866739+00:00"
-  },
-  {
-   "id": "f91eb85b044b",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
-   "link": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
-   "date": "Thu, 17 Dec 2026 23:09:08 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T07:55:53.866891+00:00"
   }
  ]
 }
