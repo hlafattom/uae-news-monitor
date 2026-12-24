@@ -1,6 +1,236 @@
 {
- "updated": "2026-12-24T07:06:01Z",
+ "updated": "2026-12-24T14:53:44Z",
  "articles": [
+  {
+   "id": "1139e711b27f",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html",
+   "date": "Thu, 24 Dec 2026 14:06:52 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:11.036024+00:00"
+  },
+  {
+   "id": "279be12b0bda",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "A la MDPH de Paris, porte d’accès aux droits liés au handicap : « On nous attribue beaucoup de maux sur lesquels nous n’avons pas la main »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/24/a-la-mdph-de-paris-porte-d-acces-aux-droits-lies-au-handicap-on-nous-attribue-beaucoup-de-maux-sur-lesquels-nous-n-avons-pas-la-main_6825084_3224.html",
+   "date": "Thu, 24 Dec 2026 14:00:12 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:11.036093+00:00"
+  },
+  {
+   "id": "bb7faf222ed3",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Katharina von Schnurbein: »Ausmaß an Antisemitismus wie seit der Schoa nicht mehr«",
+   "link": "https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss",
+   "date": "Thu, 24 Dec 2026 09:56:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:15.683556+00:00"
+  },
+  {
+   "id": "59bb3ff842ac",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong customs seizes HK$2.3 million of illegal weight-loss jabs, arrests 7",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379241/hong-kong-customs-seizes-hk23-million-illegal-weight-loss-jabs-arrests-7",
+   "date": "Thu, 24 Dec 2026 07:42:42 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:20.317411+00:00"
+  },
+  {
+   "id": "60aad0563d11",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
+   "date": "Thu, 24 Dec 2026 07:32:15 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:20.317479+00:00"
+  },
+  {
+   "id": "ef74470d03f9",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Welcome home, real hero: Israel hails Indian pilot Smit Machchhar",
+   "link": "https://www.siasat.com/welcome-home-real-hero-israel-hails-indian-pilot-smit-machchhar-3607289/",
+   "date": "Thu, 24 Dec 2026 10:38:16 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-24T14:51:21.733802+00:00"
+  },
+  {
+   "id": "a0ee39b4297d",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Busan rolls out welcome center to draw winter tourists during Korea Grand Sale",
+   "link": "https://www.koreatimes.co.kr/lifestyle/people-events/20261224/busan-rolls-out-welcome-center-to-draw-winter-tourists-during-korea-grand-sale?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 14:47:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:56.076741+00:00"
+  },
+  {
+   "id": "c8dde943e597",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Suzy shares how she became close friends with Song Hye-kyo, Jennie",
+   "link": "https://www.koreatimes.co.kr/entertainment/20261224/suzy-shares-how-she-became-close-friends-with-song-hye-kyo-jennie?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 14:47:02 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-24T14:51:56.076976+00:00"
+  },
+  {
+   "id": "f322e2f36e4d",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Adil Rais : «L’enjeu est de rétablir un équilibre au niveau des pôles régionaux»",
+   "link": "https://www.lavieeco.com/affaires/investissements/adil-rais-lenjeu-est-de-retablir-un-equilibre-au-niveau-des-poles-regionaux/",
+   "date": "Thu, 24 Dec 2026 08:33:54 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:51:59.728132+00:00"
+  },
+  {
+   "id": "8493de144cd6",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ہمارا مؤقف کسی وزیر یا جماعت سے مختلف ہو تو حب الوطنی پر شک کیا جاتا ہے، بلاول بھٹو",
+   "link": "https://www.humnews.pk/news/1001004/",
+   "date": "Thu, 24 Dec 2026 18:42:30 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-24T14:52:03.999104+00:00"
+  },
+  {
+   "id": "2b8a9192fd90",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پروڈکشن آرڈر کے باوجود عبدالغفور حیدری ایوان میں نہ پہنچ سکے، محسن نقوی نے حراست کی وجوہات بتا دیں",
+   "link": "https://www.humnews.pk/news/1000990/",
+   "date": "Thu, 24 Dec 2026 14:06:43 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-24T14:52:03.999404+00:00"
+  },
+  {
+   "id": "70ff57f59b53",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "اسلام آباد، پیٹرول پمپس پر ناپ تول میں ہیرا پھیری، 3 پمپس کے این او سیز منسوخ",
+   "link": "https://www.humnews.pk/news/1001006/",
+   "date": "Thu, 24 Dec 2026 19:45:19 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-24T14:52:03.999991+00:00"
+  },
+  {
+   "id": "5cc2f5fea5a6",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Russian crypto dealer 'linked to influential Moscow figures' falls to his death in Dubai, with his new bride found 'battered and strangled to death'",
+   "link": "https://www.dailymail.com/news/article-16392811/Russian-crypto-dealer-linked-influential-Moscow-figures-falls-death-Dubai-new-bride-battered-strangled-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 24 Dec 2026 14:37:11 GMT",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2026-12-24T14:52:51.866468+00:00"
+  },
+  {
+   "id": "9c07871f23aa",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Russian crypto dealer 'linked to influential Moscow figures' falls to his death in Dubai, with his new bride found 'battered and strangled to death'",
+   "link": "https://www.dailymail.com/news/article-16392811/Russian-crypto-dealer-linked-influential-Moscow-figures-falls-death-Dubai-new-bride-battered-strangled-death.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 24 Dec 2026 14:37:11 +0000",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2026-12-24T14:52:54.055339+00:00"
+  },
+  {
+   "id": "dac07d082143",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+   "link": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
+   "date": "Thu, 24 Dec 2026 07:00:55 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:52:54.558938+00:00"
+  },
+  {
+   "id": "bfd6b616ba3a",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+   "date": "Thu, 24 Dec 2026 14:41:31 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:52:54.561104+00:00"
+  },
+  {
+   "id": "fa4845bbad8e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "They were promised student loan forgiveness. Then nothing happened",
+   "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+   "date": "Thu, 24 Dec 2026 13:00:25 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:52:54.561636+00:00"
+  },
+  {
+   "id": "87ffbfe09077",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+   "link": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+   "date": "Thu, 24 Dec 2026 11:29:23 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-24T14:52:54.561744+00:00"
+  },
+  {
+   "id": "b0d4150f55e3",
+   "site": "The New Yorker",
+   "country": "USA",
+   "title": "Jean Cocteau, Cinema’s Greatest Polymath",
+   "link": "https://www.newyorker.com/culture/the-front-row/jean-cocteau-cinemas-greatest-polymath",
+   "date": "Thu, 24 Dec 2026 11:00:00 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T14:53:41.112310+00:00"
+  },
   {
    "id": "90e9388febfc",
    "site": "The Korea Times",
@@ -3417,237 +3647,6 @@
     "EAU"
    ],
    "found": "2026-12-18T14:42:24.462675+00:00"
-  },
-  {
-   "id": "ea87d358be8d",
-   "site": "Siasat",
-   "country": "India",
-   "title": "UAE busts international drug network, seizes Rs 226 cr in assets",
-   "link": "https://www.siasat.com/uae-busts-international-drug-network-seizes-rs-226-cr-in-assets-3603705/",
-   "date": "Fri, 18 Dec 2026 09:58:41 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates"
-   ],
-   "found": "2026-12-18T14:42:26.348696+00:00"
-  },
-  {
-   "id": "c183244d3ce6",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "AI-powering data centres deepen water stress in Asia-Pacific, says former Mongolian PM",
-   "link": "https://www.koreatimes.co.kr/world/20261218/ai-powering-data-centres-deepen-water-stress-in-asia-pacific-says-former-mongolian-pm?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 14:42:03 GMT",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-18T14:42:40.654708+00:00"
-  },
-  {
-   "id": "de85176f033e",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Korea updates inflation yardstick to capture changing consumer habits",
-   "link": "https://www.koreatimes.co.kr/economy/policy/20261218/korea-updates-inflation-yardstick-to-capture-changing-consumer-habits?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 14:42:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:40.655083+00:00"
-  },
-  {
-   "id": "5216c183b26b",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Alerte météo: Chutes de neige et fortes rafales de vent",
-   "link": "https://www.lavieeco.com/influences/climat/alerte-meteo-chutes-de-neige-et-fortes-rafales-de-vent/",
-   "date": "Fri, 18 Dec 2026 13:21:52 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:43.471456+00:00"
-  },
-  {
-   "id": "3bf3feef6128",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Tourisme : L’ONMT vise 21,8 millions d’arrivées en 2027",
-   "link": "https://www.lavieeco.com/affaires/tourisme-lonmt-vise-218-millions-darrivees-en-2027/",
-   "date": "Fri, 18 Dec 2026 10:28:54 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:43.471649+00:00"
-  },
-  {
-   "id": "33fc891e2dce",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Industrie : Le Maroc accélère sa marche vers la souveraineté",
-   "link": "https://www.lavieeco.com/au-royaume/evenement/industrie-le-maroc-accelere-sa-marche-vers-la-souverainete/",
-   "date": "Fri, 18 Dec 2026 09:33:04 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:43.471761+00:00"
-  },
-  {
-   "id": "2d9d872f350b",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Stress hydrique : Errachidia-Tinejdad prépare son contrat de nappe",
-   "link": "https://www.lavieeco.com/au-royaume/scans/stress-hydrique-errachidia-tinejdad-prepare-son-contrat-de-nappe/",
-   "date": "Fri, 18 Dec 2026 08:55:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:43.471808+00:00"
-  },
-  {
-   "id": "04928ebf467c",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "‘Keep it to sports’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
-   "link": "https://www.dawn.com/news/2052118/keep-it-to-sports-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars",
-   "date": "Fri, 18 Dec 2026 17:49:52 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T14:42:46.777854+00:00"
-  },
-  {
-   "id": "4b8076ffc2e7",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
-   "link": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases",
-   "date": "Fri, 18 Dec 2026 18:22:49 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:46.779236+00:00"
-  },
-  {
-   "id": "08e579130089",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
-   "link": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
-   "date": "Fri, 18 Dec 2026 15:31:38 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:46.779783+00:00"
-  },
-  {
-   "id": "7fe64b90a987",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
-   "link": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
-   "date": "Fri, 18 Dec 2026 14:19:48 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T14:42:46.780013+00:00"
-  },
-  {
-   "id": "b8dbda6e83df",
-   "site": "Rzeczpospolita",
-   "country": "Poland",
-   "title": "„Wybory nie czynią z ekstremisty demokraty”. Bundesrat chce zbadać możliwość delegalizacji AfD",
-   "link": "https://www.rp.pl/polityka/art45658431-wybory-nie-czynia-z-ekstremisty-demokraty-bundesrat-chce-zbadac-mozliwosc-delegalizacji-afd",
-   "date": "Fri, 18 Dec 2026 13:53:00 +0100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-18T14:42:57.234291+00:00"
-  },
-  {
-   "id": "7a0a919b5dc3",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "'Qualified surgeons think BBLs are too risky': Coroner calls for government crackdown on dangerous cosmetic procedures by beauticians after mother-of-five died after Brazilian Butt Lift",
-   "link": "https://www.dailymail.com/news/article-16379795/BBL-risky-coroner-government-crackdown-Brazilian-Butt-Lift.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Fri, 18 Dec 2026 13:55:48 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:43:26.236997+00:00"
-  },
-  {
-   "id": "6565ac6d0ee0",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-   "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-   "date": "Fri, 18 Dec 2026 12:57:51 GMT",
-   "matched": [
-    "EAU",
-    "UEA"
-   ],
-   "found": "2026-12-18T14:43:26.991308+00:00"
-  },
-  {
-   "id": "f271bf36292c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘They’re going to duke it out’: Dunesday on track for huge box office returns",
-   "link": "https://www.theguardian.com/film/2026/dec/18/dunesday-huge-box-office-returns-avengers-doomsday-dune-3",
-   "date": "Fri, 18 Dec 2026 12:12:00 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:43:26.991428+00:00"
-  },
-  {
-   "id": "0dfeb19fb597",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
-   "link": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
-   "date": "Fri, 18 Dec 2026 11:00:08 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:43:26.991487+00:00"
-  },
-  {
-   "id": "ed25a07e5ec5",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
-   "link": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
-   "date": "Fri, 18 Dec 2026 08:24:09 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:43.724804+00:00"
-  },
-  {
-   "id": "0058f41e0709",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Les beaux livres d’illustration, BD et mangas sélectionnés par « Le Monde des livres » pour Noël",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/18/les-beaux-livres-d-illustration-bd-et-mangas-selectionnes-par-le-monde-des-livres-pour-noel-sempe-masereel-morris_6822760_3246.html",
-   "date": "Fri, 18 Dec 2026 05:35:21 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:43.724957+00:00"
-  },
-  {
-   "id": "e0c0eb42d8f6",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Que faire en famille à Paris et alentours pendant les vacances de Noël ?",
-   "link": "https://www.lemonde.fr/intimites/article/2026/12/18/que-faire-en-famille-a-paris-et-alentours-pendant-les-vacances-de-noel_6822780_6190330.html",
-   "date": "Fri, 18 Dec 2026 08:00:11 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T07:54:43.725280+00:00"
   }
  ]
 }
