@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-24T14:53:44Z",
+ "updated": "2026-12-24T20:30:38Z",
  "articles": [
+  {
+   "id": "b35d759b9ea5",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Bureaucratic block: Public servants revealed as the worst stallers of NSW reforms",
+   "link": "https://www.smh.com.au/politics/nsw/bureaucratic-block-public-servants-revealed-as-the-worst-stallers-of-nsw-reforms-20261225-p61mht.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Fri, 25 Dec 2026 05:00:00 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T20:28:03.068204+00:00"
+  },
+  {
+   "id": "e4d35ec090d0",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »",
+   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html",
+   "date": "Thu, 24 Dec 2026 19:00:17 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T20:28:06.851192+00:00"
+  },
+  {
+   "id": "8f6eecb4daa8",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Fiona Erdmann zuliebe - Ihr muslimischer Mann trägt Weihnachts-Pulli",
+   "link": "https://www.bild.de/unterhaltung/stars-und-leute/fiona-erdmann-ihr-zuliebe-traegt-mann-mo-einen-weihnachts-pulli-6b2a3bb4fdf90f269f74b98d",
+   "date": "Thu, 24 Dec 2026 18:02:03 CET",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-24T20:28:09.189624+00:00"
+  },
+  {
+   "id": "d729a905b444",
+   "site": "Siasat",
+   "country": "India",
+   "title": "12 Indians win Rs 6.31 lakh each in Big Ticket Abu Dhabi draw",
+   "link": "https://www.siasat.com/12-indians-win-rs-6-31-lakh-each-in-big-ticket-abu-dhabi-draw-3607488/",
+   "date": "Thu, 24 Dec 2026 15:17:57 +0000",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-24T20:28:14.081437+00:00"
+  },
+  {
+   "id": "83b0c74ad7b1",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Family-run winery captures Yeongdong terroir in award-winning Korean wines",
+   "link": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261225/family-run-winery-captures-yeongdong-terroir-in-award-winning-korean-wines?utm_source=rss",
+   "date": "Thu, 24 Dec 2026 20:27:02 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-24T20:28:45.446286+00:00"
+  },
+  {
+   "id": "9be3ff0730bf",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Dakhla-Oued Eddahab : Plus de 2,61 MMDH d’investissements programmés par la SRM",
+   "link": "https://www.lavieeco.com/au-royaume/dakhla-oued-eddahab-plus-de-261-mmdh-dinvestissements-programmes-par-la-srm/",
+   "date": "Thu, 24 Dec 2026 15:59:59 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T20:28:48.963446+00:00"
+  },
+  {
+   "id": "196e7796ebf9",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Eau potable : la SRM Casablanca-Settat inaugure le réservoir d’Errahma et parachève la sécurisation de l’alimentation de Casablanca Ouest",
+   "link": "https://www.lavieeco.com/comese/eau-potable-la-srm-casablanca-settat-inaugure-le-reservoir-derrahma-et-paracheve-la-securisation-de-lalimentation-de-casablanca-ouest/",
+   "date": "Thu, 24 Dec 2026 15:56:58 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T20:28:48.963524+00:00"
+  },
+  {
+   "id": "faf6fdd09835",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Society: REWIRING THE ASSEMBLY LINE",
+   "link": "https://www.dawn.com/news/2052145/society-rewiring-the-assembly-line",
+   "date": "Sun, 20 Dec 2026 04:56:47 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-24T20:28:51.475058+00:00"
+  },
+  {
+   "id": "f9b6d1ffce4d",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "متنازع گفتگو پر شہزاد غیاث کی معافی، معاملہ کیا تھا اور سوشل میڈیا پر اتنا ردعمل کیوں آیا؟",
+   "link": "https://www.humnews.pk/news/1001018/",
+   "date": "Fri, 25 Dec 2026 00:37:10 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-24T20:28:52.385956+00:00"
+  },
+  {
+   "id": "334a4d683f8c",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Abu Dhabi 'spy sheikh' ditches $500M stake in Trump crypto firm as its coin craters and Democrats circle",
+   "link": "https://www.dailymail.com/news/article-16380233/Abu-Dhabi-spy-sheikh-Trump-Democrats-circle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 24 Dec 2026 19:08:22 GMT",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-24T20:29:39.025005+00:00"
+  },
+  {
+   "id": "0f1392979956",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "I've taken the new Wegovy 'skinny' pill for a month. It finally broke my weight-loss plateau, writes LOUISE ATKINSON, but at what cost? Week by week, here's my honest account of EVERYTHING that happened...",
+   "link": "https://www.dailymail.com/lifestyle/fitness-wellbeing/article-16031903/Wegovy-skinny-pill-weight-loss-LOUISE-ATKINSON.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 24 Dec 2026 16:41:59 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-24T20:29:42.213120+00:00"
+  },
   {
    "id": "1139e711b27f",
    "site": "Le Monde",
@@ -3515,138 +3648,6 @@
     "EAU"
    ],
    "found": "2026-12-18T19:18:23.661656+00:00"
-  },
-  {
-   "id": "bc41a9ddaee1",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "La SRM Casablanca-Settat renforce la sécurisation de l’alimentation en eau potable de la zone Ouest de Casablanca",
-   "link": "https://www.lavieeco.com/comese/la-srm-casablanca-settat-renforce-la-securisation-de-lalimentation-en-eau-potable-de-la-zone-ouest-de-casablanca/",
-   "date": "Fri, 18 Dec 2026 17:53:54 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:18:43.462656+00:00"
-  },
-  {
-   "id": "68fe8227e4e3",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Marchés publics : L’OMCP publie six rapports statistiques de la période 2020-2025",
-   "link": "https://www.lavieeco.com/affaires/marches-publics-lomcp-publie-six-rapports-statistiques-de-la-periode-2020-2025/",
-   "date": "Fri, 18 Dec 2026 15:15:55 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:18:43.463014+00:00"
-  },
-  {
-   "id": "75992b672fda",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ملک کے مختلف علاقوں میں گرج چمک کے ساتھ بارش اور برفباری کی پیشگوئی",
-   "link": "https://www.humnews.pk/news/1000773/",
-   "date": "Fri, 18 Dec 2026 22:11:15 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-18T19:18:48.683878+00:00"
-  },
-  {
-   "id": "e8848451f850",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "'Tomboy' athlete bagged top ESPN job after beauty queen plot... now she reveals what really happens off-camera and names famous football coaches who have EXPLODED at her",
-   "link": "https://www.dailymail.com/sport/college-football/article-16375679/katie-george-espn-volleyball-pageant.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Fri, 18 Dec 2026 18:16:14 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:19:44.848365+00:00"
-  },
-  {
-   "id": "08c7eda79307",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
-   "link": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
-   "date": "Fri, 18 Dec 2026 15:28:37 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:19:48.185697+00:00"
-  },
-  {
-   "id": "79dc86bd1753",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Magnitude 7.2 earthquake strikes off Japan",
-   "link": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sat, 19 Dec 2026 00:48:47 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:10.752175+00:00"
-  },
-  {
-   "id": "ccc1fcaa70d4",
-   "site": "The Reporter",
-   "country": "Ethiopia",
-   "title": "AI and consumer demand seen as sustaining resilience",
-   "link": "https://www.thereporterethiopia.com/54096/",
-   "date": "Fri, 18 Dec 2026 12:24:58 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:14.562835+00:00"
-  },
-  {
-   "id": "72ebd6830bc7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
-   "link": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html",
-   "date": "Fri, 18 Dec 2026 08:57:49 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:16.751749+00:00"
-  },
-  {
-   "id": "4f8a39a3fdcd",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
-   "link": "https://www.spiegel.de/netzwelt/netzpolitik/vorratsdatenspeicherung-bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-a-dcc0ca2f-de52-42e6-b00a-1db828a60daf#ref=rss",
-   "date": "Fri, 18 Dec 2026 12:09:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:21.155989+00:00"
-  },
-  {
-   "id": "5381fafc0ce8",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "When fame becomes deadly: Mexican influencers caught in cartel crossfire",
-   "link": "https://www.scmp.com/news/world/americas/article/3378657/when-fame-becomes-deadly-mexican-influencers-caught-cartel-crossfire",
-   "date": "Fri, 18 Dec 2026 13:04:12 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:24.461599+00:00"
-  },
-  {
-   "id": "d039acb75289",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong to launch screening drive for up to 120,000 elderly residents a year",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3378617/hong-kong-launch-screening-drive-120000-elderly-residents-year",
-   "date": "Fri, 18 Dec 2026 09:11:25 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T14:42:24.462675+00:00"
   }
  ]
 }
