@@ -1,6 +1,179 @@
 {
- "updated": "2026-12-25T07:02:25Z",
+ "updated": "2026-12-25T14:42:36Z",
  "articles": [
+  {
+   "id": "9d89e6b7aa69",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
+   "date": "Fri, 25 Dec 2026 10:30:06 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:39:57.220591+00:00"
+  },
+  {
+   "id": "383d6bb8eda9",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Jake Paul: Influencer verliert Boxkampf in Dubai gegen Cédric Doumbé",
+   "link": "https://www.spiegel.de/sport/jake-paul-influencer-verliert-boxkampf-in-dubai-gegen-cedric-doumbe-a-c1190073-9360-4116-a66c-5615be1d253a#ref=rss",
+   "date": "Fri, 25 Dec 2026 11:39:00 +0100",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T14:40:01.623386+00:00"
+  },
+  {
+   "id": "09bd7ff0abb8",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "»Harry Potter«: So waren die ersten Folgen der neuen Serie",
+   "link": "https://www.spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa#ref=rss",
+   "date": "Fri, 25 Dec 2026 09:55:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:01.623537+00:00"
+  },
+  {
+   "id": "80066f8341a2",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "SCMP Best Bets: Knockin' Heels a knockout tip at Sha Tin",
+   "link": "https://www.scmp.com/sport/racing/article/3379362/scmp-best-bets-knockin-heels-knockout-tip-sha-tin",
+   "date": "Fri, 25 Dec 2026 12:23:05 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:05.565458+00:00"
+  },
+  {
+   "id": "26d5a0cff1c9",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong stresses charging piles are safe after EV emits smoke in Fanling",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling",
+   "date": "Fri, 25 Dec 2026 10:05:55 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:05.565958+00:00"
+  },
+  {
+   "id": "bc745748a498",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Etihad extends flight cancellations to Riyadh, Dammam",
+   "link": "https://www.siasat.com/etihad-extends-flight-cancellations-to-riyadh-dammam-3607870/",
+   "date": "Fri, 25 Dec 2026 10:54:22 +0000",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-25T14:40:07.354010+00:00"
+  },
+  {
+   "id": "bf1bc1554901",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Dubai deports key Mahadev betting accused Anil Agrawal to India",
+   "link": "https://www.siasat.com/dubai-deports-key-mahadev-betting-accused-anil-agrawal-to-india-3607809/",
+   "date": "Fri, 25 Dec 2026 09:45:00 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Dubai",
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:07.354371+00:00"
+  },
+  {
+   "id": "0d67f0975f67",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Entreprises publiques : La gouvernance à l’épreuve des territoires",
+   "link": "https://www.lavieeco.com/affaires/entreprises-publiques-la-gouvernance-a-lepreuve-des-territoires/",
+   "date": "Fri, 25 Dec 2026 09:21:49 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:45.119754+00:00"
+  },
+  {
+   "id": "ece1f27724a9",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
+   "link": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
+   "date": "Fri, 25 Dec 2026 18:45:29 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:47.679949+00:00"
+  },
+  {
+   "id": "4982856088a9",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
+   "link": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
+   "date": "Fri, 25 Dec 2026 16:28:21 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:40:47.681458+00:00"
+  },
+  {
+   "id": "720402ce699d",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "جناح کا 150واں یومِ پیدائش: پاکستان کے قیام کی جدوجہد کا تاریخی سفر",
+   "link": "https://www.humnews.pk/news/1001029/",
+   "date": "Fri, 25 Dec 2026 17:29:20 +0500",
+   "matched": [
+    "دوبی",
+    "دوب"
+   ],
+   "found": "2026-12-25T14:40:48.817456+00:00"
+  },
+  {
+   "id": "54f84943c936",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "نیوزی لینڈ کے خلاف ٹیسٹ سیریز برابر کرنے کا مشن، آسٹریلوی کپتان پیٹ کمنز کی ٹیم میں واپسی",
+   "link": "https://www.humnews.pk/news/1001024/",
+   "date": "Fri, 25 Dec 2026 12:46:33 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-25T14:40:48.819273+00:00"
+  },
+  {
+   "id": "d3c3442427db",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Children’s and teens roundup – the best new picture books and novels",
+   "link": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+   "date": "Fri, 25 Dec 2026 12:00:51 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T14:41:26.092361+00:00"
+  },
+  {
+   "id": "3d3234ba56c7",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
+   "date": "Fri, 25 Dec 2026 12:00:52 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-25T14:41:26.092899+00:00"
+  },
   {
    "id": "1a5afad4c256",
    "site": "Le Monde",
@@ -3481,174 +3654,6 @@
     "EAU"
    ],
    "found": "2026-12-19T13:39:09.377446+00:00"
-  },
-  {
-   "id": "df45eb822187",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘It’s me but not me’: can AI give good beauty advice?",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-   "date": "Sat, 19 Dec 2026 12:00:38 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:10.137655+00:00"
-  },
-  {
-   "id": "c52e07bc5f5c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
-   "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
-   "date": "Sat, 19 Dec 2026 12:00:38 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T13:39:10.137725+00:00"
-  },
-  {
-   "id": "cd24f801044d",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "link": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-   "date": "Sat, 19 Dec 2026 13:00:37 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-19T13:39:10.138299+00:00"
-  },
-  {
-   "id": "7853ec604951",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
-   "date": "Sat, 19 Dec 2026 12:00:37 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:10.139091+00:00"
-  },
-  {
-   "id": "156d7bca4ddf",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-   "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-   "date": "Fri, 18 Dec 2026 19:13:43 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:10.140526+00:00"
-  },
-  {
-   "id": "600251a7054d",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
-   "link": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
-   "date": "Sat, 19 Dec 2026 08:00:07 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:13.496178+00:00"
-  },
-  {
-   "id": "f9b2900e18c0",
-   "site": "The New Yorker",
-   "country": "USA",
-   "title": "Olivia Reavey’s Aggressively Bodily Portraits",
-   "link": "https://www.newyorker.com/culture/photo-booth/olivia-reaveys-aggressively-bodily-portraits",
-   "date": "Sat, 19 Dec 2026 11:00:00 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:58.519062+00:00"
-  },
-  {
-   "id": "2af8efaf3bd5",
-   "site": "The New Yorker",
-   "country": "USA",
-   "title": "The Remarkable “La Gradiva” Finds Beauty and Despair in the Ashes of Pompeii",
-   "link": "https://www.newyorker.com/culture/the-current-cinema/the-remarkable-la-gradiva-finds-beauty-and-despair-in-the-ashes-of-pompeii",
-   "date": "Sat, 19 Dec 2026 11:00:00 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:58.519161+00:00"
-  },
-  {
-   "id": "0fe30066c527",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
-   "date": "Sat, 19 Dec 2026 05:30:06 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T07:43:25.872499+00:00"
-  },
-  {
-   "id": "8d776bf70f01",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
-   "date": "Sat, 19 Dec 2026 08:04:53 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T07:43:25.872550+00:00"
-  },
-  {
-   "id": "2d7b15cfd899",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong’s plastic bottle return scheme isn’t perfect but deserves support",
-   "link": "https://www.scmp.com/opinion/letters/article/3378557/hong-kongs-plastic-bottle-return-scheme-isnt-perfect-deserves-support",
-   "date": "Sat, 19 Dec 2026 03:30:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T07:43:29.287876+00:00"
-  },
-  {
-   "id": "77a4d328a05c",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Seoul museum to display ancient Baekje gilt-bronze cap, shoes",
-   "link": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261219/seoul-museum-to-display-ancient-baekje-gilt-bronze-cap-shoes?utm_source=rss",
-   "date": "Sat, 19 Dec 2026 07:37:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-19T07:43:37.371016+00:00"
-  },
-  {
-   "id": "11843f0a9682",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ٹرمپ انتظامیہ نے کانگریس کی مخالفت کے باوجود اسرائیل کو 6 ارب ڈالر کے ہتھیار فروخت کرنے کی منظوری دے دی",
-   "link": "https://www.humnews.pk/news/1000784/",
-   "date": "Sat, 19 Dec 2026 12:12:03 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-19T07:43:41.828308+00:00"
-  },
-  {
-   "id": "3dd6e8a56932",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "نئے سیکرٹری جنرل پر اتفاق نہ ہو سکا، اقوام متحدہ میں عبوری سربراہ لانے کی تیاری",
-   "link": "https://www.humnews.pk/news/1000780/",
-   "date": "Sat, 19 Dec 2026 09:15:29 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-19T07:43:41.828940+00:00"
   }
  ]
 }
