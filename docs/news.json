@@ -1,6 +1,163 @@
 {
- "updated": "2026-12-25T00:38:39Z",
+ "updated": "2026-12-25T07:02:25Z",
  "articles": [
+  {
+   "id": "1a5afad4c256",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
+   "date": "Thu, 24 Dec 2026 17:22:23 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T07:00:05.854874+00:00"
+  },
+  {
+   "id": "d40b8f745e0d",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "YouTuber-turned-boxer Jake Paul loses again, this time to MMA fighter in 6th-round knockout",
+   "link": "https://www.scmp.com/sport/boxing/article/3379309/youtuber-turned-boxer-jake-paul-loses-again-time-mma-fighter-6th-round-knockout",
+   "date": "Fri, 25 Dec 2026 04:29:56 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T07:00:14.118297+00:00"
+  },
+  {
+   "id": "4c366e59688a",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Flydubai hero Machchhar in Mumbai, says ‘happy to be back home’",
+   "link": "https://www.siasat.com/flydubai-hero-machchhar-in-mumbai-says-happy-to-be-back-home-3607570/",
+   "date": "Fri, 25 Dec 2026 02:38:32 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T07:00:16.086645+00:00"
+  },
+  {
+   "id": "cb62c436a29c",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Kim Seol-hyun's breakout moment? Song Hye-kyo, Cha Seung-won praise her acting in 'Tantara'",
+   "link": "https://www.koreatimes.co.kr/entertainment/20261225/kim-seol-hyuns-breakout-moment-song-hye-kyo-cha-seung-won-praise-her-acting-in-tantara?utm_source=rss",
+   "date": "Fri, 25 Dec 2026 06:52:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T07:00:47.776207+00:00"
+  },
+  {
+   "id": "57758b50001f",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Bookings for $150-plus Christmas meals rise 15%, but budget dining grows faster",
+   "link": "https://www.koreatimes.co.kr/lifestyle/20261225/bookings-for-150-plus-christmas-meals-rise-15-but-budget-dining-grows-faster?utm_source=rss",
+   "date": "Fri, 25 Dec 2026 06:52:02 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-25T07:00:47.776875+00:00"
+  },
+  {
+   "id": "789f586ed554",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Shield investors from red tape, PM orders",
+   "link": "https://www.dawn.com/news/2053620/shield-investors-from-red-tape-pm-orders",
+   "date": "Fri, 25 Dec 2026 04:57:00 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T07:00:53.477920+00:00"
+  },
+  {
+   "id": "d46e124913da",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "The bailout equilibrium",
+   "link": "https://www.dawn.com/news/2053643/the-bailout-equilibrium",
+   "date": "Fri, 25 Dec 2026 08:54:19 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T07:00:53.482746+00:00"
+  },
+  {
+   "id": "39a839c62c15",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Affordable medical devices",
+   "link": "https://www.dawn.com/news/2053644/affordable-medical-devices",
+   "date": "Fri, 25 Dec 2026 04:56:04 +0500",
+   "matched": [
+    "UAE",
+    "ZEA"
+   ],
+   "found": "2026-12-25T07:00:53.483210+00:00"
+  },
+  {
+   "id": "3d9dc113e409",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+   "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+   "date": "Fri, 25 Dec 2026 06:37:03 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-25T07:01:00.219652+00:00"
+  },
+  {
+   "id": "2272259d3761",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+   "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+   "date": "Fri, 25 Dec 2026 05:55:39 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T07:01:00.219720+00:00"
+  },
+  {
+   "id": "7b9780a338a8",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "İki uçak çarpıştı: Havalimanında facianın ucundan dönüldü",
+   "link": "https://www.sozcu.com.tr/iki-ucak-carpisti-havalimaninda-facianin-ucundan-donuldu-p393544",
+   "date": "Fri, 25 Dec 2026 09:42:56 +0300",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-25T07:01:12.606922+00:00"
+  },
+  {
+   "id": "98b65aa9973e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The gift that changed me: my mother made me a recipe book for my 21st – and gave me a new sense of self",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self",
+   "date": "Fri, 25 Dec 2026 05:00:45 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T07:01:20.034838+00:00"
+  },
+  {
+   "id": "3e5c2ae698f4",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+   "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+   "date": "Thu, 24 Dec 2026 22:10:26 -0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-25T07:01:21.835737+00:00"
+  },
   {
    "id": "90781d6eca1c",
    "site": "The Korea Times",
@@ -3492,163 +3649,6 @@
     "دوب"
    ],
    "found": "2026-12-19T07:43:41.828940+00:00"
-  },
-  {
-   "id": "c653fa51080f",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "کچھوا، عقاب، اور گنجا سر: عظیم المیہ نگار کی ڈرامائی موت کا قصہ جو آج بھی معما ہے",
-   "link": "https://www.humnews.pk/news/1000786/",
-   "date": "Sat, 19 Dec 2026 11:54:26 +0500",
-   "matched": [
-    "دبی",
-    "دوب"
-   ],
-   "found": "2026-12-19T07:43:41.829355+00:00"
-  },
-  {
-   "id": "504cbf2b458e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "حوثیوں کا سعودی عرب کی تیل و گیس تنصیبات اور پاور پلانٹس پر حملوں کا دعویٰ",
-   "link": "https://www.humnews.pk/news/1000779/",
-   "date": "Sat, 19 Dec 2026 09:03:22 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-19T07:43:41.829762+00:00"
-  },
-  {
-   "id": "e2fc7e050f0c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
-   "link": "https://www.theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
-   "date": "Sat, 19 Dec 2026 06:00:29 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T07:44:04.215609+00:00"
-  },
-  {
-   "id": "1f1b00b90d93",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Head brings up another century in Adelaide",
-   "link": "https://www.smh.com.au/national/head-brings-up-another-century-in-adelaide-20261219-p61nps.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sat, 19 Dec 2026 12:55:45 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T01:58:44.425786+00:00"
-  },
-  {
-   "id": "92cd4cf25e29",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Adelaide Test day three LIVE updates: Travis Head hits century in fifth-straight Adelaide Test after Steve Smith departs",
-   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-three-live-updates-travis-head-chases-a-century-steve-smith-just-chases-runs-for-australia-20261219-p61noq.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sat, 19 Dec 2026 10:58:14 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T01:58:44.425874+00:00"
-  },
-  {
-   "id": "60d331498dea",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
-   "date": "Sat, 19 Dec 2026 00:48:55 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T01:58:47.596089+00:00"
-  },
-  {
-   "id": "1e88709cd090",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Princess Eugenie 'is quitting the UK for Dubai imminently' amid scandals surrounding her disgraced father Andrew Mountbatten-Windsor",
-   "link": "https://www.dailymail.com/news/royals/article-16381109/Princess-Eugenie-quitting-UK-Dubai-imminently-amid-scandals-surrounding-disgraced-father-Andrew-Mountbatten-Windsor.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Sat, 19 Dec 2026 00:12:23 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-19T02:00:04.205598+00:00"
-  },
-  {
-   "id": "010d27df00c3",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Look 10% hotter... in a hurry. The hero beauty products that will transform limp hair, unmanicured nails and tired eyes during peak party season",
-   "link": "https://www.dailymail.com/lifestyle/beauty/article-16368323/Look-10-hotter-hurry-hero-beauty-products-transform-limp-hair-unmanicured-nails-tired-eyes-peak-party-season.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 19 Dec 2026 00:51:12 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T02:00:05.686000+00:00"
-  },
-  {
-   "id": "870fe8ab875b",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Princess Eugenie 'is quitting the UK for Dubai imminently' amid scandals surrounding her disgraced father Andrew Mountbatten-Windsor",
-   "link": "https://www.dailymail.com/news/royals/article-16381109/Princess-Eugenie-quitting-UK-Dubai-imminently-amid-scandals-surrounding-disgraced-father-Andrew-Mountbatten-Windsor.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 19 Dec 2026 00:12:23 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-19T02:00:05.686096+00:00"
-  },
-  {
-   "id": "6cd3e038e708",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-   "date": "Sat, 19 Dec 2026 01:57:55 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T02:00:06.068322+00:00"
-  },
-  {
-   "id": "f600b4c9238e",
-   "site": "Business Insider",
-   "country": "USA",
-   "title": "Congressman urges investigation into organ-donation groups, cites our reporting",
-   "link": "https://www.businessinsider.com/congressman-urges-investigation-organ-donation-tissue-beauty-injections-2026-12",
-   "date": "2026-12-19T01:05:08Z",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T02:00:10.418833+00:00"
-  },
-  {
-   "id": "de6d76c6e051",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
-   "date": "Fri, 18 Dec 2026 21:48:24 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T22:59:08.160499+00:00"
-  },
-  {
-   "id": "98474bb66caf",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "P&G Korea pivots to bet on people in AI era",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261219/pg-korea-pivots-to-bet-on-people-in-ai-era?utm_source=rss",
-   "date": "Fri, 18 Dec 2026 22:57:02 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-18T22:59:35.736427+00:00"
   }
  ]
 }
