@@ -1,6 +1,199 @@
 {
- "updated": "2026-12-25T14:42:36Z",
+ "updated": "2026-12-25T20:13:28Z",
  "articles": [
+  {
+   "id": "63848c0a02d2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
+   "date": "Fri, 25 Dec 2026 18:21:28 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:03.931208+00:00"
+  },
+  {
+   "id": "915a4264b2e0",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
+   "link": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html",
+   "date": "Fri, 25 Dec 2026 18:00:07 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:03.931255+00:00"
+  },
+  {
+   "id": "00d93e038542",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html",
+   "date": "Fri, 25 Dec 2026 16:00:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:03.931378+00:00"
+  },
+  {
+   "id": "c1597d9e4374",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance",
+   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html",
+   "date": "Fri, 25 Dec 2026 18:00:11 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:03.931412+00:00"
+  },
+  {
+   "id": "50e8d85e69ae",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+   "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+   "date": "Fri, 25 Dec 2026 18:20:17 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:03.931434+00:00"
+  },
+  {
+   "id": "38fbbef1b3e2",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Eaux usées épurées : Un potentiel annuel de 300 millions de m³ d’ici 2034",
+   "link": "https://www.lavieeco.com/au-royaume/eaux-usees-epurees-un-potentiel-annuel-de-300-millions-de-m%c2%b3-dici-2034/",
+   "date": "Fri, 25 Dec 2026 17:02:28 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:51.632489+00:00"
+  },
+  {
+   "id": "9a58ff54838a",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "SRM Souss-Massa : 10,17 milliards de DH d’investissements à l’horizon 2031",
+   "link": "https://www.lavieeco.com/affaires/investissements/srm-souss-massa-1017-milliards-de-dh-dinvestissements-a-lhorizon-2031/",
+   "date": "Fri, 25 Dec 2026 14:40:33 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:51.632624+00:00"
+  },
+  {
+   "id": "0428c3a2ba89",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
+   "link": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
+   "date": "Sat, 26 Dec 2026 00:32:38 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:54.053448+00:00"
+  },
+  {
+   "id": "be41ed2e8be4",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
+   "link": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
+   "date": "Fri, 25 Dec 2026 20:53:42 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:11:54.053726+00:00"
+  },
+  {
+   "id": "b733f2a9b369",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سزائے موت کے خوف کے باوجود شیخ حسینہ بنگلہ دیش واپس کیوں جا رہی ہیں؟",
+   "link": "https://www.humnews.pk/news/1001038/",
+   "date": "Fri, 25 Dec 2026 20:47:52 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-25T20:11:55.494605+00:00"
+  },
+  {
+   "id": "33db59d5ae01",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "قائداعظم کے یوم ولادت پر ڈھاکا میں ریلی، 1947 کی آزادی کو آئینی تسلیم کرنے کا مطالبہ",
+   "link": "https://www.humnews.pk/news/1001043/",
+   "date": "Fri, 25 Dec 2026 23:39:48 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-25T20:11:55.495159+00:00"
+  },
+  {
+   "id": "d577fd875f09",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "date": "Fri, 25 Dec 2026 19:45:43 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:12:01.999434+00:00"
+  },
+  {
+   "id": "08e0df6ba0d3",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "date": "Fri, 25 Dec 2026 18:23:08 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:12:01.999511+00:00"
+  },
+  {
+   "id": "7dee61def407",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "Las navidades de la Familia Real: entre Zarzuela y Abu Dabi",
+   "link": "https://www.elmundo.es/espana/2026/12/25/6b2eaf3ce9cf4a80368b456f.html",
+   "date": "Fri, 25 Dec 2026 19:05:04 +0100",
+   "matched": [
+    "Abu Dabi"
+   ],
+   "found": "2026-12-25T20:12:15.072380+00:00"
+  },
+  {
+   "id": "5716c3066a69",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Lucy Beaumont issues powerful warning over abuse and predatory behaviour in the TV industry in Channel 4's alternative Christmas message - after star acted as whistleblower for David Walliams",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16394189/lucy-beaumont-warning-abuse-predatory-behaviour-tv-channel-4-christmas-david-walliams.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 25 Dec 2026 17:57:42 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T20:12:29.738063+00:00"
+  },
+  {
+   "id": "d7b432b6ae8c",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Why I believe Andrew's about to flee Britain: Explosive documents. Investigations by six police forces. And now a NEW murky problem, all revealed by his biographer ANDREW LOWNIE",
+   "link": "https://www.dailymail.com/news/royals/article-16394153/andrew-prince-windsor-flee-britain-epstein.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 25 Dec 2026 17:12:20 +0000",
+   "matched": [
+    "Emirati",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-25T20:12:29.738172+00:00"
+  },
   {
    "id": "9d89e6b7aa69",
    "site": "Le Monde",
@@ -3459,201 +3652,6 @@
     "EAU"
    ],
    "found": "2026-12-19T17:56:10.323068+00:00"
-  },
-  {
-   "id": "19f478884858",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Bassin du Sebou : la demande en eau en hausse de 44 % d’ici 2050",
-   "link": "https://www.lavieeco.com/au-royaume/bassin-du-sebou-la-demande-en-eau-en-hausse-de-44-dici-2050/",
-   "date": "Sat, 19 Dec 2026 15:50:24 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:56:29.619780+00:00"
-  },
-  {
-   "id": "fb261b97b95a",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "£190m corruption case: Dec 23 hearing unlikely to proceed as Imran's counsel goes abroad",
-   "link": "https://www.dawn.com/news/2052368/ps190m-corruption-case-dec-23-hearing-unlikely-to-proceed-as-imrans-counsel-goes-abroad",
-   "date": "Sat, 19 Dec 2026 19:54:22 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:56:32.567810+00:00"
-  },
-  {
-   "id": "aaa97eb4b9c5",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکا نے ایرانی تیل کی مبینہ اسمگلنگ میں ملوث 6 کمپنیوں اور 9 آئل ٹینکرز پر پابندیاں ختم کر دیں",
-   "link": "https://www.humnews.pk/news/1000815/",
-   "date": "Sat, 19 Dec 2026 19:56:05 +0500",
-   "matched": [
-    "دبئی"
-   ],
-   "found": "2026-12-19T17:56:34.242151+00:00"
-  },
-  {
-   "id": "a7f8cda418f9",
-   "site": "Rzeczpospolita",
-   "country": "Poland",
-   "title": "Policjanci ranni podczas zamachu w Krakowie złożyli zeznania",
-   "link": "https://www.rp.pl/przestepczosc/art45661411-policjanci-ranni-podczas-zamachu-w-krakowie-zlozyli-zeznania",
-   "date": "Sat, 19 Dec 2026 16:12:30 +0100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T17:56:41.213703+00:00"
-  },
-  {
-   "id": "816c64d5371d",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Lucy Beaumont reveals she's been getting 'a lot of work' after revealing herself as David Walliams' whistleblower but says she's 'apprehensive about the long term'",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16382265/Lucy-Beaumont-r-David-Walliams-whistleblower.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 19 Dec 2026 17:48:21 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:57:10.190071+00:00"
-  },
-  {
-   "id": "4d4879ce772c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "date": "Sat, 19 Dec 2026 15:55:16 GMT",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-19T17:57:10.842347+00:00"
-  },
-  {
-   "id": "c8d0952aabe6",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "‘Santa Claus Is Comin’ to Town’ voice actor led secret double life working for feds: son",
-   "link": "https://www.foxnews.com/entertainment/santa-claus-comin-town-voice-actor-led-secret-double-life-working-feds-son",
-   "date": "Sat, 19 Dec 2026 11:00:02 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:57:13.553743+00:00"
-  },
-  {
-   "id": "6f831a3b325d",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Minors among 79 arrested in 3-day Hong Kong anti-triad operation",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378705/minors-among-79-arrested-3-day-hong-kong-anti-triad-operation",
-   "date": "Sat, 19 Dec 2026 08:58:25 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:38:03.233554+00:00"
-  },
-  {
-   "id": "e9fadb677daf",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Senior Korean, US diplomats meet to discuss NK nuclear issue",
-   "link": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/senior-korean-us-diplomats-meet-to-discuss-nk-nuclear-issue?utm_source=rss",
-   "date": "Sat, 19 Dec 2026 13:37:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:38:22.064581+00:00"
-  },
-  {
-   "id": "c59a85229b11",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "JI's Naeem backs calls for new provinces, demands Karachi be recognised as mega-city",
-   "link": "https://www.dawn.com/news/2052346/jis-naeem-backs-calls-for-new-provinces-demands-karachi-be-recognised-as-mega-city",
-   "date": "Sat, 19 Dec 2026 15:28:31 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:38:29.990845+00:00"
-  },
-  {
-   "id": "f3367cf12b36",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "US approves $6bn in arms sales to Israel",
-   "link": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
-   "date": "Sat, 19 Dec 2026 11:52:18 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates"
-   ],
-   "found": "2026-12-19T13:38:29.991706+00:00"
-  },
-  {
-   "id": "e0b258e426b3",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بھارتی فوج کی قصور سرحد پر فائرنگ، شہری شہید، پاکستان کا شدید اظہار مذمت",
-   "link": "https://www.humnews.pk/news/1000793/",
-   "date": "Sat, 19 Dec 2026 13:48:58 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-19T13:38:31.722504+00:00"
-  },
-  {
-   "id": "21d75e3700c3",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "لاہور ہائیکورٹ نے افغان میڈیکل طلبہ کی بے دخلی کا حکم غیر قانونی قرار دے دیا",
-   "link": "https://www.humnews.pk/news/1000807/",
-   "date": "Sat, 19 Dec 2026 17:49:53 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-19T13:38:31.722700+00:00"
-  },
-  {
-   "id": "5210e4cc2c1a",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "'پاکستان نے گزشتہ پانچ ماہ میں ایک ہزار 752 ارب روپے کے قرضے لیے'",
-   "link": "https://www.humnews.pk/news/1000789/",
-   "date": "Sat, 19 Dec 2026 13:28:20 +0500",
-   "matched": [
-    "دبئی"
-   ],
-   "found": "2026-12-19T13:38:31.725077+00:00"
-  },
-  {
-   "id": "ec6a258bc5d3",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "153 beygir gücündeki araç görücüye çıktı: Baştan aşağı yenilendi",
-   "link": "https://www.sozcu.com.tr/153-beygir-gucundeki-arac-gorucuye-cikti-bastan-asagi-yenilendi-p391967",
-   "date": "Sat, 19 Dec 2026 12:27:12 +0300",
-   "matched": [
-    "Birleşik Arap Emirlikleri",
-    "BAE"
-   ],
-   "found": "2026-12-19T13:39:00.350634+00:00"
-  },
-  {
-   "id": "27d31ea410f2",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "China cancels Dune 3 premiere in Beijing after costume designer said Timothee Chalamet's costume was inspired by the Dalai Lama",
-   "link": "https://www.dailymail.com/news/article-16381749/China-cancels-Dune-3-premiere-Beijing-costume-Timothee-Chalamets-costume-Dalai-Lama.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 19 Dec 2026 10:47:14 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T13:39:09.377446+00:00"
   }
  ]
 }
