@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-24T20:30:38Z",
+ "updated": "2026-12-25T00:38:39Z",
  "articles": [
+  {
+   "id": "90781d6eca1c",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Seoul honors 5 hanok designs that make room for modern living",
+   "link": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261225/seoul-honors-5-hanok-designs-that-make-room-for-modern-living?utm_source=rss",
+   "date": "Fri, 25 Dec 2026 00:32:04 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-25T00:36:45.948473+00:00"
+  },
+  {
+   "id": "4312bd9221fd",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Musique : Mercedes, le rêve et le rétroviseur",
+   "link": "https://www.lavieeco.com/influences/culture/musique-mercedes-le-reve-et-le-retroviseur/",
+   "date": "Thu, 24 Dec 2026 21:57:26 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T00:36:50.022055+00:00"
+  },
+  {
+   "id": "7679b3d16803",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Jake Paul suffers brutal knockout loss in boxing comeback fight against MMA star Cedric Doumbe... as former rival Anthony Joshua watched on ringside in Dubai",
+   "link": "https://www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 25 Dec 2026 00:02:55 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T00:37:46.425253+00:00"
+  },
+  {
+   "id": "f811ae6b74b3",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Jake Paul suffers brutal knockout loss in boxing comeback fight against MMA star Cedric Doumbe... as former rival Anthony Joshua watched on ringside in Dubai",
+   "link": "https://www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 25 Dec 2026 00:02:55 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T00:37:47.697449+00:00"
+  },
+  {
+   "id": "b12e1e004c54",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+   "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+   "date": "Thu, 24 Dec 2026 23:25:20 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2026-12-25T00:37:48.429167+00:00"
+  },
   {
    "id": "b35d759b9ea5",
    "site": "Sydney Morning Herald",
@@ -3587,67 +3649,6 @@
     "Dubai"
    ],
    "found": "2026-12-18T22:59:35.736427+00:00"
-  },
-  {
-   "id": "80a0330d459e",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
-   "link": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
-   "date": "Fri, 18 Dec 2026 21:35:27 GMT",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-18T23:00:42.415820+00:00"
-  },
-  {
-   "id": "3c60b58616a1",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "A 15-minute delay was enough for us to miss our connection",
-   "link": "https://www.smh.com.au/traveller/travel-news/a-15-minute-delay-was-enough-for-us-to-miss-our-connection-20261219-p61mcg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sat, 19 Dec 2026 05:00:00 +1100",
-   "matched": [
-    "Emirates",
-    "Dubai"
-   ],
-   "found": "2026-12-18T19:18:10.162023+00:00"
-  },
-  {
-   "id": "acc23d319ee4",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
-   "date": "Fri, 18 Dec 2026 17:03:37 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:18:14.606638+00:00"
-  },
-  {
-   "id": "9128aa026701",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Avec le peu de cours qu’on a eu, j’ai encore l’impression d’être en terminale » : en prépa, des étudiants pris dans les blocages des lycées",
-   "link": "https://www.lemonde.fr/campus/article/2026/12/18/avec-le-peu-de-cours-qu-on-a-eu-j-ai-encore-l-impression-d-etre-en-terminale-en-prepa-des-etudiants-pris-dans-les-blocages-des-lycees_6822825_4401467.html",
-   "date": "Fri, 18 Dec 2026 13:30:05 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:18:14.606699+00:00"
-  },
-  {
-   "id": "75ff00e517ad",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Ex-marriage bureau owner held for chain snatching in Hyderabad",
-   "link": "https://www.siasat.com/ex-marriage-bureau-owner-held-for-chain-snatching-in-hyderabad-3603978/",
-   "date": "Fri, 18 Dec 2026 16:30:39 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-18T19:18:23.661656+00:00"
   }
  ]
 }
