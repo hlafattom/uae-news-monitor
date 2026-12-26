@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-25T20:13:28Z",
+ "updated": "2026-12-26T00:01:35Z",
  "articles": [
+  {
+   "id": "7f687164dee9",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+   "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+   "date": "Fri, 25 Dec 2026 20:45:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T23:59:54.666311+00:00"
+  },
+  {
+   "id": "64e6cd9464bf",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Russe mit Millionen-Schulden - Krypto-Krimi in Dubai! Frischvermählte tot",
+   "link": "https://www.bild.de/news/ausland/russischer-krypto-haendler-stuerzt-in-dubai-in-den-tod-ehefrau-ermordet-6b2e89be5a25007e0a36b3a0",
+   "date": "Fri, 25 Dec 2026 22:03:10 CET",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-25T23:59:56.105708+00:00"
+  },
+  {
+   "id": "0e46fc3691c8",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "»Harry Potter« bei HBO: So waren die ersten Folgen der neuen Serie",
+   "link": "https://www.spiegel.de/kultur/tv/harry-potter-bei-hbo-so-waren-die-ersten-folgen-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa#ref=rss",
+   "date": "Fri, 25 Dec 2026 09:55:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-25T23:59:58.118538+00:00"
+  },
+  {
+   "id": "e76bc031d9a1",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Why I believe Andrew's about to flee Britain: Explosive documents. Investigations by six police forces. And now a NEW murky problem, all revealed by his biographer ANDREW LOWNIE",
+   "link": "https://www.dailymail.com/news/royals/article-16394153/andrew-prince-windsor-flee-britain-epstein.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 25 Dec 2026 17:12:20 GMT",
+   "matched": [
+    "Emirati",
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-26T00:00:46.066251+00:00"
+  },
   {
    "id": "63848c0a02d2",
    "site": "Le Monde",
@@ -3604,54 +3653,6 @@
     "ZEA"
    ],
    "found": "2026-12-19T20:57:31.231790+00:00"
-  },
-  {
-   "id": "2b96fbfb18c2",
-   "site": "India TV News",
-   "country": "India",
-   "title": "Travis Head matches Bradman, Ponting and Steve Waugh's record with 151 vs New Zealand in Adelaide",
-   "link": "https://www.indiatvnews.com/sports/cricket/travis-head-matches-bradman-ponting-and-steve-waugh-s-record-with-151-vs-new-zealand-in-adelaide-2026-12-19-1062318",
-   "date": "Sat, 19 Dec 2026 16:12:35 +0530",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T20:57:31.231837+00:00"
-  },
-  {
-   "id": "6e2a7c64b9b7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
-   "date": "Sat, 19 Dec 2026 06:30:02 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:55:59.213160+00:00"
-  },
-  {
-   "id": "722e79262777",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Maximilien Serreau, sociologue : « Dès l’entrée en école de commerce, les étudiants ne doivent plus se distinguer par leurs résultats, mais par leur carnet d’adresses et leur charisme »",
-   "link": "https://www.lemonde.fr/campus/article/2026/12/19/maximilien-serreau-sociologue-des-l-entree-en-ecole-de-commerce-les-etudiants-ne-doivent-plus-se-distinguer-par-leurs-resultats-mais-par-leur-carnet-d-adresses-et-leur-charisme_6823424_4401467.html",
-   "date": "Sat, 19 Dec 2026 14:00:23 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:55:59.213505+00:00"
-  },
-  {
-   "id": "f6dc5c658ef0",
-   "site": "Siasat",
-   "country": "India",
-   "title": "ACB nabs Tehsildar, driver among three for Rs 20,000 bribe",
-   "link": "https://www.siasat.com/acb-nabs-tehsildar-driver-among-three-for-rs-20000-bribe-3604424/",
-   "date": "Sat, 19 Dec 2026 13:54:10 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T17:56:10.323068+00:00"
   }
  ]
 }
