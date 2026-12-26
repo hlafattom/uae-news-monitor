@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-26T05:40:40Z",
+ "updated": "2026-12-26T11:58:59Z",
  "articles": [
+  {
+   "id": "80b2fc72e47e",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+   "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
+   "date": "Sat, 26 Dec 2026 12:50:01 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:57:10.449361+00:00"
+  },
+  {
+   "id": "56557167bbd6",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
+   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
+   "date": "Sat, 26 Dec 2026 06:00:39 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:57:10.449475+00:00"
+  },
+  {
+   "id": "89ab3b1b3640",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Trois recettes pour recycler les restes de Noël",
+   "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/trois-recettes-pour-recycler-les-restes-de-noel_6825475_4497319.html",
+   "date": "Sat, 26 Dec 2026 08:00:06 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:57:10.449785+00:00"
+  },
+  {
+   "id": "0c302906829b",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Stronger UAE-India ties reshape cross-border family investments",
+   "link": "https://www.siasat.com/stronger-uae-india-ties-reshape-cross-border-family-investments-3608385/",
+   "date": "Sat, 26 Dec 2026 10:17:21 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-26T11:57:17.779923+00:00"
+  },
+  {
+   "id": "c9863d1267d4",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران اور امریکا کے درمیان فی الحال کوئی سنجیدہ مذاکرات نہیں ہو رہے، عباس عراقچی",
+   "link": "https://www.humnews.pk/news/1001065/",
+   "date": "Sat, 26 Dec 2026 15:16:31 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-26T11:57:37.940385+00:00"
+  },
+  {
+   "id": "a3a0fde216a6",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "چین کی لیب میں تیار کردہ ہیروں نے عالمی ہیرے کی صنعت کو ہلا کر رکھ دیا",
+   "link": "https://www.humnews.pk/news/1001050/",
+   "date": "Sat, 26 Dec 2026 10:48:15 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-26T11:57:37.940785+00:00"
+  },
+  {
+   "id": "9eef58172902",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کرسمس پر اسرائیلی بمباری میں فلسطینیوں کی شہادت دنیا کے لیے سوالیہ نشان ہے، امیر جماعت اسلامی",
+   "link": "https://www.humnews.pk/news/1001060/",
+   "date": "Sat, 26 Dec 2026 14:03:47 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-26T11:57:37.941714+00:00"
+  },
+  {
+   "id": "762785605f30",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+   "date": "Sat, 26 Dec 2026 08:01:16 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:58:09.060367+00:00"
+  },
+  {
+   "id": "a98f0b290c93",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "date": "Sat, 26 Dec 2026 11:00:22 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:58:09.061265+00:00"
+  },
+  {
+   "id": "a53d58067d2d",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
+   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
+   "date": "Sat, 26 Dec 2026 11:00:20 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:58:09.061568+00:00"
+  },
+  {
+   "id": "922c36e69a41",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Year in wildlife – in pictures",
+   "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+   "date": "Sat, 26 Dec 2026 08:00:16 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T11:58:09.061769+00:00"
+  },
   {
    "id": "b9159da4d2b5",
    "site": "Sydney Morning Herald",
@@ -3520,139 +3654,6 @@
     "Abu Dhabi"
    ],
    "found": "2026-12-20T09:56:22.808620+00:00"
-  },
-  {
-   "id": "78720f17d765",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "SMOKERS’ CORNER: THE INFLUENCER ILLUSION",
-   "link": "https://www.dawn.com/news/2052083/smokers-corner-the-influencer-illusion",
-   "date": "Sun, 20 Dec 2026 10:17:31 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:56:22.812654+00:00"
-  },
-  {
-   "id": "026f7a73f7bb",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "COMMENT: PSL must seize the opportunity to become a global brand",
-   "link": "https://www.dawn.com/news/2052390/comment-psl-must-seize-the-opportunity-to-become-a-global-brand",
-   "date": "Sun, 20 Dec 2026 10:00:41 +0500",
-   "matched": [
-    "UAE",
-    "ZEA"
-   ],
-   "found": "2026-12-20T09:56:22.813026+00:00"
-  },
-  {
-   "id": "30c90fe0a60f",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پی آئی اے کی نجکاری بطور بزنس کیس اسٹڈی طلبہ کو پڑھائی جائے گی، مشیر وزیر اعظم",
-   "link": "https://www.humnews.pk/news/1000833/",
-   "date": "Sun, 20 Dec 2026 12:34:32 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-20T09:56:23.902290+00:00"
-  },
-  {
-   "id": "3b8feaa646b9",
-   "site": "La Vanguardia",
-   "country": "Spain",
-   "title": "Un beso, un regalo: así es la nueva línea de Herrera Beauty",
-   "link": "https://www.lavanguardia.com/magazine/20261220/11709210/beso-regalo-asi-nueva-linea-herrera-beauty-brl.html",
-   "date": "20 Dec 2026 05:50:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:57:00.488834+00:00"
-  },
-  {
-   "id": "74e1455fa824",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Man who bought time-warp house with no plumbing in Transylvania for £27,000 - and found Communist report card when he moved in - says living in remote beauty makes up for it",
-   "link": "https://www.dailymail.com/travel/article-16377043/Transylvania-property-renovation-Communist-paperwork.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 20 Dec 2026 08:54:48 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:57:10.695168+00:00"
-  },
-  {
-   "id": "7a86a57773a5",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "It's the world's starriest winter resort - where Kate and William went public with their romance and Gene Kelly danced on tables - but what's 'old money' Klosters actually like to ski in?",
-   "link": "https://www.dailymail.com/travel/article-16377183/Klosters-Kate-William-went-ski-celebrity.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 20 Dec 2026 08:35:27 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:57:10.695349+00:00"
-  },
-  {
-   "id": "200469b6384f",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Adelaide Test day four LIVE updates: Boland strikes first ball after lunch as pitch shows worrying signs; Aussies sweat on star injured duo",
-   "link": "https://www.smh.com.au/sport/cricket/adelaide-test-day-four-live-updates-aussies-out-for-quick-wickets-as-black-caps-look-to-build-lead-20261220-p61npx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 20 Dec 2026 14:22:57 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-20T03:47:42.094894+00:00"
-  },
-  {
-   "id": "8acb6e1ae16b",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Home Affairs architect demands answers from Burke over ‘serious flaws’ exposed by Bondi inquiry",
-   "link": "https://www.smh.com.au/politics/federal/home-affairs-architect-demands-answers-from-burke-over-serious-flaws-exposed-by-bondi-inquiry-20261220-p61nrg.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
-   "date": "Sun, 20 Dec 2026 11:48:07 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T03:47:42.335074+00:00"
-  },
-  {
-   "id": "37deb105d633",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Plus de 30 000 spectateurs au stade Chaban-Delmas pour un match de sixième division : les Girondins de Bordeaux établissent un nouveau record",
-   "link": "https://www.lemonde.fr/sport/article/2026/12/20/plus-de-30-000-spectateurs-au-stade-chaban-delmas-pour-un-match-de-sixieme-division-les-girondins-de-bordeaux-etablissent-un-nouveau-record_6823579_3242.html",
-   "date": "Sun, 20 Dec 2026 04:26:03 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T03:47:45.142946+00:00"
-  },
-  {
-   "id": "b4c505de364b",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Nach Beauty-Eingriff - Fiese Haar-Witze über Jimi Blue bei „Schlag den Star“",
-   "link": "https://www.bild.de/unterhaltung/nach-beauty-eingriff-fiese-haar-witze-ueber-jimi-blue-bei-schlag-den-star-6b27219ab95cbfb855acca0a",
-   "date": "Sun, 20 Dec 2026 02:02:49 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T03:47:46.819437+00:00"
-  },
-  {
-   "id": "e48cdf266c12",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Bustling City returns sooner than expected as Hayes scratches turf itch with dirt specialist",
-   "link": "https://www.scmp.com/sport/racing/article/3378733/bustling-city-returns-sooner-expected-hayes-scratches-turf-itch-dirt-specialist",
-   "date": "Sun, 20 Dec 2026 01:48:50 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T03:47:52.435262+00:00"
   }
  ]
 }
