@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-26T00:01:35Z",
+ "updated": "2026-12-26T05:40:40Z",
  "articles": [
+  {
+   "id": "b9159da4d2b5",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Photo gallery: Boxing Day Test cricket at the MCG",
+   "link": "https://www.smh.com.au/sport/cricket/photo-gallery-boxing-day-test-cricket-at-the-mcg-20261226-p61oto.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 26 Dec 2026 14:31:48 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-26T05:38:31.239844+00:00"
+  },
+  {
+   "id": "5e57c3d9cd99",
+   "site": "Siasat",
+   "country": "India",
+   "title": "IIFA 2027: Telangana becomes official state partner",
+   "link": "https://www.siasat.com/iifa-2027-telangana-becomes-official-state-partner-3606320/",
+   "date": "Sat, 26 Dec 2026 04:30:00 +0000",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-26T05:38:50.421835+00:00"
+  },
+  {
+   "id": "5d4816268a13",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Pakistan closes Al Jazeera office after militant attack coverage",
+   "link": "https://www.siasat.com/pakistan-closes-al-jazeera-office-after-militant-attack-coverage-3608251/",
+   "date": "Sat, 26 Dec 2026 03:21:53 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T05:38:50.422066+00:00"
+  },
+  {
+   "id": "982f4f1f28e3",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Over three-quarters of PSDP projects hit by delays",
+   "link": "https://www.dawn.com/news/2053869/over-three-quarters-of-psdp-projects-hit-by-delays",
+   "date": "Sat, 26 Dec 2026 07:36:05 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T05:39:11.415072+00:00"
+  },
+  {
+   "id": "f48ec79795e8",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Real estate outshines other assets in 2026",
+   "link": "https://www.dawn.com/news/2053857/real-estate-outshines-other-assets-in-2026",
+   "date": "Sat, 26 Dec 2026 07:40:09 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-26T05:39:11.415597+00:00"
+  },
+  {
+   "id": "86d2ed68daa7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "LHC says disqualification binding in plea bargain cases",
+   "link": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
+   "date": "Sat, 26 Dec 2026 07:31:27 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T05:39:11.415768+00:00"
+  },
+  {
+   "id": "0efd0dae112e",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Towards inclusive growth",
+   "link": "https://www.dawn.com/news/2053842/towards-inclusive-growth",
+   "date": "Sat, 26 Dec 2026 08:47:14 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T05:39:11.421459+00:00"
+  },
+  {
+   "id": "c506296888ff",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کویت پر ڈرون حملے، عراقی مسلح گروہ 'کتائب حزب اللہ' نے ذمہ داری قبول کرلی",
+   "link": "https://www.humnews.pk/news/1001047/",
+   "date": "Sat, 26 Dec 2026 09:50:52 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2026-12-26T05:39:12.279640+00:00"
+  },
+  {
+   "id": "d9a66e5772d0",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+   "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "date": "Sat, 26 Dec 2026 04:19:01 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-26T05:39:19.867658+00:00"
+  },
+  {
+   "id": "e11877be903e",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "How Daniel Kinahan's converted to Islam, has his own prayer mat and is confident he'll be back in Dubai VERY soon. As suspected mob boss is held in tough Irish jail, PAUL BRACCHI's astonishing revelations about his new life...",
+   "link": "https://www.dailymail.com/news/article-16391821/Daniel-Kinahan-converted-Islam-Dubai-suspected-mob-boss-Irish-jail-PAUL-BRACCHI.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 26 Dec 2026 00:59:46 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-26T05:39:48.052824+00:00"
+  },
+  {
+   "id": "2407d3a7c6ba",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+   "link": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+   "date": "Sat, 26 Dec 2026 04:34:41 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-26T05:39:48.788437+00:00"
+  },
+  {
+   "id": "7c3245f7ba1b",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+   "date": "Sat, 26 Dec 2026 04:12:09 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T05:39:48.789070+00:00"
+  },
   {
    "id": "7f687164dee9",
    "site": "Le Monde",
@@ -3509,150 +3653,6 @@
     "Dubai"
    ],
    "found": "2026-12-20T03:47:52.435262+00:00"
-  },
-  {
-   "id": "941d40d68625",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Food exports surge 23.96pc",
-   "link": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc",
-   "date": "Sun, 20 Dec 2026 07:20:29 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T03:48:12.918621+00:00"
-  },
-  {
-   "id": "c5c61ae2970d",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "UN deadlock opens door to historic interim appointment",
-   "link": "https://www.dawn.com/news/2052484/un-deadlock-opens-door-to-historic-interim-appointment",
-   "date": "Sun, 20 Dec 2026 08:23:15 +0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-20T03:48:12.918801+00:00"
-  },
-  {
-   "id": "492697e2960d",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Rice proceeds cross $1bn",
-   "link": "https://www.dawn.com/news/2052499/rice-proceeds-cross-1bn",
-   "date": "Sun, 20 Dec 2026 04:51:39 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T03:48:12.918958+00:00"
-  },
-  {
-   "id": "3b50c3626252",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Iconic Guggenheim Museum lays off 14 percent of its New York staff just a week after opening $1 billion boondoggle in Abu Dhabi",
-   "link": "https://www.dailymail.com/news/article-16382289/Guggenheim-Museum-lays-billion-Abu-Dhabi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Sun, 20 Dec 2026 02:32:05 GMT",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-20T03:48:41.817701+00:00"
-  },
-  {
-   "id": "822c9c7ad900",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
-   "date": "Sun, 20 Dec 2026 00:25:51 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T23:47:17.606919+00:00"
-  },
-  {
-   "id": "cb6598a4b10a",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Say no to skincare panic: why just before a big event isn’t the time for a new beauty regimen",
-   "link": "https://www.scmp.com/magazines/style/beauty/trends/article/3378621/say-no-skincare-panic-why-just-big-event-isnt-time-new-beauty-regimen",
-   "date": "Sat, 19 Dec 2026 22:00:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T23:47:23.061204+00:00"
-  },
-  {
-   "id": "9fbbe166f0f9",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "K-beauty showdown in Seongsu: Musinsa bets on indie brands, Olive Young on scale",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261220/k-beauty-showdown-in-seongsu-musinsa-bets-on-indie-brands-olive-young-on-scale?utm_source=rss",
-   "date": "Sat, 19 Dec 2026 23:47:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T23:47:38.362874+00:00"
-  },
-  {
-   "id": "ff7273067779",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "'Beautiful' young couple among three killed in house fire in Londonderry are pictured",
-   "link": "https://www.dailymail.com/news/article-16382719/Beautiful-young-couple-three-killed-house-fire-Londonderry-pictured.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 19 Dec 2026 23:05:14 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T23:48:12.289841+00:00"
-  },
-  {
-   "id": "4c7cc99ba16d",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Inside ‘world’s largest beauty salon for birds’ as Australia’s oldest museum prepares for 200th birthday",
-   "link": "https://www.smh.com.au/culture/art-and-design/inside-world-s-largest-beauty-salon-for-birds-as-australia-s-oldest-museum-prepares-for-200th-birthday-20261220-p61k82.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 20 Dec 2026 05:00:00 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T20:57:18.908066+00:00"
-  },
-  {
-   "id": "4dd1d94e6215",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-   "date": "Sat, 19 Dec 2026 15:00:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T20:57:21.614564+00:00"
-  },
-  {
-   "id": "3465e3a8ab27",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-   "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-   "date": "Sat, 19 Dec 2026 18:07:52 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-19T20:57:21.614797+00:00"
-  },
-  {
-   "id": "bb8fe46091c2",
-   "site": "India TV News",
-   "country": "India",
-   "title": "OPINION | Why Mohan Bhagwat said, Hindus need 'hosh' with 'josh'?",
-   "link": "https://www.indiatvnews.com/news/india/why-mohan-bhagwat-said-hindus-need-hosh-with-josh-aaj-ki-baat-with-rajat-sharma-opinion-piece-blogpost-2026-12-19-1062319",
-   "date": "Sat, 19 Dec 2026 16:19:12 +0530",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-19T20:57:31.231790+00:00"
   }
  ]
 }
