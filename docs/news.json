@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26T17:33:06Z",
+ "updated": "2026-12-26T21:07:46Z",
  "articles": [
+  {
+   "id": "ee4888904943",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
+   "link": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html",
+   "date": "Sat, 26 Dec 2026 19:00:01 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T21:05:37.542159+00:00"
+  },
+  {
+   "id": "82800d768569",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+   "date": "Sat, 26 Dec 2026 19:09:50 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-26T21:05:37.542215+00:00"
+  },
   {
    "id": "010332d4c4ce",
    "site": "Le Monde",
@@ -3627,30 +3651,6 @@
     "EAU"
    ],
    "found": "2026-12-20T09:55:54.891100+00:00"
-  },
-  {
-   "id": "5647330a29f6",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-   "date": "Sun, 20 Dec 2026 06:00:41 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:55:54.891196+00:00"
-  },
-  {
-   "id": "f69ce2a51946",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Wahnsinn in Frankreich - 30.310 Fans in der 6. Liga!",
-   "link": "https://www.bild.de/sport/fussball/wahnsinn-in-frankreich-30-310-fans-in-der-6-liga-6b278f6860f3c1b8955aa4e8",
-   "date": "Sun, 20 Dec 2026 09:44:12 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T09:55:56.560454+00:00"
   }
  ]
 }
