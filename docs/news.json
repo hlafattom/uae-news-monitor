@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-27T06:54:19Z",
+ "updated": "2026-12-27T14:16:57Z",
  "articles": [
+  {
+   "id": "ffe65d38f9e8",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Black Caps on top after day two at MCG",
+   "link": "https://www.smh.com.au/national/black-caps-on-top-after-day-two-at-mcg-20261227-p61oxo.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 27 Dec 2026 19:53:54 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-27T14:14:51.163354+00:00"
+  },
+  {
+   "id": "ebdaecad7fbd",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Late twist sparks 72,000-strong MCG crowd but Australia must defy heat, surging Kiwis",
+   "link": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 27 Dec 2026 19:38:05 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-27T14:14:51.163476+00:00"
+  },
+  {
+   "id": "874c1a45fb82",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+   "date": "Sun, 27 Dec 2026 13:06:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T14:14:54.074722+00:00"
+  },
+  {
+   "id": "5b44d2332425",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "date": "Sun, 27 Dec 2026 11:42:57 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T14:14:54.075013+00:00"
+  },
+  {
+   "id": "2e15a3cb491c",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Die Profis im Check - Wer für den HSV am meisten leistete",
+   "link": "https://www.bild.de/sport/fussball/hsv-die-profis-im-check-wer-am-meisten-leistete-6b30f11e74e1f287882e8fb9",
+   "date": "Sun, 27 Dec 2026 13:40:46 CET",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-27T14:14:55.614720+00:00"
+  },
+  {
+   "id": "3441ff2ca0e2",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "'میرے بچوں کو خوفزدہ کرنا کسی طور قابل قبول نہیں:' کوہلی اپنی فیملی سے بدسلوکی پر برہم",
+   "link": "https://www.humnews.pk/news/1001099/",
+   "date": "Sun, 27 Dec 2026 13:57:59 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T14:15:21.546840+00:00"
+  },
+  {
+   "id": "5fe66ab088e9",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "جنوبی سوڈان میں فوجی ہیلی کاپٹر گر کر تباہ، فوجی اہلکاروں سمیت سوار تمام 15 افراد ہلاک",
+   "link": "https://www.humnews.pk/news/1001101/",
+   "date": "Sun, 27 Dec 2026 13:06:52 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-27T14:15:21.547403+00:00"
+  },
+  {
+   "id": "5e72f1959e05",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "British tourists lose tens of thousands of pounds to Dubai 'scam' holiday scheme - as Hilton takes 'immediate action' after Daily Mail probe",
+   "link": "https://www.dailymail.com/news/article-16262789/British-tourists-Dubai-scam-holiday-scheme-Hilton.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 27 Dec 2026 13:56:25 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-27T14:16:08.243325+00:00"
+  },
+  {
+   "id": "029c8e74698f",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk",
+   "link": "https://www.foxnews.com/health/dementia-prevention-doesnt-require-100k-year-says-man-facing-triple-alzheimers-risk",
+   "date": "Sun, 27 Dec 2026 08:00:15 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T14:16:11.450461+00:00"
+  },
+  {
+   "id": "a2c270ce90bc",
+   "site": "Business Insider",
+   "country": "USA",
+   "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
+   "link": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11",
+   "date": "2026-12-27T10:27:01Z",
+   "matched": [
+    "Emirates"
+   ],
+   "found": "2026-12-27T14:16:12.676406+00:00"
+  },
   {
    "id": "73324b634107",
    "site": "Sydney Morning Herald",
@@ -3531,126 +3651,6 @@
     "ابو ظہبی"
    ],
    "found": "2026-12-20T19:36:34.142160+00:00"
-  },
-  {
-   "id": "c3e4e2a66d37",
-   "site": "El País",
-   "country": "Spain",
-   "title": "Los mejores cómics de diciembre: nombrar a los desaparecidos, pequeños gestos tras el apocalipsis y el indispensable Krazy Kat",
-   "link": "https://elpais.com/babelia/2026-12-19/los-mejores-comics-de-diciembre-nombrar-a-los-desaparecidos-pequenos-gestos-tras-el-apocalipsis-y-el-indispensable-krazy-kat.html",
-   "date": "Sat, 19 Dec 2026 04:30:01 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-20T19:36:53.221308+00:00"
-  },
-  {
-   "id": "1ac45550ad69",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "2019 yılında futbolu bırakmıştı, zor durumdaki kulüp için 40 yaşında geri döndü",
-   "link": "https://www.sozcu.com.tr/2019-yilinda-futbolu-birakmisti-zor-durumdaki-kulup-icin-40-yasinda-geri-dondu-p392256",
-   "date": "Sun, 20 Dec 2026 19:23:01 +0300",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T19:36:57.588204+00:00"
-  },
-  {
-   "id": "7b8891b9a9ae",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
-   "link": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts",
-   "date": "Sun, 20 Dec 2026 18:32:20 GMT",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-20T19:37:09.137883+00:00"
-  },
-  {
-   "id": "b694d4e39ff9",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "Senate extends surveillance power without new safeguards for Americans",
-   "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-   "date": "Sun, 20 Dec 2026 12:46:44 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T19:37:12.299743+00:00"
-  },
-  {
-   "id": "3f1189b0d1e1",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Les escargots de mer, tels des décorateurs attentifs, choisissent eux-mêmes leurs plus beaux atours",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/20/les-escargots-de-mer-tels-des-decorateurs-attentifs-choisissent-eux-memes-leurs-plus-beaux-atours_6823752_1650684.html",
-   "date": "Sun, 20 Dec 2026 15:30:05 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:07.450420+00:00"
-  },
-  {
-   "id": "e2938b2e0bf6",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
-   "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
-   "date": "Sun, 20 Dec 2026 11:00:09 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:07.450708+00:00"
-  },
-  {
-   "id": "6d4a87197d4b",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "„Nicht normales Niveau“ - Poulsen schonungslos ehrlich über den HSV",
-   "link": "https://www.bild.de/sport/fussball/hsv-poulsen-schonungslos-ehrlich-nicht-normales-niveau-6b279c580cf392f75acba023",
-   "date": "Sun, 20 Dec 2026 14:26:05 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:10.049861+00:00"
-  },
-  {
-   "id": "97112f2cb4d2",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "»Tatort« heute mit Ulrich Tukur: »Murot und das Gespenst« im Schnellcheck",
-   "link": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a#ref=rss",
-   "date": "Sun, 20 Dec 2026 15:28:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:12.012068+00:00"
-  },
-  {
-   "id": "635e2beadcc8",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Hendrik Holt: Der Herr Konsul ist auf der Flucht. Und lebt unter Palmen und in Luxussuiten",
-   "link": "https://www.spiegel.de/panorama/justiz/hendrik-holt-spiegel-trifft-fluechtigen-millionenbetrueger-in-dubai-a-5174af45-5b2e-439b-888e-d5f653871a6c#ref=rss",
-   "date": "Sun, 20 Dec 2026 11:41:00 +0100",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T15:35:12.012843+00:00"
-  },
-  {
-   "id": "a5fd7d448188",
-   "site": "Siasat",
-   "country": "India",
-   "title": "India U-19 women win Asia Cup, refuse trophy from ACC chief Naqvi",
-   "link": "https://www.siasat.com/india-u-19-women-win-asia-cup-refuse-trophy-from-acc-chief-naqvi-3605055/",
-   "date": "Sun, 20 Dec 2026 15:16:31 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T15:35:15.453633+00:00"
   }
  ]
 }
