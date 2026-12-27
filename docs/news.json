@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-27T18:58:29Z",
+ "updated": "2026-12-27T22:50:11Z",
  "articles": [
+  {
+   "id": "7d48024d2092",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "MCG Boxing Day Test: Australia fight to keep Trans-Tasman series alive as New Zealand bat on sweltering day three",
+   "link": "https://www.smh.com.au/sport/cricket/mcg-boxing-day-test-australia-fight-to-keep-trans-tasman-series-alive-as-new-zealand-bat-on-sweltering-day-three-20261228-p61ox0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Mon, 28 Dec 2026 09:23:33 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-27T22:48:26.290804+00:00"
+  },
+  {
+   "id": "f81b1ffe79b3",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+   "link": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
+   "date": "Sun, 27 Dec 2026 21:06:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T22:48:29.527923+00:00"
+  },
+  {
+   "id": "e6892cff2e7e",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Beau Greaves sensationell! - Erste Frau im Achtelfinale der Darts-WM",
+   "link": "https://www.bild.de/sport/mehr-sport/darts-wm-beau-greaves-schreibt-geschichte-erste-frau-im-wm-achtelfinale-6b3147dd5a25007e0a36d50a",
+   "date": "Sun, 27 Dec 2026 23:17:47 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T22:48:31.261607+00:00"
+  },
+  {
+   "id": "052628347251",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Young mother dies after falling off cliff at Montana beauty spot while celebrating her 23rd birthday",
+   "link": "https://www.dailymail.com/news/article-16396153/Young-mother-dies-falling-cliff-Montana-beauty-spot-celebrating-23rd-birthday.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Sun, 27 Dec 2026 20:26:51 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T22:49:20.215560+00:00"
+  },
+  {
+   "id": "da5a282d0400",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Brilliant Beau Greaves makes history! New queen of Ally Pally becomes first woman to reach last-16 of World Darts Championship",
+   "link": "https://www.dailymail.com/sport/darts/article-16396295/Beau-Greaves-World-Darts-Championship-fourth-round.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 27 Dec 2026 22:40:14 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T22:49:23.407589+00:00"
+  },
+  {
+   "id": "4ecc529eb18a",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Manhunt launched after 'beautiful son' is stabbed to death in Christmas Day 'murder'",
+   "link": "https://www.dailymail.com/news/article-16396361/manhunt-beautiful-son-stabbed-death-Christmas-Day-murder.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sun, 27 Dec 2026 20:42:26 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T22:49:23.407853+00:00"
+  },
   {
    "id": "4b7efcb90c45",
    "site": "Le Monde",
@@ -3576,79 +3648,6 @@
     "EAU"
    ],
    "found": "2026-12-20T22:52:02.279336+00:00"
-  },
-  {
-   "id": "54a9c9213846",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Darts-WM 2027: Beau Greaves schlägt Gabriel Clemens und steht in Runde drei",
-   "link": "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-schlaegt-gabriel-clemens-und-steht-in-runde-drei-a-5847596d-4126-40e1-a8c4-c51e998484a7#ref=rss",
-   "date": "Sun, 20 Dec 2026 23:00:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T22:52:04.328699+00:00"
-  },
-  {
-   "id": "edfeb1504749",
-   "site": "India TV News",
-   "country": "India",
-   "title": "Captain Smit Machchhar makes first public visit after recovery to BAPS Hindu temple in Abu Dhabi",
-   "link": "https://www.indiatvnews.com/news/world/captain-smit-machchhar-makes-first-public-visit-after-recovery-to-baps-hindu-temple-in-abu-dhabi-latest-updates-2026-12-20-1062394",
-   "date": "Sun, 20 Dec 2026 17:10:52 +0530",
-   "matched": [
-    "Dubai",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-20T22:52:07.149839+00:00"
-  },
-  {
-   "id": "149666bb2d69",
-   "site": "India TV News",
-   "country": "India",
-   "title": "Abhishek Bachchan warns fans against whistling for Suhana Khan, calls King co-stars her bodyguards",
-   "link": "https://www.indiatvnews.com/entertainment/bollywood/don-t-whistle-at-suhana-abhishek-bachchan-names-shah-rukh-khan-jaideep-ahlawat-and-other-king-cast-her-bodyguards-2026-12-20-1062389",
-   "date": "Sun, 20 Dec 2026 16:14:23 +0530",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T22:52:07.149944+00:00"
-  },
-  {
-   "id": "9ebe32033dc4",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Talisca Fenerbahçe'yi pişman etmeye devam ediyor! Attığı golle şampiyonluğu getirdi",
-   "link": "https://www.sozcu.com.tr/talisca-fenerbahce-yi-pisman-etmeye-devam-ediyor-attigi-golle-sampiyonlugu-getirdi-p392297",
-   "date": "Mon, 21 Dec 2026 00:11:29 +0300",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-20T22:52:35.911498+00:00"
-  },
-  {
-   "id": "ca2690a9aa2c",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-   "link": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-   "date": "Sun, 20 Dec 2026 22:10:03 GMT",
-   "matched": [
-    "Emirates"
-   ],
-   "found": "2026-12-20T22:52:45.565334+00:00"
-  },
-  {
-   "id": "13e0bc3a29e7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-   "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
-   "date": "Sun, 20 Dec 2026 20:19:31 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T19:36:02.397737+00:00"
   }
  ]
 }
