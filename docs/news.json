@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-27T00:50:05Z",
+ "updated": "2026-12-27T06:54:19Z",
  "articles": [
+  {
+   "id": "73324b634107",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Murphy claims first wicket on home soil",
+   "link": "https://www.smh.com.au/national/murphy-claims-first-wicket-on-home-soil-20261227-p61ox8.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sun, 27 Dec 2026 17:50:24 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-27T06:52:11.489808+00:00"
+  },
+  {
+   "id": "b5b5208bb3a2",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+   "link": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+   "date": "Sun, 27 Dec 2026 04:39:22 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T06:52:16.629235+00:00"
+  },
+  {
+   "id": "27e3da22a363",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "‘Pakistan facilitated US-Taliban talks over missing American’",
+   "link": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
+   "date": "Sun, 27 Dec 2026 07:36:53 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-27T06:52:46.170902+00:00"
+  },
+  {
+   "id": "4d68e6ebbae3",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Auto parts, vehicles imports surge in July-Nov",
+   "link": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
+   "date": "Sun, 27 Dec 2026 05:44:03 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T06:52:46.171648+00:00"
+  },
+  {
+   "id": "c6752cbf0cbb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "TRIBUTE: THE BENAZIR I REMEMBER",
+   "link": "https://www.dawn.com/news/2053930/tribute-the-benazir-i-remember",
+   "date": "Sun, 27 Dec 2026 05:45:31 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-27T06:52:46.173743+00:00"
+  },
+  {
+   "id": "7c5a021d686d",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "قرضوں کی بروقت ادائیگی، آئی ایم ایف پروگرام میں پیش رفت سمیت 2026 کی بڑی معاشی کامیابیاں",
+   "link": "https://www.humnews.pk/news/1001019/",
+   "date": "Sun, 27 Dec 2026 09:00:02 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-27T06:52:46.883576+00:00"
+  },
+  {
+   "id": "fc73974f5844",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "Te dwa nawyki odpowiadają za niemal połowę zachorowań na raka. Naukowcy pokazali badania",
+   "link": "https://www.rp.pl/profilaktyka/art45587741-te-dwa-nawyki-odpowiadaja-za-niemal-polowe-zachorowan-na-raka-naukowcy-pokazali-badania",
+   "date": "Sun, 27 Dec 2026 06:51:00 +0100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-27T06:52:55.316202+00:00"
+  },
+  {
+   "id": "968f8f3cdd72",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Dünya Spor Zirvesi, Dubai'de başlayacak",
+   "link": "https://www.sozcu.com.tr/dunya-spor-zirvesi-dubai-de-baslayacak-p393977",
+   "date": "Sun, 27 Dec 2026 09:09:27 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-27T06:53:22.517300+00:00"
+  },
+  {
+   "id": "95c5c1868d6f",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Couple with no DIY experience attempt to renovate rundown 40-bedroom French château they bought for €450,000 - and are living in the attic of an outbuilding while they 'figure it out along the way'",
+   "link": "https://www.dailymail.com/lifestyle/homes/article-16371283/couple-bought-abandoned-chateau-france-renovation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Sun, 27 Dec 2026 00:28:49 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-27T06:53:30.705140+00:00"
+  },
   {
    "id": "c3d064c5435d",
    "site": "Sydney Morning Herald",
@@ -3543,114 +3651,6 @@
     "Dubai"
    ],
    "found": "2026-12-20T15:35:15.453633+00:00"
-  },
-  {
-   "id": "e19ac9094dce",
-   "site": "Siasat",
-   "country": "India",
-   "title": "NCB seizes 101 kg hybrid ganja worth Rs 36 cr at Bengaluru airport",
-   "link": "https://www.siasat.com/ncb-seizes-101-kg-hybrid-ganja-worth-rs-36-cr-at-bengaluru-airport-3605026/",
-   "date": "Sun, 20 Dec 2026 14:18:47 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:15.453981+00:00"
-  },
-  {
-   "id": "0888966770b3",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Indian couple found dead at Dubai home, police investigate",
-   "link": "https://www.siasat.com/indian-couple-found-dead-at-dubai-home-police-investigate-3604813/",
-   "date": "Sun, 20 Dec 2026 10:35:28 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T15:35:15.454806+00:00"
-  },
-  {
-   "id": "261a4435c90b",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Les femmes candidates prises pour cible sur les réseaux sociaux",
-   "link": "https://www.lavieeco.com/pouvoirs/les-femmes-candidates-prises-pour-cible-sur-les-reseaux-sociaux/",
-   "date": "Sun, 20 Dec 2026 15:16:36 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T15:35:30.816906+00:00"
-  },
-  {
-   "id": "7bfc818548f5",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
-   "link": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
-   "date": "Sun, 20 Dec 2026 19:49:53 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-20T15:35:33.709661+00:00"
-  },
-  {
-   "id": "0079fcea45da",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
-   "link": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
-   "date": "Sun, 20 Dec 2026 17:57:14 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-20T15:35:33.710903+00:00"
-  },
-  {
-   "id": "1d5994d26683",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ایئر انڈیا کے طیاروں کے پرزے غائب، مبینہ چوری کا نیٹ ورک کیسے چلتا رہا؟",
-   "link": "https://www.humnews.pk/news/1000849/",
-   "date": "Sun, 20 Dec 2026 17:34:20 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-20T15:35:35.774246+00:00"
-  },
-  {
-   "id": "b29f8570ab15",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بھارت کی انڈر 19 ویمنز ٹیم نے ایشیا کپ جیت لیا، محسن نقوی سے ٹرافی لینے سے انکار",
-   "link": "https://www.humnews.pk/news/1000851/",
-   "date": "Sun, 20 Dec 2026 18:27:48 +0500",
-   "matched": [
-    "دبئی"
-   ],
-   "found": "2026-12-20T15:35:35.774956+00:00"
-  },
-  {
-   "id": "97f0a9d34427",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "حوثیوں کا سعودی گیس کمپنی پر حملہ، اتحاد نے راس عیسیٰ میں 3 بحری جہاز تباہ کر دیے",
-   "link": "https://www.humnews.pk/news/1000843/",
-   "date": "Sun, 20 Dec 2026 15:20:12 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-20T15:35:35.775416+00:00"
-  },
-  {
-   "id": "e1403346fbee",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-   "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-   "date": "Sun, 20 Dec 2026 10:59:25 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-20T15:35:43.921767+00:00"
   }
  ]
 }
