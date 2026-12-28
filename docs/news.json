@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T22:50:11Z",
+ "updated": "2026-12-28T02:43:11Z",
  "articles": [
+  {
+   "id": "ca648cb30e7c",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Breakers coach unloads on 'pathetic' effort",
+   "link": "https://www.smh.com.au/sport/basketball/breakers-coach-unloads-on-pathetic-effort-20261228-p61p1d.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Mon, 28 Dec 2026 13:24:36 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-28T02:41:07.867057+00:00"
+  },
+  {
+   "id": "faa78be490fe",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "China tightens year-end tax scrutiny over outdated incentives and online revenue",
+   "link": "https://www.scmp.com/economy/china-economy/article/3378287/china-tightens-year-end-tax-scrutiny-over-outdated-incentives-and-online-revenue",
+   "date": "Mon, 28 Dec 2026 01:00:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T02:41:26.005281+00:00"
+  },
+  {
+   "id": "53d8b7b1a800",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+   "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+   "date": "Mon, 28 Dec 2026 00:53:50 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T02:41:26.005341+00:00"
+  },
+  {
+   "id": "a68de1138e01",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Kolmar Korea earns YouTube Silver Play Button for K-beauty content",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261228/kolmar-korea-earns-youtube-silver-play-button-for-k-beauty-content?utm_source=rss",
+   "date": "Mon, 28 Dec 2026 02:32:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T02:41:37.875397+00:00"
+  },
+  {
+   "id": "e499af0ae101",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "Seis meses después de MiCA: grandes ausencias (Binance) y una petición de los reguladores para  poder \"bloquear\" a los proveedores de criptomonedas",
+   "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+   "date": "Mon, 28 Dec 2026 01:45:02 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-28T02:42:06.073686+00:00"
+  },
   {
    "id": "7d48024d2092",
    "site": "Sydney Morning Herald",
@@ -3588,66 +3648,6 @@
     "UAE"
    ],
    "found": "2026-12-21T08:28:41.974838+00:00"
-  },
-  {
-   "id": "3ce56e07f64f",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Black Caps star misses 'crucial' catch",
-   "link": "https://www.smh.com.au/national/black-caps-star-misses-crucial-catch-20261221-p61nza.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 21 Dec 2026 12:18:30 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T01:51:34.986650+00:00"
-  },
-  {
-   "id": "a8d845cc0e1e",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
-   "link": "https://www.scmp.com/presented/news/hong-kong/topics/principals-forum/article/3378639/principals-forum-unites-school-leaders-strengthen-youth-wellbeing-ai-driven-era",
-   "date": "Sun, 20 Dec 2026 23:00:11 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T01:51:43.528159+00:00"
-  },
-  {
-   "id": "dc9f6faf01bb",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Not at your service... staff shortage means cathedrals don't have enough bishops",
-   "link": "https://www.dailymail.com/news/article-16384291/shortage-cathedrals-bishops.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 20 Dec 2026 22:46:16 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T01:52:37.100086+00:00"
-  },
-  {
-   "id": "a01c31f09274",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Australia set 351 to win on day of injuries",
-   "link": "https://www.smh.com.au/sport/australia-set-351-to-win-on-day-of-injuries-20261221-p61nvg.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 21 Dec 2026 07:42:33 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-20T22:52:00.489444+00:00"
-  },
-  {
-   "id": "ada7d07ecf46",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le sacre des « Etouffeuses » : les Françaises à nouveau reines d’Europe du handball",
-   "link": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
-   "date": "Sun, 20 Dec 2026 22:56:03 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-20T22:52:02.279336+00:00"
   }
  ]
 }
