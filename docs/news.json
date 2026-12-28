@@ -1,6 +1,234 @@
 {
- "updated": "2026-12-28T02:43:11Z",
+ "updated": "2026-12-28T10:27:36Z",
  "articles": [
+  {
+   "id": "c2d5d1c78c13",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Head blunder sums up tough day for Aussies",
+   "link": "https://www.smh.com.au/national/head-blunder-sums-up-tough-day-for-aussies-20261228-p61p3b.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Mon, 28 Dec 2026 19:33:48 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-28T10:25:51.839718+00:00"
+  },
+  {
+   "id": "5e3a866d52e7",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
+   "link": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
+   "date": "Mon, 28 Dec 2026 06:00:20 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:25:58.761723+00:00"
+  },
+  {
+   "id": "32d0c4f32510",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les plongeurs reprennent les recherches",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-en-meurthe-et-moselle-les-plongeurs-reprennent-les-recherches_6826048_3224.html",
+   "date": "Mon, 28 Dec 2026 10:47:26 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:25:58.762018+00:00"
+  },
+  {
+   "id": "87752569011e",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
+   "date": "Mon, 28 Dec 2026 06:00:16 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:25:58.762166+00:00"
+  },
+  {
+   "id": "bcbb2bfb4f7d",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Darts-WM: Martin Schindler gelingt erster deutscher WM-Neundarter",
+   "link": "https://www.spiegel.de/sport/darts-wm-martin-schindler-gelingt-erster-deutscher-wm-neundarter-a-f162cc9a-8727-46e5-ac14-c57bdf32f355#ref=rss",
+   "date": "Mon, 28 Dec 2026 08:53:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:26:01.560359+00:00"
+  },
+  {
+   "id": "93b46f2b5d77",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Give Hong Kong schools a fair start in technology",
+   "link": "https://www.scmp.com/opinion/letters/article/3379095/give-hong-kong-schools-fair-start-technology",
+   "date": "Mon, 28 Dec 2026 03:30:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:26:03.633270+00:00"
+  },
+  {
+   "id": "ce31ad550f95",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Actor Suzy takes creative leap beyond acting with new romance film",
+   "link": "https://www.koreatimes.co.kr/entertainment/films/20261228/actor-suzy-takes-creative-leap-beyond-acting-with-new-romance-film?utm_source=rss",
+   "date": "Mon, 28 Dec 2026 10:22:02 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-28T10:26:18.068494+00:00"
+  },
+  {
+   "id": "d8436d667208",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Prosecutors transfer ex-NK spy chief's case to police",
+   "link": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261228/prosecutors-transfer-ex-nk-spy-chiefs-case-to-police?utm_source=rss",
+   "date": "Mon, 28 Dec 2026 10:22:02 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:26:18.069868+00:00"
+  },
+  {
+   "id": "1521a4d86f2d",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+   "link": "https://www.dawn.com/news/2054337/ousted-prime-minister-sheikh-hasina-says-denied-entry-into-bangladesh",
+   "date": "Mon, 28 Dec 2026 13:04:15 +0500",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-28T10:26:22.784799+00:00"
+  },
+  {
+   "id": "f4b67c1b7124",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بنگلہ دیش واپسی ناکام: آئندہ ماہ پھر کوشش کروں گی، شیخ حسینہ",
+   "link": "https://www.humnews.pk/news/1001134/",
+   "date": "Mon, 28 Dec 2026 14:11:48 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.677763+00:00"
+  },
+  {
+   "id": "274df74c68bb",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "موجودہ حکومت کے خاتمے تک والدہ دوبارہ وطن واپسی کی کوشش نہیں کریں گی، سجیب واجد",
+   "link": "https://www.humnews.pk/news/1001141/",
+   "date": "Mon, 28 Dec 2026 14:38:09 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.678775+00:00"
+  },
+  {
+   "id": "62622544b68f",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "اسلام آباد، پنجاب میں دھند کا راج، کئی موٹرویز بند",
+   "link": "https://www.humnews.pk/news/1001126/",
+   "date": "Mon, 28 Dec 2026 09:10:56 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.679428+00:00"
+  },
+  {
+   "id": "54eafe96380e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا میں سکھ گوردوارے پر فائرنگ سے 6 افراد زخمی",
+   "link": "https://www.humnews.pk/news/1001135/",
+   "date": "Mon, 28 Dec 2026 11:34:46 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.679648+00:00"
+  },
+  {
+   "id": "c1701bd85da5",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بھارت اور کوریا کے بعد جاپان کے وزیر تعلیم کو بھی مستعفی ہونا پڑ گیا: وجہ کیا بنی؟",
+   "link": "https://www.humnews.pk/news/1001129/",
+   "date": "Mon, 28 Dec 2026 10:46:21 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.680045+00:00"
+  },
+  {
+   "id": "dcc19d200192",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا نے ایران کو براہِ راست مذاکرات کی پیشکش کی تھی، سینئر ایرانی عہدیدار کا دعویٰ",
+   "link": "https://www.humnews.pk/news/1001133/",
+   "date": "Mon, 28 Dec 2026 10:57:24 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T10:26:23.680228+00:00"
+  },
+  {
+   "id": "0db759baf966",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "شادی، محبت اور حیران کن انکشافات، 2026 میں کن سلیبریٹیز نے کی نئی زندگی کی شروعات؟",
+   "link": "https://www.humnews.pk/news/1000711/",
+   "date": "Mon, 28 Dec 2026 12:06:12 +0500",
+   "matched": [
+    "دبئی"
+   ],
+   "found": "2026-12-28T10:26:23.681071+00:00"
+  },
+  {
+   "id": "4669b67ae385",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Otoyol kazısında ortaya çıkınca güzergahı değiştirdiler: 65 dakikalık yol artık 31 dakika",
+   "link": "https://www.sozcu.com.tr/otoyol-kazisinda-ortaya-cikinca-guzergahi-degistirdiler-65-dakikalik-yol-artik-31-dakika-p394329",
+   "date": "Mon, 28 Dec 2026 12:46:50 +0300",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-28T10:26:42.946873+00:00"
+  },
+  {
+   "id": "704f1133c670",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The 10 most anticipated video games of 2027",
+   "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+   "date": "Mon, 28 Dec 2026 06:00:12 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:26:50.651298+00:00"
+  },
+  {
+   "id": "d06bd40e7dc2",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
+   "link": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+   "date": "Sun, 27 Dec 2026 23:59:50 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T10:26:50.652689+00:00"
+  },
   {
    "id": "ca648cb30e7c",
    "site": "Sydney Morning Herald",
@@ -3419,235 +3647,6 @@
     "EAU"
    ],
    "found": "2026-12-21T08:27:00.734754+00:00"
-  },
-  {
-   "id": "efcc1b46945b",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Quallen-Invasion vor Philippinen - Goldene, lebende Wolke im Ozean",
-   "link": "https://www.bild.de/leben-wissen/haustiere/quallen-invasion-vor-philippinen-goldene-lebende-wolke-im-ozean-6b28d207b95cbfb855ace35a",
-   "date": "Mon, 21 Dec 2026 08:45:49 CET",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T08:27:02.185070+00:00"
-  },
-  {
-   "id": "76ef55565aea",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Why Amanpuri, Aman’s first resort, remains a luxury landmark in Phuket 38 years on",
-   "link": "https://www.scmp.com/magazines/style/lifestyle/travel-hotels/article/3378795/why-amanpuri-amans-first-resort-remains-luxury-landmark-phuket-38-years",
-   "date": "Mon, 21 Dec 2026 04:00:09 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:08.944866+00:00"
-  },
-  {
-   "id": "2a50c14929fd",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Korea taps J-Pop sensation CUTIE STREET to attract young Japanese tourists",
-   "link": "https://www.koreatimes.co.kr/entertainment/music/20261221/korea-taps-j-pop-sensation-cutie-street-to-attract-young-japanese-tourists?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:28.765561+00:00"
-  },
-  {
-   "id": "f8bfbaaec8da",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "[PHOTO] Inaugural French-Korean scientific prize awarded for quantum research",
-   "link": "https://www.koreatimes.co.kr/lifestyle/people-events/20261221/photo-inaugural-french-korean-scientific-prize-awarded-for-quantum-research?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:28.765745+00:00"
-  },
-  {
-   "id": "1364a5842eed",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Outfielder Bae Jung-dae joins Bears in sign-and-trade",
-   "link": "https://www.koreatimes.co.kr/sports/20261221/outfielder-bae-jung-dae-joins-bears-in-sign-and-trade?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-21T08:27:28.765833+00:00"
-  },
-  {
-   "id": "230f08dfff54",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Gangnam Unni opens 2nd Seoul center to woo beauty tourists",
-   "link": "https://www.koreatimes.co.kr/lifestyle/trends/20261221/gangnam-unni-opens-2nd-seoul-center-to-woo-beauty-tourists?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:28.766077+00:00"
-  },
-  {
-   "id": "7369b0c7824b",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Olive Young opens 3rd US store as K-beauty popularity booms",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261221/olive-young-opens-3rd-us-store-as-k-beauty-popularity-booms?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:28.766305+00:00"
-  },
-  {
-   "id": "9670b7f884d0",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "TUESDAY, Dec. 22, 2026",
-   "link": "https://www.koreatimes.co.kr/opinion/todayinhistory/20261221/tuesday-dec-22-2026?utm_source=rss",
-   "date": "Mon, 21 Dec 2026 08:27:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:28.766781+00:00"
-  },
-  {
-   "id": "166eb6979135",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Hafeez questions PSL’s overseas spending, says local players being undervalued",
-   "link": "https://www.dawn.com/news/2052768/hafeez-questions-psls-overseas-spending-says-local-players-being-undervalued",
-   "date": "Mon, 21 Dec 2026 10:52:26 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T08:27:38.981299+00:00"
-  },
-  {
-   "id": "b8d0d302f375",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "5 killed, 4 injured as van plunges into ravine in Lower Kohistan",
-   "link": "https://www.dawn.com/news/2052776/5-killed-4-injured-as-van-plunges-into-ravine-in-lower-kohistan",
-   "date": "Mon, 21 Dec 2026 12:20:38 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-21T08:27:38.981619+00:00"
-  },
-  {
-   "id": "baeb0056297b",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Multan Sultans coach Tim Paine says reported $15m offer for Travis Head is 'staggering'",
-   "link": "https://www.dawn.com/news/2052762/multan-sultans-coach-tim-paine-says-reported-15m-offer-for-travis-head-is-staggering",
-   "date": "Mon, 21 Dec 2026 10:19:43 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T08:27:38.982094+00:00"
-  },
-  {
-   "id": "e4d736e93565",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
-   "link": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
-   "date": "Mon, 21 Dec 2026 09:23:20 +0500",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T08:27:38.982711+00:00"
-  },
-  {
-   "id": "b4ba674fc5e4",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
-   "link": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
-   "date": "Mon, 21 Dec 2026 08:15:51 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:38.983258+00:00"
-  },
-  {
-   "id": "10f027ed16d7",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "آبنائے ہرمز میں دو بحری جہازوں پر میزائل حملے، جہازوں نے آگ پکڑ لی",
-   "link": "https://www.humnews.pk/news/1000871/",
-   "date": "Mon, 21 Dec 2026 11:20:50 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-21T08:27:40.391493+00:00"
-  },
-  {
-   "id": "813143cb2b28",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "وسیم اکرم اور نوجوت سنگھ سدھو کی ایک اور ویڈیو وائرل ہو گئی",
-   "link": "https://www.humnews.pk/news/1000873/",
-   "date": "Mon, 21 Dec 2026 12:28:21 +0500",
-   "matched": [
-    "دبئی",
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:40.392187+00:00"
-  },
-  {
-   "id": "d50a2fd2348f",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Britain's prettiest villages to visit this winter, from the charming Cotswolds to Scottish lochs - with cosy cottages, traditional pubs with roaring fires and barely a tourist in sight",
-   "link": "https://www.dailymail.com/travel/article-16379891/uk-prettiest-villages-winter-england-wales-scotland.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Mon, 21 Dec 2026 08:12:54 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:28:41.293338+00:00"
-  },
-  {
-   "id": "89e02addfca2",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "How posh is YOUR Christmas? Find out with LADY SYBILLA HART's ultimate quiz if your friends think old-money or nouveau (and the tree, meat and gifts are SUCH a giveaway). You may be shocked...",
-   "link": "https://www.dailymail.com/lifestyle/article-16373643/How-posh-Christmas-LADY-SYBILLA-HARTs-ultimate-quiz-friends-think-old-money-nouveau-tree-meat-gifts-giveaway-You-shocked.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Mon, 21 Dec 2026 01:12:23 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:28:41.294052+00:00"
-  },
-  {
-   "id": "e4f1aa83de26",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Premier League: 10 talking points from the weekend’s action",
-   "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-   "date": "Mon, 21 Dec 2026 06:00:30 GMT",
-   "matched": [
-    "Emirates"
-   ],
-   "found": "2026-12-21T08:28:41.973550+00:00"
-  },
-  {
-   "id": "e355b19c085b",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/21/2027-war-fatigue-peace-ukraine-gaza-sudan-iran-conflict",
-   "date": "Mon, 21 Dec 2026 06:00:30 GMT",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-21T08:28:41.974838+00:00"
   }
  ]
 }
