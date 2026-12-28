@@ -1,6 +1,320 @@
 {
- "updated": "2026-12-28T10:27:36Z",
+ "updated": "2026-12-28T21:01:44Z",
  "articles": [
+  {
+   "id": "b29520623bd0",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+   "link": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+   "date": "Mon, 28 Dec 2026 20:40:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T20:59:48.704208+00:00"
+  },
+  {
+   "id": "f0ec03dca154",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme et le racisme",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/28/ou-serons-nous-en-securite-le-regard-de-deux-familles-francaises-l-une-de-confession-juive-l-autre-musulmane-sur-l-antisemitisme-et-le-racisme_6826067_3224.html",
+   "date": "Mon, 28 Dec 2026 16:30:01 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T20:59:48.704276+00:00"
+  },
+  {
+   "id": "d52dc967d55d",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
+   "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html",
+   "date": "Mon, 28 Dec 2026 19:16:03 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T20:59:48.704323+00:00"
+  },
+  {
+   "id": "0d4f1f04bdbe",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/28/nigeria-en-pleine-campagne-presidentielle-les-dons-de-nourriture-tournent-aux-drames-a-repetition_6826077_3212.html",
+   "date": "Mon, 28 Dec 2026 18:30:05 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T20:59:48.704708+00:00"
+  },
+  {
+   "id": "dab35e2fa912",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+   "date": "Mon, 28 Dec 2026 21:04:39 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T20:59:48.704791+00:00"
+  },
+  {
+   "id": "189ce182f800",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Dubai summit: F1 boss says China team ‘next thought’, Hong Kong learns world sport ranking",
+   "link": "https://www.scmp.com/sport/article/3379584/dubai-summit-f1-boss-says-china-team-next-thought-hong-kong-learns-world-sport-ranking",
+   "date": "Mon, 28 Dec 2026 14:01:06 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-28T20:59:55.711111+00:00"
+  },
+  {
+   "id": "24b150b1c72f",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Dubai’s coolest play park arrives in Hyderabad: All details",
+   "link": "https://www.siasat.com/dubais-coolest-play-park-arrives-in-hyderabad-all-details-3606684/",
+   "date": "Mon, 28 Dec 2026 12:13:06 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-28T20:59:56.617201+00:00"
+  },
+  {
+   "id": "fe32c8f40ac1",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "ARMA : L’IFC mobilise jusqu’à 880 millions de dirhams pour soutenir ses ambitions au Maroc et en Afrique",
+   "link": "https://www.lavieeco.com/affaires/entreprises/arma-lifc-mobilise-jusqua-880-millions-de-dirhams-pour-soutenir-ses-ambitions-au-maroc-et-en-afrique/",
+   "date": "Mon, 28 Dec 2026 20:15:29 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:14.165605+00:00"
+  },
+  {
+   "id": "19a638be3e6d",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "ISCAE : Des mastères pour accompagner les transformations",
+   "link": "https://www.lavieeco.com/affaires/carriere/iscae-des-masteres-pour-accompagner-les-transformations/",
+   "date": "Mon, 28 Dec 2026 19:45:35 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:14.165732+00:00"
+  },
+  {
+   "id": "5ad847f09485",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Listes électorales 2027 : Le 31 décembre, dernier délai pour s’inscrire",
+   "link": "https://www.lavieeco.com/pouvoirs/partis/listes-electorales-2027-le-31-decembre-dernier-delai-pour-sinscrire/",
+   "date": "Mon, 28 Dec 2026 13:47:04 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:14.166017+00:00"
+  },
+  {
+   "id": "ab8370dc6ff6",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Rétrospective 2026. Portrait de Abdellatif Hammouchi, l’année de tous les terrains",
+   "link": "https://www.lavieeco.com/affaires/retrospective-2026-portrait-de-abdellatif-hammouchi-lannee-de-tous-les-terrains/",
+   "date": "Mon, 28 Dec 2026 11:30:42 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:14.166219+00:00"
+  },
+  {
+   "id": "7937cc36bc61",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "link": "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana",
+   "date": "Mon, 28 Dec 2026 23:37:39 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:16.910082+00:00"
+  },
+  {
+   "id": "70d1a0d2b150",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
+   "link": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
+   "date": "Tue, 29 Dec 2026 01:02:51 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:16.911970+00:00"
+  },
+  {
+   "id": "914c80553469",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "حکومت کا پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا فیصلہ",
+   "link": "https://www.humnews.pk/news/1001164/",
+   "date": "Mon, 28 Dec 2026 22:43:15 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T21:00:18.612757+00:00"
+  },
+  {
+   "id": "d96926d03187",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بنگلہ دیش کرکٹ ٹیم کے سابق کپتان مشرفی مرتضیٰ والد سمیت گرفتار",
+   "link": "https://www.humnews.pk/news/1001163/",
+   "date": "Mon, 28 Dec 2026 22:39:55 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T21:00:18.613148+00:00"
+  },
+  {
+   "id": "0da772bf25c4",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "فنگر پرنٹ میچ نہ ہونے کی پریشانی ختم، نادرا کا متبادل بائیومیٹرک نظام متعارف کرانے کا اعلان",
+   "link": "https://www.humnews.pk/news/1001167/",
+   "date": "Tue, 29 Dec 2026 00:14:35 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T21:00:18.613661+00:00"
+  },
+  {
+   "id": "5ecc58ed2fe3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایک ہزار گول کا خواب پورا ہوگا یا نہیں؟ رونالڈو کی بے چینی بڑھنے لگی",
+   "link": "https://www.humnews.pk/news/1001169/",
+   "date": "Tue, 29 Dec 2026 00:12:37 +0500",
+   "matched": [
+    "دبئی"
+   ],
+   "found": "2026-12-28T21:00:18.613832+00:00"
+  },
+  {
+   "id": "44319be62e63",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا اور کیوبا میں دشمنی: 7 دہائیوں پرانی لڑائی کی اصل کہانی کیا ہے؟",
+   "link": "https://www.humnews.pk/news/1001144/",
+   "date": "Mon, 28 Dec 2026 18:15:13 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T21:00:18.614884+00:00"
+  },
+  {
+   "id": "9dcbe82913ef",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سُپر ال نینو، عالمی حدت کے نئے ریکارڈ اور ناکام موسمیاتی کانفرنس: 2026 میں دنیا پر کیا گزری؟",
+   "link": "https://www.humnews.pk/news/1001147/",
+   "date": "Mon, 28 Dec 2026 18:43:54 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-28T21:00:18.617171+00:00"
+  },
+  {
+   "id": "5cfea1318a97",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Arda Güler’e Dubai'de ödül yağıyor! Bir gecede iki kez gururlandık",
+   "link": "https://www.sozcu.com.tr/yilin-odulu-arda-guler-in-milli-futbolcu-koleksiyonuna-bir-basari-daha-ekledi-p394424",
+   "date": "Mon, 28 Dec 2026 20:17:05 +0300",
+   "matched": [
+    "Dubai",
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2026-12-28T21:00:43.103845+00:00"
+  },
+  {
+   "id": "8e5d2ab40afe",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Cristiano Ronaldo, Arda Güler’e övgüler yağdırdı",
+   "link": "https://www.sozcu.com.tr/cristiano-ronaldo-arda-guler-e-ovguler-yagdirdi-p394429",
+   "date": "Mon, 28 Dec 2026 19:52:16 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-28T21:00:43.103993+00:00"
+  },
+  {
+   "id": "dd2c7490c049",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Enerji devi kesenin ağzını açtı: Dört ikinci el gemiye 525 milyon dolar ödeyecekler",
+   "link": "https://www.sozcu.com.tr/enerji-devi-kesenin-agzini-acti-dort-ikinci-el-gemiye-525-milyon-dolar-odeyecekler-p394422",
+   "date": "Mon, 28 Dec 2026 18:45:19 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri",
+    "Abu Dabi"
+   ],
+   "found": "2026-12-28T21:00:43.104196+00:00"
+  },
+  {
+   "id": "3872da3395a6",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "America's wildest party island in peril as bitter feud explodes: Infamous beer-soaked hotspot sparks fury in Florida",
+   "link": "https://www.dailymail.com/news/article-16374083/Florida-Beer-Island-party-boaters-officials-feud.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Mon, 28 Dec 2026 19:33:09 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:49.893843+00:00"
+  },
+  {
+   "id": "67b167479fa3",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The best films of 2026 … you might not have seen",
+   "link": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+   "date": "Mon, 28 Dec 2026 11:00:17 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:53.667772+00:00"
+  },
+  {
+   "id": "e68c1cf79c77",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "700 Ukrainian POWs to Return Home on Dec. 30 as Swap Lists Agreed",
+   "link": "https://www.kyivpost.com/post/94121",
+   "date": "Mon, 28 Dec 2026 19:44:01 +0200",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-28T21:00:55.981231+00:00"
+  },
+  {
+   "id": "97fb2cd4b172",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "Anti-Graft Agency Demands Security Service Find Who Leaked Staff Data",
+   "link": "https://www.kyivpost.com/post/94091",
+   "date": "Mon, 28 Dec 2026 11:46:47 +0200",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-28T21:00:55.981734+00:00"
+  },
   {
    "id": "c2d5d1c78c13",
    "site": "Sydney Morning Herald",
@@ -3329,324 +3643,6 @@
     "Abu Dhabi"
    ],
    "found": "2026-12-22T00:35:20.619932+00:00"
-  },
-  {
-   "id": "80f8380b2d99",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "5 holiday beauty drops for your Christmas glow, from Chanel to Dior",
-   "link": "https://www.scmp.com/magazines/style/beauty/beauty-news/article/3378807/5-holiday-beauty-drops-your-christmas-glow-chanel-dior",
-   "date": "Mon, 21 Dec 2026 22:00:06 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:24.009269+00:00"
-  },
-  {
-   "id": "9acf6e76c052",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "The rise of Korean youth",
-   "link": "https://www.koreatimes.co.kr/opinion/20261222/the-rise-of-korean-youth?utm_source=rss",
-   "date": "Tue, 22 Dec 2026 00:32:04 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:35.676794+00:00"
-  },
-  {
-   "id": "f98e17d5fc07",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-   "link": "https://www.koreatimes.co.kr/world/20261222/an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight?utm_source=rss",
-   "date": "Tue, 22 Dec 2026 00:32:04 GMT",
-   "matched": [
-    "UAE",
-    "Emirati"
-   ],
-   "found": "2026-12-22T00:35:35.677020+00:00"
-  },
-  {
-   "id": "349e7cb69b4e",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Grand Stade de Marrakech : 42 équipements, le lot discret à 45,5 MDH qui prépare le Mondial 2030",
-   "link": "https://www.lavieeco.com/sport/grand-stade-de-marrakech-42-equipements-le-lot-discret-a-455-mdh-qui-prepare-le-mondial-2030/",
-   "date": "Mon, 21 Dec 2026 21:25:36 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:39.462425+00:00"
-  },
-  {
-   "id": "9e0b68633782",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Broken record: Quaid’s message of strength, shifting GHQ to Karachi, and Ike’s victory foretold",
-   "link": "https://www.dawn.com/news/2052843/broken-record-quaids-message-of-strength-shifting-ghq-to-karachi-and-ikes-victory-foretold",
-   "date": "Mon, 21 Dec 2026 23:45:21 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:41.120845+00:00"
-  },
-  {
-   "id": "487aa57de8a1",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پنجاب کے سرکاری و نجی کالجز میں موسمِ سرما کی تعطیلات کا اعلان",
-   "link": "https://www.humnews.pk/news/1000895/",
-   "date": "Mon, 21 Dec 2026 23:18:35 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T00:35:42.667256+00:00"
-  },
-  {
-   "id": "81d8b960720c",
-   "site": "Rzeczpospolita",
-   "country": "Poland",
-   "title": "Boże Narodzenie na ostrym dyżurze. Lekarze przeanalizowali przypadki z 80 lat",
-   "link": "https://www.rp.pl/spoleczenstwo/art45671111-boze-narodzenie-na-ostrym-dyzurze-lekarze-przeanalizowali-przypadki-z-80-lat",
-   "date": "Mon, 21 Dec 2026 19:32:52 +0100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-22T00:35:50.376085+00:00"
-  },
-  {
-   "id": "a31c63470b15",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Man accused of stabbing film student Finbar Sullivan to death at Primrose Hill as part of gang attack appears in court",
-   "link": "https://www.dailymail.com/news/article-16385957/Man-accused-stabbing-film-student-Finbar-Sullivan-death-busy-beauty-spot-gang-attack-appears-court.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Mon, 21 Dec 2026 19:58:16 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:36:13.583950+00:00"
-  },
-  {
-   "id": "33ca7b676ddb",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
-   "date": "Mon, 21 Dec 2026 17:30:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T18:07:32.725634+00:00"
-  },
-  {
-   "id": "1199f7f7fb21",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Quallen-Invasion vor Philippinen - Goldene, lebende Wolke im Ozean",
-   "link": "https://www.bild.de/leben-wissen/haustiere/farbspektakel-im-meer-gigantischer-quallenschwarm-vor-den-philippinen-6b28d207b95cbfb855ace35a",
-   "date": "Mon, 21 Dec 2026 18:41:53 CET",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T18:07:35.188088+00:00"
-  },
-  {
-   "id": "ac0b2f0eaf10",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
-   "link": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
-   "date": "Mon, 21 Dec 2026 13:23:03 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T18:07:39.267031+00:00"
-  },
-  {
-   "id": "3d2b554d35af",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Barid Al-Maghrib et l’UNESCO célèbrent le 70ᵉ anniversaire de l’adhésion du Maroc à l’Organisation",
-   "link": "https://www.lavieeco.com/comese/barid-al-maghrib-et-lunesco-celebrent-le-70%e1%b5%89-anniversaire-de-ladhesion-du-maroc-a-lorganisation/",
-   "date": "Mon, 21 Dec 2026 16:53:59 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T18:07:59.776523+00:00"
-  },
-  {
-   "id": "639383043cbb",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-   "link": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
-   "date": "Mon, 21 Dec 2026 20:13:20 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T18:08:03.274810+00:00"
-  },
-  {
-   "id": "27969ce4dc20",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
-   "link": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
-   "date": "Mon, 21 Dec 2026 19:24:26 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Emirati",
-    "Dubai"
-   ],
-   "found": "2026-12-21T18:08:03.275847+00:00"
-  },
-  {
-   "id": "7d01d3afb219",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "What is MERS, the deadly virus detected again in China?",
-   "link": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
-   "date": "Mon, 21 Dec 2026 23:04:56 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-21T18:08:03.276628+00:00"
-  },
-  {
-   "id": "f4ff84094e73",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ڈی جی آئی ایس پی آر کی پریس بریفنگ کے دوران بی ایل اے کے بانی رکن شریف جتوئی کے اہم انکشافات",
-   "link": "https://www.humnews.pk/news/1000891/",
-   "date": "Mon, 21 Dec 2026 22:40:31 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-21T18:08:05.281875+00:00"
-  },
-  {
-   "id": "5d58ad10b889",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "مدینہ منورہ کوکین اسمگل کرنے کی کوشش کرنے والے ملزمان خاتون و مرد کی ضمانتیں مسترد",
-   "link": "https://www.humnews.pk/news/1000882/",
-   "date": "Mon, 21 Dec 2026 15:02:21 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-21T18:08:05.282503+00:00"
-  },
-  {
-   "id": "fa9dbfd29cf6",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "چین میں کورونا وائرس کی الگ قسم نے سر اٹھا لیا، عالمی ادارہ صحت کی تصدیق",
-   "link": "https://www.humnews.pk/news/1000875/",
-   "date": "Mon, 21 Dec 2026 14:55:47 +0500",
-   "matched": [
-    "دبی"
-   ],
-   "found": "2026-12-21T18:08:05.283452+00:00"
-  },
-  {
-   "id": "8abf4c75258c",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Roy Keane is wrong - this is why Mauricio Pochettino must make Marcus Rashford his main man to rescue Man United from relegation, writes OLIVER HOLT",
-   "link": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Mon, 21 Dec 2026 18:07:10 +0000",
-   "matched": [
-    "Emirates"
-   ],
-   "found": "2026-12-21T18:08:50.334882+00:00"
-  },
-  {
-   "id": "32fef485d8a1",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "The NEW Queen of Ally Pally: Window cleaner's daughter Beau Greaves, 22, has made history at the World Darts Championship and insiders believe she is destined for the top - so, how far can she go?",
-   "link": "https://www.dailymail.com/sport/darts/article-16384391/beau-greaves-alexandra-palace-pdc-world-darts-championship-round.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Mon, 21 Dec 2026 17:53:58 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T18:08:50.335060+00:00"
-  },
-  {
-   "id": "5bc2227a4340",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The great British culinary quiz: do you know your aubergines and stargazy pies?",
-   "link": "https://www.theguardian.com/food/2026/dec/21/the-great-british-culinary-quiz-do-you-know-your-aubergines-and-stargazy-pies",
-   "date": "Mon, 21 Dec 2026 16:00:38 GMT",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-21T18:08:50.921769+00:00"
-  },
-  {
-   "id": "4f1a9a61b213",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Black Caps make history: Unproven attack leads NZ to first Adelaide Test win",
-   "link": "https://www.smh.com.au/sport/cricket/live-australia-hoping-for-more-head-heroics-in-adelaide-as-kiwis-set-record-run-chase-20261221-p61nw1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 21 Dec 2026 19:24:55 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-21T08:26:54.032896+00:00"
-  },
-  {
-   "id": "735c96d81915",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
-   "date": "Mon, 21 Dec 2026 05:30:52 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:00.734437+00:00"
-  },
-  {
-   "id": "ac4be0a24a9f",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
-   "date": "Mon, 21 Dec 2026 06:41:26 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:00.734514+00:00"
-  },
-  {
-   "id": "55e66132895c",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
-   "date": "Mon, 21 Dec 2026 06:00:25 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:00.734578+00:00"
-  },
-  {
-   "id": "841ecd8f829f",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Hausse de la mortalité infantile : « Le débat, tel qu’il est politisé, masque l’éléphant dans la pièce : l’état des services de soins critiques néonatals »",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/21/hausse-de-la-mortalite-infantile-le-debat-tel-qu-il-est-politise-masque-l-elephant-dans-la-piece-l-etat-des-services-de-soins-critiques-neonatals_6824045_3224.html",
-   "date": "Mon, 21 Dec 2026 08:02:30 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-21T08:27:00.734754+00:00"
   }
  ]
 }
