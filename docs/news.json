@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-29T11:44:26Z",
+ "updated": "2026-12-29T19:15:02Z",
  "articles": [
+  {
+   "id": "bcbec82bf87a",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html",
+   "date": "Tue, 29 Dec 2026 15:11:41 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:13:04.771016+00:00"
+  },
+  {
+   "id": "fbe0c136f878",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "En Israël, les ambitions militaires du nouveau gouvernement se heurtent aux exigences budgétaires",
+   "link": "https://www.lemonde.fr/international/article/2026/12/29/en-israel-les-ambitions-militaires-du-nouveau-gouvernement-se-heurtent-aux-exigences-budgetaires_6826281_3210.html",
+   "date": "Tue, 29 Dec 2026 17:30:06 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:13:04.771134+00:00"
+  },
+  {
+   "id": "c36186f75589",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/29/un-habitant-d-une-commune-en-alsace-recoit-un-courrier-raciste-aurore-berge-saisit-la-justice_6826261_3224.html",
+   "date": "Tue, 29 Dec 2026 15:08:52 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:13:04.771172+00:00"
+  },
+  {
+   "id": "7afd6ab062c4",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Ex-Kanada-Premier liebt Popstar - Justin Trudeau kann die Finger nicht von Katy Perry lassen",
+   "link": "https://www.bild.de/unterhaltung/stars-und-leute/katy-perry-und-justin-trudeau-ex-premier-kann-die-finger-nicht-von-popstar-lassen-6b33868ca11b8fcd3184d424",
+   "date": "Tue, 29 Dec 2026 19:45:11 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:13:06.731304+00:00"
+  },
+  {
+   "id": "dafbaafb5e28",
+   "site": "Siasat",
+   "country": "India",
+   "title": "28 killed in Yemen strike, Houthis claim 3 children injured",
+   "link": "https://www.siasat.com/28-killed-in-strike-in-yemen-houthis-claim-3-children-injured-3610400/",
+   "date": "Tue, 29 Dec 2026 13:53:25 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-29T19:13:12.213196+00:00"
+  },
+  {
+   "id": "ad0a4c349094",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ڈیجیٹل ادائیگیوں میں تعطل، بینکوں میں رکھی عوام کی رقوم محفوظ ہیں، وزیرِ مملکت فنانس",
+   "link": "https://www.humnews.pk/news/1001214/",
+   "date": "Wed, 30 Dec 2026 00:00:42 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.772930+00:00"
+  },
+  {
+   "id": "2b960f9be313",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "'ایزی پیسہ' کے بعد دیگر ایپس بھی تعطل کا شکار، صارفین کو رقوم کی منتقلی اور ادائیگیوں میں مشکلات",
+   "link": "https://www.humnews.pk/news/1001200/",
+   "date": "Tue, 29 Dec 2026 20:33:47 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.773145+00:00"
+  },
+  {
+   "id": "6fb9afddeb6e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ہندو بیٹیاں بھی والد کی جائیداد میں وارث قرار، تھرپارکر کی عدالت کا فیصلہ",
+   "link": "https://www.humnews.pk/news/1001213/",
+   "date": "Tue, 29 Dec 2026 23:47:48 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.773330+00:00"
+  },
+  {
+   "id": "c8ab115b4983",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "’کبھی دھویا ہی نہیں‘، کیوی بیٹر کی جانب سے سنچری کے بعد تولیہ لہرانے کی کہانی سامنے آگئی",
+   "link": "https://www.humnews.pk/news/1001209/",
+   "date": "Tue, 29 Dec 2026 23:49:08 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.773459+00:00"
+  },
+  {
+   "id": "ace91b2b194d",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "حکومت نے پیٹرول مہنگا اور ڈیزل سستا کر دیا",
+   "link": "https://www.humnews.pk/news/1001208/",
+   "date": "Tue, 29 Dec 2026 22:26:18 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.774013+00:00"
+  },
+  {
+   "id": "5a12612b12b3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "فرانزک جانچ کے بغیر ویڈیو فوٹیج بطور ثبوت قابلِ قبول نہیں، سپریم کورٹ",
+   "link": "https://www.humnews.pk/news/1001204/",
+   "date": "Tue, 29 Dec 2026 22:37:47 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.774729+00:00"
+  },
+  {
+   "id": "f2922b775c86",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "بنگلہ دیش کے زیرِ حراست سابق کپتان مشرفی مرتضیٰ پر الزامات سامنے آ گئے",
+   "link": "https://www.humnews.pk/news/1001198/",
+   "date": "Tue, 29 Dec 2026 19:27:06 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T19:13:33.801238+00:00"
+  },
+  {
+   "id": "419f3408daa1",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "„1400 jeńców wróci do domu na Nowy Rok”. Trump: Teraz zakończmy wojnę",
+   "link": "https://www.rp.pl/dyplomacja/art45695421-1400-jencow-wroci-do-domu-na-nowy-rok-trump-teraz-zakonczmy-wojne",
+   "date": "Tue, 29 Dec 2026 16:22:40 +0100",
+   "matched": [
+    "Abu Zabi"
+   ],
+   "found": "2026-12-29T19:13:40.476079+00:00"
+  },
+  {
+   "id": "a6615eaae8f5",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Cehennemden çekilmiş gibi görüntüler: 200 metreye kadar püskürdü",
+   "link": "https://www.sozcu.com.tr/cehennemden-cekilmis-gibi-goruntuler-200-metreye-kadar-puskurdu-p394686",
+   "date": "Tue, 29 Dec 2026 16:00:30 +0300",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-29T19:14:00.540995+00:00"
+  },
+  {
+   "id": "ed73f807076a",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Justin Trudeau gets handsy with Katy Perry as smitten couple pack on the PDA... after former PM opened up about their unusual love story",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16399953/Justin-Trudeau-Katy-Perry-PDA-Santa-Barbara.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 29 Dec 2026 18:24:24 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:14:09.049423+00:00"
+  },
+  {
+   "id": "bd52c5b858a9",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Trump says another 1,400 Russian and Ukrainian POWs will be exchanged ahead of New Year ceasefire 'thanks to my diplomatic efforts'",
+   "link": "https://www.dailymail.com/news/article-16399935/Trump-says-1-400-Russian-Ukrainian-POWs-exchanged-ahead-New-Year-ceasefire-thanks-diplomatic-efforts.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 29 Dec 2026 16:51:48 +0000",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-29T19:14:09.049995+00:00"
+  },
+  {
+   "id": "89caa9685c6a",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "Trump Announces 1,400-POW Swap Between Ukraine, Russia",
+   "link": "https://www.kyivpost.com/post/94185",
+   "date": "Tue, 29 Dec 2026 17:00:00 +0200",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-29T19:14:12.418146+00:00"
+  },
+  {
+   "id": "c2721c0e52f6",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "Bryson DeChambeau set to toss out LIV Golf bankruptcy claim in good faith move for unpaid vendors",
+   "link": "https://www.foxnews.com/outkick-sports/bryson-dechambeau-set-toss-liv-golf-bankruptcy-claim-good-faith-move-unpaid-vendors",
+   "date": "Tue, 29 Dec 2026 11:27:37 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T19:14:12.640870+00:00"
+  },
   {
    "id": "f64638e2f924",
    "site": "Le Monde",
@@ -3431,226 +3647,6 @@
     "EAU"
    ],
    "found": "2026-12-22T20:46:57.212729+00:00"
-  },
-  {
-   "id": "85c0640798c4",
-   "site": "Siasat",
-   "country": "India",
-   "title": "11 Indians nationals among dead in UAE road accident: MEA",
-   "link": "https://www.siasat.com/11-indians-nationals-among-dead-in-uae-road-accident-mea-3606295/",
-   "date": "Tue, 22 Dec 2026 16:42:34 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Dubai"
-   ],
-   "found": "2026-12-22T20:47:09.159260+00:00"
-  },
-  {
-   "id": "d8d9809d29ad",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Yemen's Houthis say they carried out multiple attacks across Saudi Arabia",
-   "link": "https://www.koreatimes.co.kr/world/20261223/yemens-houthis-say-they-carried-out-multiple-attacks-across-saudi-arabia?utm_source=rss",
-   "date": "Tue, 22 Dec 2026 20:47:03 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-22T20:47:42.146244+00:00"
-  },
-  {
-   "id": "5d524519e3fe",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Song Hye-kyo shares her morning beauty routine for camera-ready skin",
-   "link": "https://www.koreatimes.co.kr/entertainment/20261223/song-hye-kyo-shares-her-morning-beauty-routine-for-camera-ready-skin?utm_source=rss",
-   "date": "Tue, 22 Dec 2026 20:47:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:47:42.146576+00:00"
-  },
-  {
-   "id": "a724d2d6da03",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Régulation financière : L’AMMC scelle un partenariat avec son homologue émirati",
-   "link": "https://www.lavieeco.com/argent/regulation-financiere-lammc-scelle-un-partenariat-avec-son-homologue-emirati/",
-   "date": "Tue, 22 Dec 2026 19:31:02 +0000",
-   "matched": [
-    "Émirats arabes unis"
-   ],
-   "found": "2026-12-22T20:47:46.305960+00:00"
-  },
-  {
-   "id": "10cec338b2cb",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Bulletin officiel : le SGG lance un nouveau moteur de recherche couvrant près d’un million de pages",
-   "link": "https://www.lavieeco.com/au-royaume/bulletin-officiel-le-sgg-lance-un-nouveau-moteur-de-recherche-couvrant-pres-dun-million-de-pages/",
-   "date": "Tue, 22 Dec 2026 16:30:31 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:47:46.306122+00:00"
-  },
-  {
-   "id": "21ce5b46c0df",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Office des changes : Un nouveau régime de change plus souple pour les entreprises de Casablanca Finance City",
-   "link": "https://www.lavieeco.com/au-royaume/office-des-changes-un-nouveau-regime-de-change-plus-souple-pour-les-entreprises-de-casablanca-finance-city/",
-   "date": "Tue, 22 Dec 2026 15:53:21 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:47:46.306163+00:00"
-  },
-  {
-   "id": "74e00a4c1345",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Le Groupe LabelVie inaugure un nouvel hypermarché Carrefour à Meknès",
-   "link": "https://www.lavieeco.com/comese/le-groupe-labelvie-inaugure-un-nouvel-hypermarche-carrefour-a-meknes/",
-   "date": "Tue, 22 Dec 2026 15:14:09 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:47:46.306231+00:00"
-  },
-  {
-   "id": "3fb381490e60",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ٹرمپ اور اسرائیل کے نئے وزیراعظم کی پہلی ملاقات، ایران کا معاملہ اہم ترین موضوع",
-   "link": "https://www.humnews.pk/news/1000935/",
-   "date": "Wed, 23 Dec 2026 00:17:19 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T20:47:49.661950+00:00"
-  },
-  {
-   "id": "05f205f95e73",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "صنم سعید نے آمنہ شیخ سے معافی مانگ لی",
-   "link": "https://www.humnews.pk/news/1000926/",
-   "date": "Tue, 22 Dec 2026 21:41:18 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T20:47:49.663268+00:00"
-  },
-  {
-   "id": "0d4157e34c2b",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بھارت نے پہلے ٹی 20 میں سری لنکا کو 5 وکٹوں سے شکست دے دی",
-   "link": "https://www.humnews.pk/news/1000927/",
-   "date": "Tue, 22 Dec 2026 22:42:45 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T20:47:49.663572+00:00"
-  },
-  {
-   "id": "ea995da06112",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Having trouble changing your last name after getting married? Trump just launched a simple solution to help newlyweds",
-   "link": "https://www.dailymail.com/news/article-16388943/married-Trump-solution-newlyweds.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Tue, 22 Dec 2026 18:16:42 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:48:29.788717+00:00"
-  },
-  {
-   "id": "188f264611cb",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Love Island star Jasmine Muller breaks down in tears on business class flight as she reflects on her 'unfair' career",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16389153/Love-Island-Jasmine-Muller-tears-business-class-career.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Tue, 22 Dec 2026 20:37:05 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-22T20:48:32.055324+00:00"
-  },
-  {
-   "id": "998f07a99ce1",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-   "date": "Tue, 22 Dec 2026 05:45:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T14:59:36.795262+00:00"
-  },
-  {
-   "id": "0a51995649b2",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
-   "link": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
-   "date": "Tue, 22 Dec 2026 12:23:24 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T14:59:36.795314+00:00"
-  },
-  {
-   "id": "1bb4ba7e3e61",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
-   "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
-   "date": "Tue, 22 Dec 2026 13:30:09 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T14:59:43.569902+00:00"
-  },
-  {
-   "id": "f0e5b28394f1",
-   "site": "Siasat",
-   "country": "India",
-   "title": "ACB nabs Sadashivpet sub-registrar for taking Rs 5L bribe",
-   "link": "https://www.siasat.com/acb-nabs-sadashivpet-sub-registrar-for-taking-rs-5l-bribe-3606202/",
-   "date": "Tue, 22 Dec 2026 14:24:51 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T14:59:45.788151+00:00"
-  },
-  {
-   "id": "a0854ebb2ef4",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Efforts on to repatriate remains of Sharjah crash victims: MEA",
-   "link": "https://www.siasat.com/efforts-on-to-repatriate-remains-of-victims-of-sharjah-crash-mea-3606181/",
-   "date": "Tue, 22 Dec 2026 13:32:51 +0000",
-   "matched": [
-    "UAE",
-    "Dubai"
-   ],
-   "found": "2026-12-22T14:59:45.788329+00:00"
-  },
-  {
-   "id": "9326d2a06924",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Telangana IPS Officer Vinayak Apte passes away, CM mourns loss",
-   "link": "https://www.siasat.com/telangana-ips-officer-vinayak-apte-passes-away-cm-mourns-loss-3606130/",
-   "date": "Tue, 22 Dec 2026 11:40:39 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T14:59:45.788541+00:00"
   }
  ]
 }
