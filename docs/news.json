@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-28T21:01:44Z",
+ "updated": "2026-12-29T03:38:09Z",
  "articles": [
+  {
+   "id": "8cd599e38e2a",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Australia vs New Zealand LIVE: Boxing Day Test turns again, Aussies on the brink after Head and Clayton fall",
+   "link": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-live-cummins-aussies-desperately-chase-wickets-as-black-caps-seek-series-win-at-boiling-mcg-20261229-p61p59.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Tue, 29 Dec 2026 13:49:39 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-29T03:35:55.333612+00:00"
+  },
+  {
+   "id": "9594fa144873",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea's food safety agency wins UAE approval for halal certification",
+   "link": "https://www.koreatimes.co.kr/southkorea/health/20261229/koreas-food-safety-agency-wins-uae-approval-for-halal-certification?utm_source=rss",
+   "date": "Tue, 29 Dec 2026 03:32:03 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2026-12-29T03:36:19.842524+00:00"
+  },
+  {
+   "id": "2d8db723e0d7",
+   "site": "El País",
+   "country": "Spain",
+   "title": "Yaël Barnatán, la peletera española de las Kardashian: “Las señoras del barrio de Salamanca pueden ser peores que los raperos”",
+   "link": "https://elpais.com/gente/2026-12-28/yael-barnatan-la-peletera-espanola-de-las-kardashian-las-senoras-del-barrio-de-salamanca-pueden-ser-peores-que-los-raperos.html",
+   "date": "Mon, 28 Dec 2026 04:30:00 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T03:37:03.218870+00:00"
+  },
   {
    "id": "b29520623bd0",
    "site": "Le Monde",
@@ -3607,42 +3645,6 @@
     "ZEA"
    ],
    "found": "2026-12-22T00:35:14.688958+00:00"
-  },
-  {
-   "id": "e1afb7dbfc0a",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
-   "link": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
-   "date": "Mon, 21 Dec 2026 19:50:03 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:18.931924+00:00"
-  },
-  {
-   "id": "52fcd320d233",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Fantasieausweise gezeigt - Hells-Angels-Boss fliegt als falscher Diplomat auf",
-   "link": "https://www.bild.de/regional/nordrhein-westfalen/an-der-deutschen-grenze-rocker-boss-als-falscher-diplomat-aufgeflogen-6b1e9796f3313e1952cca892",
-   "date": "Mon, 21 Dec 2026 21:56:35 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:20.619591+00:00"
-  },
-  {
-   "id": "c2786c1abe1f",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Milliarden aus den Emiraten - Scheichs planen Mega-Rechenzentrum bei Berlin",
-   "link": "https://www.bild.de/politik/inland/scheichs-aus-abu-dhabi-planen-mega-rechenzentrum-bei-berlin-6b2965d49418357c2b2fbc83",
-   "date": "Mon, 21 Dec 2026 20:33:48 CET",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-22T00:35:20.619932+00:00"
   }
  ]
 }
