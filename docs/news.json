@@ -1,6 +1,254 @@
 {
- "updated": "2026-12-29T03:38:09Z",
+ "updated": "2026-12-29T11:44:26Z",
  "articles": [
+  {
+   "id": "f64638e2f924",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+   "date": "Tue, 29 Dec 2026 12:07:34 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:33.313252+00:00"
+  },
+  {
+   "id": "bcda26fc2057",
+   "site": "Siasat",
+   "country": "India",
+   "title": "12 killed in airstrike on Yemeni market, Houthis blame Saudi Arabia",
+   "link": "https://www.siasat.com/12-killed-in-airstrike-in-yemen-houthis-blame-saudi-arabia-3610040/",
+   "date": "Tue, 29 Dec 2026 07:22:19 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-29T11:42:43.095667+00:00"
+  },
+  {
+   "id": "398e7f022b87",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Number of Samsung software academy graduates finding jobs tops 10,000",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261229/number-of-samsung-software-academy-graduates-finding-jobs-tops-10000?utm_source=rss",
+   "date": "Tue, 29 Dec 2026 11:37:03 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-29T11:42:53.322591+00:00"
+  },
+  {
+   "id": "de7a7006faca",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Karina ranks 2nd on global beauty list as K-pop stars dominate top 100",
+   "link": "https://www.koreatimes.co.kr/entertainment/20261229/karina-ranks-2nd-on-global-beauty-list-as-k-pop-stars-dominate-top-100?utm_source=rss",
+   "date": "Tue, 29 Dec 2026 11:37:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:53.323604+00:00"
+  },
+  {
+   "id": "93ca14e84361",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "From K-content to K-everything else",
+   "link": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss",
+   "date": "Tue, 29 Dec 2026 11:37:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:53.324228+00:00"
+  },
+  {
+   "id": "9dc428b9c80c",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Audit : Nouvelle alliance entre l’Ordre des experts-comptables et l’UPF University",
+   "link": "https://www.lavieeco.com/affaires/carriere/audit-nouvelle-alliance-entre-lordre-des-experts-comptables-et-lupf-university/",
+   "date": "Tue, 29 Dec 2026 09:52:42 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:56.942788+00:00"
+  },
+  {
+   "id": "d1debb95d328",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Rétrospective 2026. Théâtre, lever de rideau à Rabat",
+   "link": "https://www.lavieeco.com/affaires/retrospective-2026-theatre-lever-de-rideau-a-rabat/",
+   "date": "Tue, 29 Dec 2026 09:33:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:56.942843+00:00"
+  },
+  {
+   "id": "30c6909a64a9",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Internet : Le taux de pénétration atteint un niveau record de 118,9%",
+   "link": "https://www.lavieeco.com/affaires/secteurs/internet-le-taux-de-penetration-atteint-un-niveau-record-de-1189/",
+   "date": "Tue, 29 Dec 2026 08:33:24 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:56.942894+00:00"
+  },
+  {
+   "id": "19899e2fc1d3",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Shadab to lead Islamabad United again in PSL 12",
+   "link": "https://www.dawn.com/news/2054554/shadab-to-lead-islamabad-united-again-in-psl-12",
+   "date": "Tue, 29 Dec 2026 14:29:58 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-29T11:42:59.423920+00:00"
+  },
+  {
+   "id": "952a0a70e5a9",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Resolution seeks special title for Maryam",
+   "link": "https://www.dawn.com/news/2054457/resolution-seeks-special-title-for-maryam",
+   "date": "Tue, 29 Dec 2026 06:34:13 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:59.424277+00:00"
+  },
+  {
+   "id": "3deac9ef5d4c",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Salman hits back at ECB chief over big-money signings by PSL",
+   "link": "https://www.dawn.com/news/2054415/salman-hits-back-at-ecb-chief-over-big-money-signings-by-psl",
+   "date": "Tue, 29 Dec 2026 11:59:29 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-29T11:42:59.424471+00:00"
+  },
+  {
+   "id": "59291c36eac7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Yes, blind people do have hindsight: a guide to hearing loss",
+   "link": "https://www.dawn.com/news/2054542/yes-blind-people-do-have-hindsight-a-guide-to-hearing-loss",
+   "date": "Tue, 29 Dec 2026 13:31:00 +0500",
+   "matched": [
+    "UAE",
+    "BAE",
+    "ZEA",
+    "VAE",
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:59.461985+00:00"
+  },
+  {
+   "id": "67a95b713fc7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Notices issued over Rangers official’s exclusion from Mir Raza JIT",
+   "link": "https://www.dawn.com/news/2054397/notices-issued-over-rangers-officials-exclusion-from-mir-raza-jit",
+   "date": "Tue, 29 Dec 2026 09:55:02 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-29T11:42:59.462968+00:00"
+  },
+  {
+   "id": "361bba52b87d",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "2026: وہ سال جب مصنوعی ذہانت محض جواب دینے سے آگے بڑھ کر فیصلے کرنے لگی",
+   "link": "https://www.humnews.pk/news/1000909/",
+   "date": "Tue, 29 Dec 2026 16:00:02 +0500",
+   "matched": [
+    "UAE",
+    "BAE",
+    "ZEA",
+    "VAE",
+    "EAU"
+   ],
+   "found": "2026-12-29T11:43:00.337186+00:00"
+  },
+  {
+   "id": "423df2b4ed5b",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "اسرائیل کے ہاتھوں شہید فلسطینیوں کی تعداد 75 ہزار ہو گئی، ہزاروں لاشیں ملبے تلے دبے ہونے کا خدشہ",
+   "link": "https://www.humnews.pk/news/1001190/",
+   "date": "Tue, 29 Dec 2026 16:25:30 +0500",
+   "matched": [
+    "دبی"
+   ],
+   "found": "2026-12-29T11:43:00.337700+00:00"
+  },
+  {
+   "id": "17653d2c9228",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کراچی میں سب سے بڑے شوکت خانم کینسر اسپتال کا افتتاح، 'سالانہ 10 ہزار سے زائد مریضوں کا علاج ممکن ہوگا'",
+   "link": "https://www.humnews.pk/news/1001185/",
+   "date": "Tue, 29 Dec 2026 16:26:09 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T11:43:00.338051+00:00"
+  },
+  {
+   "id": "2378523fac33",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "شیخ حسینہ کی واپسی کی کوشش میں مبینہ سہولت کاری، بنگلہ دیش نے بھارتی ہائی کمشنر کو طلب کرلیا",
+   "link": "https://www.humnews.pk/news/1001177/",
+   "date": "Tue, 29 Dec 2026 11:36:34 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T11:43:00.339505+00:00"
+  },
+  {
+   "id": "9ce762a907f3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پاکستان میں 2026 کے دوران گاڑیوں کی قیمتیں کتنی کم ہوئیں؟",
+   "link": "https://www.humnews.pk/news/1000743/",
+   "date": "Tue, 29 Dec 2026 13:11:54 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T11:43:00.341058+00:00"
+  },
+  {
+   "id": "ecb4efad23c4",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "چنیوٹ: دریائے چناب میں بہہ جانے والے 8 بچے اور ان کا والد 24 گھنٹے بعد بھی نہ مل سکے",
+   "link": "https://www.humnews.pk/news/1001174/",
+   "date": "Tue, 29 Dec 2026 11:51:00 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-29T11:43:00.341233+00:00"
+  },
+  {
+   "id": "fe90026f42a5",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+   "link": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+   "date": "Tue, 29 Dec 2026 11:00:51 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-29T11:43:36.188571+00:00"
+  },
   {
    "id": "8cd599e38e2a",
    "site": "Sydney Morning Herald",
@@ -3403,248 +3651,6 @@
     "EAU"
    ],
    "found": "2026-12-22T14:59:45.788541+00:00"
-  },
-  {
-   "id": "5535debd3a7c",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
-   "link": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
-   "date": "Tue, 22 Dec 2026 17:19:17 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T15:00:26.550343+00:00"
-  },
-  {
-   "id": "7350b773e93d",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "National Assembly passes resolution paying homage to Quaid-i-Azam ahead of his 150th birth anniversary",
-   "link": "https://www.dawn.com/news/2053016/national-assembly-passes-resolution-paying-homage-to-quaid-i-azam-ahead-of-his-150th-birth-anniversary",
-   "date": "Tue, 22 Dec 2026 14:10:18 +0500",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-22T15:00:26.551670+00:00"
-  },
-  {
-   "id": "c8a49004c44e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "افغانستان پریمیئر لیگ کا نیا شیڈول جاری، افتتاحی میچ 7 جنوری کو شارجہ میں کھیلا جائے گا",
-   "link": "https://www.humnews.pk/news/1000919/",
-   "date": "Tue, 22 Dec 2026 18:29:30 +0500",
-   "matched": [
-    "UAE",
-    "Emirates",
-    "دبئی"
-   ],
-   "found": "2026-12-22T15:00:27.721615+00:00"
-  },
-  {
-   "id": "bf7f500e8edc",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "عراقی صوبے ذی قار میں امریکی ڈرون حملہ، کتائب حزب اللہ کے کمانڈر اور 3 ایرانی جاں بحق",
-   "link": "https://www.humnews.pk/news/1000905/",
-   "date": "Tue, 22 Dec 2026 15:40:27 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T15:00:27.722114+00:00"
-  },
-  {
-   "id": "c59003230cc4",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "برطانیہ: بیوی کو ریپ کیلیے اجنبیوں کے سامنے پیش کرنے والے 'کیمیکل ریپسٹ' کو 24 سال قید",
-   "link": "https://www.humnews.pk/news/1000901/",
-   "date": "Tue, 22 Dec 2026 12:43:24 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T15:00:27.722903+00:00"
-  },
-  {
-   "id": "78f09e7ae7de",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-   "date": "Tue, 22 Dec 2026 10:18:30 +0000",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-22T15:00:36.366378+00:00"
-  },
-  {
-   "id": "f6d0ca1ef7c6",
-   "site": "La Vanguardia",
-   "country": "Spain",
-   "title": "Washington endurece los controles sobre las exportaciones de chips y desata la ira de China",
-   "link": "https://www.lavanguardia.com/economia/20261222/11714959/washington-endurece-controles-sobre-exportaciones-chips-desata-ira-china.html",
-   "date": "22 Dec 2026 13:49:38 +0100",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-22T15:00:50.549329+00:00"
-  },
-  {
-   "id": "bc0e01d50931",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Channel 4 hires David Walliams whistleblower Lucy Beaumont to deliver annual Alternative Christmas Message after fury surrounding their Huw Edwards documentary",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16388003/Channel-4-hires-David-Walliams-whistleblower-Lucy-Beaumont-deliver-annual-Alternative-Christmas-Message-fury-surrounding-Huw-Edwards-documentary.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Tue, 22 Dec 2026 11:53:33 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T15:01:03.218674+00:00"
-  },
-  {
-   "id": "49a78e3effb6",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "US man who raised money off cancer diagnosis had no such illness, post-mortem report finds",
-   "link": "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide",
-   "date": "Tue, 22 Dec 2026 11:00:01 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-22T15:01:04.594823+00:00"
-  },
-  {
-   "id": "265297385904",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The 10 best Black Christmas movies of all time",
-   "link": "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
-   "date": "Tue, 22 Dec 2026 12:00:05 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T15:01:04.595447+00:00"
-  },
-  {
-   "id": "e8516b998b1e",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-   "link": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
-   "date": "Tue, 22 Dec 2026 10:00:50 GMT",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-22T15:01:04.596363+00:00"
-  },
-  {
-   "id": "6ce000ffc9ab",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "SpaceX récupère le premier étage de Starship, et attend le retour du vaisseau",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html",
-   "date": "Tue, 22 Dec 2026 07:06:28 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T07:04:06.949760+00:00"
-  },
-  {
-   "id": "6def413f056e",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "APR sets sights on CES 2027 with new MAXTRI beauty device",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261222/apr-sets-sights-on-ces-2027-with-new-maxtri-beauty-device?utm_source=rss",
-   "date": "Tue, 22 Dec 2026 06:57:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T07:04:27.424336+00:00"
-  },
-  {
-   "id": "23be3a5fe48a",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Interior ministry yet to nominate FIA officer to probe police lapses in Mir Raza murder case, SHC told",
-   "link": "https://www.dawn.com/news/2052901/interior-ministry-yet-to-nominate-fia-officer-to-probe-police-lapses-in-mir-raza-murder-case-shc-told",
-   "date": "Tue, 22 Dec 2026 09:28:21 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T07:04:32.248856+00:00"
-  },
-  {
-   "id": "0049461e8abf",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "All’s fair in love, war, and franchise cricket",
-   "link": "https://www.dawn.com/news/2052994/alls-fair-in-love-war-and-franchise-cricket",
-   "date": "Tue, 22 Dec 2026 10:34:54 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T07:04:32.251456+00:00"
-  },
-  {
-   "id": "5b124a6ed9f8",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکا کا سعودی عرب کو 12 ارب ڈالر کی جدید دفاعی مصنوعات فراہم کرنے کا فیصلہ",
-   "link": "https://www.humnews.pk/news/1000899/",
-   "date": "Tue, 22 Dec 2026 11:48:35 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-22T07:04:33.049312+00:00"
-  },
-  {
-   "id": "2e477df16c86",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Nicole Kidman, 59, is labelled a 'goddess' as she shows off her line-free face in incredible new beauty video: 'Absolutely stunning'",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16386765/Nicole-Kidman-line-free-incredible-new-video.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Tue, 22 Dec 2026 06:02:06 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T07:05:08.144768+00:00"
-  },
-  {
-   "id": "f803e630622f",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "South-east to face a wet few days, Christmas Eve could bring a storm",
-   "link": "https://www.smh.com.au/national/queensland/south-east-to-face-a-wet-few-days-christmas-eve-could-bring-a-storm-20261222-p61o51.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Tue, 22 Dec 2026 11:19:55 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:14.688424+00:00"
-  },
-  {
-   "id": "2691b3386678",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape again",
-   "link": "https://www.smh.com.au/world/north-america/looksmaxxing-influencer-clavicular-pleads-not-guilty-to-rape-again-20261222-p61o3t.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Tue, 22 Dec 2026 09:29:52 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T00:35:14.688760+00:00"
-  },
-  {
-   "id": "ba1f9728d4e2",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Starc sidelined for Boxing Day Test",
-   "link": "https://www.smh.com.au/national/starc-sidelined-for-boxing-day-test-20261222-p61o44.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Tue, 22 Dec 2026 06:59:20 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-22T00:35:14.688958+00:00"
   }
  ]
 }
