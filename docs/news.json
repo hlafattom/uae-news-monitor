@@ -1,6 +1,276 @@
 {
- "updated": "2026-12-30T07:40:13Z",
+ "updated": "2026-12-30T15:36:43Z",
  "articles": [
+  {
+   "id": "504fd917ebed",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "China resumes sizeable US coal imports after 18 months, but will the trade channel stay open?",
+   "link": "https://www.scmp.com/economy/policy/article/3379815/china-resumes-sizeable-us-coal-imports-after-18-months-will-trade-channel-stay-open",
+   "date": "Wed, 30 Dec 2026 13:30:12 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-30T15:35:10.016430+00:00"
+  },
+  {
+   "id": "fd50ed2a4833",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Helicopter rescue ‘not an on-demand, free service’, Hong Kong warns after post",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379850/helicopter-rescue-not-demand-free-service-hong-kong-warns-after-post",
+   "date": "Wed, 30 Dec 2026 13:10:49 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:10.016614+00:00"
+  },
+  {
+   "id": "30aead66fa1e",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "How Etihad’s code-share deal could help China’s C919 jet build its international profile",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379811/how-etihads-code-share-deal-could-help-chinas-c919-jet-build-its-international-profile",
+   "date": "Wed, 30 Dec 2026 11:00:09 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-30T15:35:10.017064+00:00"
+  },
+  {
+   "id": "35077fa7695f",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong rolls out new visa for non-locals to attend full-time training courses",
+   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379807/hong-kong-rolls-out-new-visa-non-locals-attend-full-time-training-courses",
+   "date": "Wed, 30 Dec 2026 08:22:21 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:10.017928+00:00"
+  },
+  {
+   "id": "f1afb43e4180",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Narcotics Control Bureau seizes 337kg of drugs  in 2026 in Karnataka",
+   "link": "https://www.siasat.com/narcotics-control-bureau-seizes-337kg-of-drugs-in-2026-in-karnataka-3610912/",
+   "date": "Wed, 30 Dec 2026 14:42:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:10.670527+00:00"
+  },
+  {
+   "id": "20e9b5a4553c",
+   "site": "Siasat",
+   "country": "India",
+   "title": "TGCSB warns of fake New Year party booking sites, pages",
+   "link": "https://www.siasat.com/tgcsb-warns-of-fake-new-year-party-booking-sites-pages-3610730/",
+   "date": "Wed, 30 Dec 2026 10:13:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:10.671638+00:00"
+  },
+  {
+   "id": "8e014f111e4a",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Rétrospective 2026. Sebta, la nuit de la rumeur",
+   "link": "https://www.lavieeco.com/affaires/retrospective-2026-sebta-la-nuit-de-la-rumeur/",
+   "date": "Wed, 30 Dec 2026 12:37:25 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:24.606649+00:00"
+  },
+  {
+   "id": "51c5de4946f5",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Gare routière Ouled Ziane : Les dernières images avant la réouverture",
+   "link": "https://www.lavieeco.com/videos/gare-routiere-ouled-ziane-les-dernieres-images-avant-la-reouverture/",
+   "date": "Wed, 30 Dec 2026 11:42:16 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:24.606835+00:00"
+  },
+  {
+   "id": "6bf359d5e178",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
+   "link": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+   "date": "Wed, 30 Dec 2026 14:31:24 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-30T15:35:26.266787+00:00"
+  },
+  {
+   "id": "553b672c0901",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
+   "link": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
+   "date": "Wed, 30 Dec 2026 18:20:44 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T15:35:26.267413+00:00"
+  },
+  {
+   "id": "45f8dd8a633e",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "link": "https://www.dawn.com/news/2054783/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
+   "date": "Wed, 30 Dec 2026 18:24:24 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2026-12-30T15:35:26.268573+00:00"
+  },
+  {
+   "id": "b8b931ece751",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سائبر حملے، کئی ممالک میں بینکوں کی خدمات معطل، بھارت، امریکا اور سنگاپور میں ہنگامی اقدامات",
+   "link": "https://www.humnews.pk/news/1001242/",
+   "date": "Wed, 30 Dec 2026 18:52:42 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.976348+00:00"
+  },
+  {
+   "id": "d63d03bf45b1",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کیوبا پر امریکی حملہ، پس پردہ اسرائیلی انٹیلی جنس کی کہانی سامنے آگئی",
+   "link": "https://www.humnews.pk/news/1001247/",
+   "date": "Wed, 30 Dec 2026 20:28:04 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.977048+00:00"
+  },
+  {
+   "id": "c7fa95a05ee9",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "روس یوکرین جنگ: میدانِ جنگ سے ایک پاکستانی صحافی کی روداد",
+   "link": "https://www.humnews.pk/news/1001156/",
+   "date": "Wed, 30 Dec 2026 16:00:02 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.978612+00:00"
+  },
+  {
+   "id": "dad3deaed76c",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "قومی دولت لوٹنے یا خیانت کرنے والوں کو کسی صورت معاف نہیں کیا جائے گا، وزیر اعظم",
+   "link": "https://www.humnews.pk/news/1001233/",
+   "date": "Wed, 30 Dec 2026 16:02:13 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.978820+00:00"
+  },
+  {
+   "id": "8891fdad76f5",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سعودی کابینہ کی منظوری، پاکستان اور خلیجی ممالک میں آزاد تجارتی معاہدے کی راہ ہموار",
+   "link": "https://www.humnews.pk/news/1001224/",
+   "date": "Wed, 30 Dec 2026 14:49:29 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.980002+00:00"
+  },
+  {
+   "id": "fc47e1140222",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سال کے آخری 2 دنوں میں ہارٹ اٹیک کا خطرہ کیوں بڑھ جاتا ہے؟",
+   "link": "https://www.humnews.pk/news/1001228/",
+   "date": "Wed, 30 Dec 2026 15:25:40 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T15:35:26.980470+00:00"
+  },
+  {
+   "id": "3ca2d481a695",
+   "site": "Al Jazeera",
+   "country": "Qatar",
+   "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+   "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+   "date": "Wed, 30 Dec 2026 11:51:06 +0000",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2026-12-30T15:35:32.277287+00:00"
+  },
+  {
+   "id": "cc04c25124ec",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "La DGT lanza un plan para reactivar las 60.000 matriculaciones bloqueadas",
+   "link": "https://www.elmundo.es/motor/2026/12/30/6b34d0cee4d4d8825a8b4579.html",
+   "date": "Wed, 30 Dec 2026 10:48:47 +0100",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-30T15:35:41.200174+00:00"
+  },
+  {
+   "id": "127e0cabbf71",
+   "site": "El País",
+   "country": "Spain",
+   "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+   "link": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+   "date": "Wed, 30 Dec 2026 09:30:00 GMT",
+   "matched": [
+    "UEA"
+   ],
+   "found": "2026-12-30T15:35:41.982524+00:00"
+  },
+  {
+   "id": "500180dabae9",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Is this the new Dubai? The surprisingly under-the-radar Middle East city offering luxury resorts, pristine beaches and a slower pace of life - where a famous face is already buying up property",
+   "link": "https://www.dailymail.com/travel/article-16399713/muscat-new-dubai-holidays-expats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Wed, 30 Dec 2026 07:12:41 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-30T15:35:49.553476+00:00"
+  },
+  {
+   "id": "3f7db6b6a6ed",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+   "date": "Wed, 30 Dec 2026 14:00:25 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-30T15:35:51.398363+00:00"
+  },
   {
    "id": "9e2dd620dd13",
    "site": "Sydney Morning Herald",
@@ -3366,279 +3636,6 @@
     "EAU"
    ],
    "found": "2026-12-24T00:52:11.135345+00:00"
-  },
-  {
-   "id": "e32b105654d1",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
-   "link": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
-   "date": "Wed, 23 Dec 2026 19:23:53 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T00:52:11.135402+00:00"
-  },
-  {
-   "id": "f150d999d924",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
-   "link": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
-   "date": "Wed, 23 Dec 2026 22:04:34 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T00:52:11.135574+00:00"
-  },
-  {
-   "id": "fd528a8106b5",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Daewoong Pharmaceutical CEO vows to bolster competitiveness through continued quality innovation",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261224/daewoong-pharmaceutical-ceo-vows-to-bolster-competitiveness-through-continued-quality-innovation?utm_source=rss",
-   "date": "Thu, 24 Dec 2026 00:47:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T00:52:28.983125+00:00"
-  },
-  {
-   "id": "71734d41c4f3",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Manufacturing prowess gives global competitive edge to Daewoong's botulinum toxin",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261224/manufacturing-prowess-gives-global-competitive-edge-to-daewoongs-botulinum-toxin?utm_source=rss",
-   "date": "Thu, 24 Dec 2026 00:47:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T00:52:28.983222+00:00"
-  },
-  {
-   "id": "d9e18216f522",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
-   "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
-   "date": "Wed, 23 Dec 2026 22:35:18 +0100",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-24T00:52:50.683138+00:00"
-  },
-  {
-   "id": "b2892e1a1bae",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "Paula Blasi, la nueva estrella del Movistar: \"Antes corría para mí, ahora valoro la importancia de ser un referente para las niñas\"",
-   "link": "https://www.elmundo.es/deportes/ciclismo/2026/12/23/6b2bda37e85ece9d198b457e.html",
-   "date": "Wed, 23 Dec 2026 22:13:54 +0100",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-24T00:52:50.683383+00:00"
-  },
-  {
-   "id": "dd80871be8f2",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-   "date": "Wed, 23 Dec 2026 13:30:11 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T20:32:43.674695+00:00"
-  },
-  {
-   "id": "f1ee967b1611",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Darren Star, réalisateur et scénariste : « Avec “Emily in Paris”, je voulais imaginer une vie ici pour un personnage, mais aussi pour moi-même »",
-   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/darren-star-realisateur-et-scenariste-avec-emily-in-paris-je-voulais-imaginer-une-vie-ici-pour-un-personnage-mais-aussi-pour-moi-meme_6824905_4500055.html",
-   "date": "Wed, 23 Dec 2026 18:00:09 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T20:32:43.674852+00:00"
-  },
-  {
-   "id": "b7ccdd0f6286",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Israël, le ministre de la défense, Avigdor Lieberman, maintient le cap militaire de Benyamin Nétanyahou",
-   "link": "https://www.lemonde.fr/international/article/2026/12/23/en-israel-le-ministre-de-la-defense-avigdor-lieberman-maintient-le-cap-militaire-de-benyamin-netanyahou_6824892_3210.html",
-   "date": "Wed, 23 Dec 2026 17:00:10 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T20:32:43.675225+00:00"
-  },
-  {
-   "id": "22ff599e1504",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Israeli bus drivers threaten strike after Arab colleague attacked in Haifa",
-   "link": "https://www.dawn.com/news/2053279/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-in-haifa",
-   "date": "Wed, 23 Dec 2026 21:55:44 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-23T20:33:12.171064+00:00"
-  },
-  {
-   "id": "dce79e59566d",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "2027: The year of unfinished wars?",
-   "link": "https://www.dawn.com/news/2053293/2027-the-year-of-unfinished-wars",
-   "date": "Thu, 24 Dec 2026 01:06:31 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-23T20:33:12.173327+00:00"
-  },
-  {
-   "id": "089ea4d42694",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "شیخ حسینہ کی ہفتے کو بنگلہ دیش واپسی کا اعلان، بھارت سے زمینی راستے کے ذریعے ڈھاکا پہنچنے کا منصوبہ",
-   "link": "https://www.humnews.pk/news/1000979/",
-   "date": "Thu, 24 Dec 2026 00:01:21 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-23T20:33:13.908912+00:00"
-  },
-  {
-   "id": "960c69fe071f",
-   "site": "Somali Guardian",
-   "country": "Somalia",
-   "title": "UAE envoy presents credentials in Somaliland, sparking Somalia condemnation",
-   "link": "https://www.somaliguardian.com/news/somalia-news/uae-envoy-presents-credentials-somaliland-somalia-condemnation/",
-   "date": "Thu, 17 Dec 2026 19:56:44 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-23T20:33:30.609417+00:00"
-  },
-  {
-   "id": "a232a462d746",
-   "site": "Somali Guardian",
-   "country": "Somalia",
-   "title": "Comment on Somalia orders UAE ambassador to leave within 72 hours, recalls own envoy by UAE envoy presents credentials in Somaliland, sparking Somalia condemnation | Somali Guardian",
-   "link": "https://www.somaliguardian.com/news/somalia-news/somalia-orders-uae-ambassador-leave-72-hours-recalls-envoy/#comment-12153",
-   "date": "Thu, 17 Dec 2026 20:00:15 +0000",
-   "matched": [
-    "UAE",
-    "Emirati",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-23T20:33:30.950128+00:00"
-  },
-  {
-   "id": "8ac971abb54d",
-   "site": "CBS News",
-   "country": "USA",
-   "title": "UAE investors pull stake in Trump family crypto company",
-   "link": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
-   "date": "Wed, 23 Dec 2026 14:49:00 -0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-23T20:33:54.318539+00:00"
-  },
-  {
-   "id": "f2821924fef6",
-   "site": "The New Yorker",
-   "country": "USA",
-   "title": "The Fight to Pick a New United Nations Secretary-General",
-   "link": "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
-   "date": "Wed, 23 Dec 2026 18:33:42 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-23T20:34:36.634954+00:00"
-  },
-  {
-   "id": "fdf0f2a3e009",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong to tighten grip on claw machines with licences for devices and premises",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379116/hong-kong-tighten-grip-claw-machines-licences-devices-and-premises",
-   "date": "Wed, 23 Dec 2026 08:46:48 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T14:58:27.614293+00:00"
-  },
-  {
-   "id": "a6ca45d8a063",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Telangana man dies in Dubai, efforts on to bring body home",
-   "link": "https://www.siasat.com/telangana-man-dies-in-dubai-efforts-on-to-bring-body-home-3606846/",
-   "date": "Wed, 23 Dec 2026 13:39:39 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-23T14:58:28.922941+00:00"
-  },
-  {
-   "id": "08f92a037a8f",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Keralam businessperson offers Rs 2.52 cr after Sharjah accident",
-   "link": "https://www.siasat.com/sharjah-road-accident-uae-firm-offers-rs-2-52-cr-for-victims-families-3606725/",
-   "date": "Wed, 23 Dec 2026 11:29:57 +0000",
-   "matched": [
-    "UAE",
-    "Dubai"
-   ],
-   "found": "2026-12-23T14:58:28.924157+00:00"
-  },
-  {
-   "id": "d815f7dfd695",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Pour ses 7 ans, Win by inwi enrichit ses forfaits avec du roaming et dévoile son programme Win Deals",
-   "link": "https://www.lavieeco.com/comese/pour-ses-7-ans-win-by-inwi-enrichit-ses-forfaits-avec-du-roaming-et-devoile-son-programme-win-deals/",
-   "date": "Wed, 23 Dec 2026 14:48:54 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T14:58:47.532170+00:00"
-  },
-  {
-   "id": "fd3fc3614e37",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Agadir : Les urgences du nouveau ministre du Tourisme",
-   "link": "https://www.lavieeco.com/affaires/secteurs/agadir-les-urgences-du-nouveau-ministre-du-tourisme/",
-   "date": "Wed, 23 Dec 2026 12:00:41 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T14:58:47.532420+00:00"
-  },
-  {
-   "id": "d0c47decffa9",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Moroccan Dreams : 300 pages au cœur du Maroc contemporain",
-   "link": "https://www.lavieeco.com/influences/culture/moroccan-dreams-300-pages-au-coeur-du-maroc-contemporain/",
-   "date": "Wed, 23 Dec 2026 11:44:32 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T14:58:47.532522+00:00"
   }
  ]
 }
