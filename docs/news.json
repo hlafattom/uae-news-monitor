@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-29T19:15:02Z",
+ "updated": "2026-12-30T00:47:22Z",
  "articles": [
+  {
+   "id": "527fd0f2b27f",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Australia vs New Zealand LIVE: Cummins, Carey try to bat Aussies to safety with match, series in the balance on final day",
+   "link": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-live-steve-smith-leads-aussie-bats-in-desperate-day-five-of-the-boxing-day-test-20261230-p61p9m.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Wed, 30 Dec 2026 11:36:30 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-30T00:45:13.646777+00:00"
+  },
+  {
+   "id": "18dbcb01de8c",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+   "date": "Tue, 29 Dec 2026 21:38:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:45:18.393399+00:00"
+  },
+  {
+   "id": "84bb2566fdf3",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
+   "date": "Tue, 29 Dec 2026 16:00:13 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:45:18.393573+00:00"
+  },
+  {
+   "id": "00be10991ff6",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Greaves scheitert als erste Frau jemals im Achtelfinale - Ex-Weltmeister zerstört Darts-Märchen",
+   "link": "https://www.bild.de/sport/mehr-sport/darts-wm-ex-weltmeister-zerstoert-maerchen-von-greaves-6b341900a11b8fcd3184e23a",
+   "date": "Tue, 29 Dec 2026 22:53:23 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:45:20.277880+00:00"
+  },
+  {
+   "id": "1f3cfdcfce02",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
+   "date": "Wed, 30 Dec 2026 00:30:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:45:24.500967+00:00"
+  },
+  {
+   "id": "c559b507e00b",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Dubai summit: could football legends be destined for Hong Kong as new league is launched?",
+   "link": "https://www.scmp.com/sport/football/article/3379709/dubai-summit-could-football-legends-be-destined-hong-kong-new-league-launched",
+   "date": "Wed, 30 Dec 2026 00:00:31 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-30T00:45:24.501076+00:00"
+  },
+  {
+   "id": "c667b99cc7c5",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Barrages : au moins deux ans d’eau potable assurés en moyenne",
+   "link": "https://www.lavieeco.com/au-royaume/barrages-au-moins-deux-ans-deau-potable-assures-en-moyenne/",
+   "date": "Tue, 29 Dec 2026 21:55:41 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:45:41.838916+00:00"
+  },
+  {
+   "id": "07a9e2a30daa",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کیوبا پر امریکی حملہ، دنیا دو حصوں میں تقسیم، پاکستان کس کے ساتھ کھڑا ہے؟",
+   "link": "https://www.humnews.pk/news/1001216/",
+   "date": "Wed, 30 Dec 2026 00:16:09 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-30T00:45:44.928368+00:00"
+  },
+  {
+   "id": "8203528aab95",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Smitten Lindsey Vonn kisses boyfriend Matthieu Bailet as she supports him at ski event in Italy just weeks after cancer surgery",
+   "link": "https://www.dailymail.com/sport/othersports/article-16400373/lindsey-vonn-matthieu-bailet-bormio-kiss.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Wed, 30 Dec 2026 00:14:13 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:46:29.403641+00:00"
+  },
+  {
+   "id": "1095c1f512d8",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Beloved TV reporter dies of rare cancer aged just 69 after decades on air",
+   "link": "https://www.dailymail.com/media/article-16399915/nora-muchanic-6abc-action-news-reporter-dead-death-new-jersey-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Tue, 29 Dec 2026 19:24:43 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:46:29.404687+00:00"
+  },
+  {
+   "id": "c144adac835d",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Inside Beau Greaves' rise from 'timid' 11-year-old to the new Queen of Ally Pally: Pub landlord lifts lid on window cleaner's daughter's stunning transformation as she bows out of World Championship",
+   "link": "https://www.dailymail.com/sport/darts/article-16399181/Inside-Beau-Greaves-rise-timid-11-year-old-new-Queen-Ally-Pally-Pub-landlord-lifts-lid-window-cleaners-daughters-stunning-transformation-aims-history-making-100-000-prize-TONIGHT.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Tue, 29 Dec 2026 22:36:37 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-30T00:46:32.623600+00:00"
+  },
   {
    "id": "bcbec82bf87a",
    "site": "Le Monde",
@@ -3515,138 +3647,6 @@
     "UEA"
    ],
    "found": "2026-12-23T07:16:28.109245+00:00"
-  },
-  {
-   "id": "767195964d97",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "EDEN CONFIDENTIAL: Mike Tindall reveals he's a big softy on blood sports",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16389043/EDEN-CONFIDENTIAL-Mike-Tindall-reveals-hes-big-softy-blood-sports.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 23 Dec 2026 04:26:53 +0000",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-23T07:16:41.560746+00:00"
-  },
-  {
-   "id": "eca20ea70cac",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘A silent Gaza’: life for Cubans in US crosshairs becomes a desperate struggle",
-   "link": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
-   "date": "Wed, 23 Dec 2026 06:00:26 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T07:16:42.272286+00:00"
-  },
-  {
-   "id": "a5a65c739552",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Why New Zealand’s Adelaide win was a victory for Test cricket fundamentalism",
-   "link": "https://www.smh.com.au/sport/cricket/why-new-zealand-s-adelaide-win-was-a-victory-for-test-cricket-fundamentalism-20261223-p61o8k.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Wed, 23 Dec 2026 11:30:00 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-23T01:03:37.922640+00:00"
-  },
-  {
-   "id": "449a52cba003",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html",
-   "date": "Tue, 22 Dec 2026 21:35:59 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T01:03:40.798373+00:00"
-  },
-  {
-   "id": "e2cbb0b4a5c1",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
-   "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
-   "date": "Tue, 22 Dec 2026 22:51:59 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T01:03:40.798472+00:00"
-  },
-  {
-   "id": "44ec2d1d81dd",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
-   "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss",
-   "date": "Tue, 22 Dec 2026 22:19:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T01:03:44.877066+00:00"
-  },
-  {
-   "id": "714df615351c",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Endurance runner, pilot and SailGP star: the Black Foils daredevil coming to Hong Kong",
-   "link": "https://www.scmp.com/sport/hong-kong/article/3379018/endurance-runner-pilot-and-sailgp-star-black-foils-daredevil-coming-hong-kong",
-   "date": "Wed, 23 Dec 2026 00:00:11 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-23T01:03:48.623695+00:00"
-  },
-  {
-   "id": "cda9fa0ed2cb",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Revealed: Princess Eugenie's fresh start in Dubai away from Epstein scandal surrounding her father... and the £700,000 'buffer' supporting her move with husband Jack Brooksbank",
-   "link": "https://www.dailymail.com/news/royals/article-16386261/What-Dubai-mean-Eugenie-husband-Jack-Brooksbanks.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 23 Dec 2026 00:10:47 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-23T01:04:39.957809+00:00"
-  },
-  {
-   "id": "219fba3aa58a",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Fugitive billionaire's son suspected of murdering beautiful student in London laughs as he hints another man was involved... but could release of more Epstein Files offer fresh hope of solving 18-year mystery?",
-   "link": "https://www.dailymail.com/crime-desk/article-16385123/Fugitive-billionaires-son-suspected-murdering-beautiful-student-London-laughs-hints-man-involved-release.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Wed, 23 Dec 2026 00:01:52 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-23T01:04:39.957898+00:00"
-  },
-  {
-   "id": "a8053602c565",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Thieves who hung out in car parks, attached trackers to 'desirable' vehicles and then stole them from outside owners' homes in a £2.6million scheme are jailed",
-   "link": "https://www.dailymail.com/news/article-16389175/Thieves-hung-car-parks-attached-trackers-vehicles-stole-outside-homes-jailed.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Tue, 22 Dec 2026 21:33:43 +0000",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-23T01:04:39.958255+00:00"
-  },
-  {
-   "id": "010b79d7a462",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
-   "link": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
-   "date": "Tue, 22 Dec 2026 16:53:51 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-22T20:46:57.212729+00:00"
   }
  ]
 }
