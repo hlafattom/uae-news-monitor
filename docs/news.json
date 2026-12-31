@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T21:43:25Z",
+ "updated": "2026-12-31T02:01:08Z",
  "articles": [
+  {
+   "id": "a97707cca144",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "‘There was no exchange’: Black Caps respond to viral MCG clip",
+   "link": "https://www.smh.com.au/sport/cricket/there-was-no-exchange-black-caps-respond-to-viral-mcg-clip-20261231-p61pht.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Thu, 31 Dec 2026 12:50:42 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T01:58:37.785439+00:00"
+  },
+  {
+   "id": "d689a73f8792",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Servicemembers to get automatic credit score boosts through military savings plan",
+   "link": "https://www.koreatimes.co.kr/economy/20261231/servicemembers-to-get-automatic-credit-score-boosts-through-military-savings-plan?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 01:57:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T01:59:06.825451+00:00"
+  },
   {
    "id": "9d3501006269",
    "site": "Sydney Morning Herald",
@@ -3615,30 +3639,6 @@
     "EAU"
    ],
    "found": "2026-12-24T14:52:54.558938+00:00"
-  },
-  {
-   "id": "bfd6b616ba3a",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-   "date": "Thu, 24 Dec 2026 14:41:31 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:52:54.561104+00:00"
-  },
-  {
-   "id": "fa4845bbad8e",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "They were promised student loan forgiveness. Then nothing happened",
-   "link": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
-   "date": "Thu, 24 Dec 2026 13:00:25 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:52:54.561636+00:00"
   }
  ]
 }
