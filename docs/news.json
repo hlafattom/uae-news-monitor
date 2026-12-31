@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-31T17:19:22Z",
+ "updated": "2026-12-31T22:47:53Z",
  "articles": [
+  {
+   "id": "d202098d02f5",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Taipans coach ejected for all-time meltdown",
+   "link": "https://www.smh.com.au/sport/basketball/taipans-coach-ejected-for-all-time-meltdown-20270101-p61pln.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Fri, 01 Jan 2027 07:36:19 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T22:46:02.768821+00:00"
+  },
+  {
+   "id": "286d373aa664",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
+   "date": "Thu, 31 Dec 2026 06:30:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T22:46:07.012793+00:00"
+  },
+  {
+   "id": "4620a4f8c001",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+   "date": "Thu, 31 Dec 2026 18:50:22 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T22:46:07.012902+00:00"
+  },
+  {
+   "id": "2b2fac4eab4f",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
+   "link": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+   "date": "Thu, 31 Dec 2026 17:29:24 +0000",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T22:46:12.798623+00:00"
+  },
+  {
+   "id": "d39f34ad79b4",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "World welcomes 2027 with fireworks and hopes for peace",
+   "link": "https://www.koreatimes.co.kr/world/20270101/world-welcomes-2027-with-fireworks-and-hopes-for-peace?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 22:42:03 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T22:46:27.504494+00:00"
+  },
+  {
+   "id": "e48c0fe4208c",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "قائداعظم یونیورسٹی اسلام آباد تین ہفتوں کے لیے بند، ہاسٹل طلبہ کو فوری انخلا کا حکم",
+   "link": "https://www.humnews.pk/news/1001289/",
+   "date": "Thu, 31 Dec 2026 23:29:14 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T22:46:34.845553+00:00"
+  },
+  {
+   "id": "a344e4515ebd",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "تاریخی کامیابیاں، مایوس کن نتائج، بدلتے عزائم: 2026 پاکستان میں کھیلوں کے لیے کیسا رہا؟",
+   "link": "https://www.humnews.pk/news/1001279/",
+   "date": "Fri, 01 Jan 2027 00:14:38 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T22:46:34.847155+00:00"
+  },
+  {
+   "id": "2f8838d7cde6",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "It's 2027... in Dubai! Dazzling fireworks display lights up the Burj Khalifa skyscraper as the Middle East rings in the New Year",
+   "link": "https://www.dailymail.com/news/article-16403557/2027-world-countries-prepare-celebrate-New-Year.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 31 Dec 2026 22:38:33 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-31T22:46:59.979625+00:00"
+  },
+  {
+   "id": "3c366dfcb1ed",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Brad Pitt drops major claim in Miraval winery war after he and ex Angelina Jolie issued extraordinary joint statement",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16404569/brad-pitt-angelina-jolie-miraval.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 31 Dec 2026 21:30:47 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T22:46:59.979796+00:00"
+  },
+  {
+   "id": "0b1a22550d5d",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "It's 2027... in Dubai! Dazzling fireworks display lights up the Burj Khalifa skyscraper as the Middle East rings in the New Year",
+   "link": "https://www.dailymail.com/news/article-16403557/2027-world-countries-prepare-celebrate-New-Year.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 31 Dec 2026 22:38:33 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-31T22:47:03.034934+00:00"
+  },
+  {
+   "id": "0506281f6e20",
+   "site": "Kyiv Independent",
+   "country": "Ukraine",
+   "title": "Zelensky dismisses head of State Investigation Bureau",
+   "link": "https://kyivindependent.com/zelensky-dismisses-head-of-state-investigation-bureau/",
+   "date": "Thu, 31 Dec 2026 18:32:58 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T22:47:05.500615+00:00"
+  },
+  {
+   "id": "4ec67d6e7668",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "Zelensky Signs Decree Ending Sukhachov’s 5-Year Tenure as DBR Director",
+   "link": "https://www.kyivpost.com/post/94308",
+   "date": "Thu, 31 Dec 2026 22:49:39 +0200",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T22:47:06.126232+00:00"
+  },
   {
    "id": "57b1a74c5cf5",
    "site": "Sydney Morning Herald",
@@ -3486,155 +3630,6 @@
     "Abu Dabi"
    ],
    "found": "2026-12-25T20:12:15.072380+00:00"
-  },
-  {
-   "id": "5716c3066a69",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Lucy Beaumont issues powerful warning over abuse and predatory behaviour in the TV industry in Channel 4's alternative Christmas message - after star acted as whistleblower for David Walliams",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16394189/lucy-beaumont-warning-abuse-predatory-behaviour-tv-channel-4-christmas-david-walliams.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Fri, 25 Dec 2026 17:57:42 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:12:29.738063+00:00"
-  },
-  {
-   "id": "d7b432b6ae8c",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Why I believe Andrew's about to flee Britain: Explosive documents. Investigations by six police forces. And now a NEW murky problem, all revealed by his biographer ANDREW LOWNIE",
-   "link": "https://www.dailymail.com/news/royals/article-16394153/andrew-prince-windsor-flee-britain-epstein.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Fri, 25 Dec 2026 17:12:20 +0000",
-   "matched": [
-    "Emirati",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-25T20:12:29.738172+00:00"
-  },
-  {
-   "id": "9d89e6b7aa69",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
-   "date": "Fri, 25 Dec 2026 10:30:06 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:39:57.220591+00:00"
-  },
-  {
-   "id": "383d6bb8eda9",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Jake Paul: Influencer verliert Boxkampf in Dubai gegen Cédric Doumbé",
-   "link": "https://www.spiegel.de/sport/jake-paul-influencer-verliert-boxkampf-in-dubai-gegen-cedric-doumbe-a-c1190073-9360-4116-a66c-5615be1d253a#ref=rss",
-   "date": "Fri, 25 Dec 2026 11:39:00 +0100",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T14:40:01.623386+00:00"
-  },
-  {
-   "id": "09bd7ff0abb8",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "»Harry Potter«: So waren die ersten Folgen der neuen Serie",
-   "link": "https://www.spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa#ref=rss",
-   "date": "Fri, 25 Dec 2026 09:55:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:01.623537+00:00"
-  },
-  {
-   "id": "80066f8341a2",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "SCMP Best Bets: Knockin' Heels a knockout tip at Sha Tin",
-   "link": "https://www.scmp.com/sport/racing/article/3379362/scmp-best-bets-knockin-heels-knockout-tip-sha-tin",
-   "date": "Fri, 25 Dec 2026 12:23:05 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:05.565458+00:00"
-  },
-  {
-   "id": "26d5a0cff1c9",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong stresses charging piles are safe after EV emits smoke in Fanling",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3379352/hong-kong-stresses-charging-piles-are-safe-after-ev-emits-smoke-fanling",
-   "date": "Fri, 25 Dec 2026 10:05:55 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:05.565958+00:00"
-  },
-  {
-   "id": "bc745748a498",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Etihad extends flight cancellations to Riyadh, Dammam",
-   "link": "https://www.siasat.com/etihad-extends-flight-cancellations-to-riyadh-dammam-3607870/",
-   "date": "Fri, 25 Dec 2026 10:54:22 +0000",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-25T14:40:07.354010+00:00"
-  },
-  {
-   "id": "bf1bc1554901",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Dubai deports key Mahadev betting accused Anil Agrawal to India",
-   "link": "https://www.siasat.com/dubai-deports-key-mahadev-betting-accused-anil-agrawal-to-india-3607809/",
-   "date": "Fri, 25 Dec 2026 09:45:00 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates",
-    "Dubai",
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:07.354371+00:00"
-  },
-  {
-   "id": "0d67f0975f67",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Entreprises publiques : La gouvernance à l’épreuve des territoires",
-   "link": "https://www.lavieeco.com/affaires/entreprises-publiques-la-gouvernance-a-lepreuve-des-territoires/",
-   "date": "Fri, 25 Dec 2026 09:21:49 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:45.119754+00:00"
-  },
-  {
-   "id": "ece1f27724a9",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
-   "link": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals",
-   "date": "Fri, 25 Dec 2026 18:45:29 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:47.679949+00:00"
-  },
-  {
-   "id": "4982856088a9",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-   "link": "https://www.dawn.com/news/2053712/pink-for-girls-and-blue-for-boys-punjab-cm-maryam-says-students-to-get-apple-laptops",
-   "date": "Fri, 25 Dec 2026 16:28:21 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:40:47.681458+00:00"
   }
  ]
 }
