@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-31T09:15:50Z",
+ "updated": "2026-12-31T17:19:22Z",
  "articles": [
+  {
+   "id": "57b1a74c5cf5",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "The cheapest flight I could find led me to an impossibly beautiful part of China",
+   "link": "https://www.smh.com.au/traveller/inspiration/the-cheapest-flight-i-could-find-led-me-to-an-impossibly-beautiful-part-of-china-20270101-p61ooz.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Fri, 01 Jan 2027 00:00:00 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:52.609706+00:00"
+  },
+  {
+   "id": "b804f48c0e69",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
+   "date": "Thu, 31 Dec 2026 15:58:43 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:56.705465+00:00"
+  },
+  {
+   "id": "04f1a44a8902",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/31/le-rouleau-compresseur-chinois-poursuit-sa-folle-destruction-des-capacites-industrielles-europeennes_6826972_3232.html",
+   "date": "Thu, 31 Dec 2026 12:00:08 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:56.705510+00:00"
+  },
+  {
+   "id": "fee077af6ad1",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
+   "date": "Thu, 31 Dec 2026 16:00:00 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:56.705688+00:00"
+  },
+  {
+   "id": "dc0644088549",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Mutter rettete ihr das Leben - Schauspielerin kriegt Stromschlag unter der Dusche",
+   "link": "https://www.bild.de/news/ausland/mutter-rettete-ihr-das-leben-schauspielerin-kriegt-stromschlag-unter-der-dusche-6b3672efa11b8fcd3185066f",
+   "date": "Thu, 31 Dec 2026 17:15:29 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:58.706004+00:00"
+  },
+  {
+   "id": "94772e16a040",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Nach WM-Aus - Darts-Star bekommt herzerweichende Nachricht",
+   "link": "https://www.bild.de/sport/mehr-sport/nach-wm-aus-darts-star-bekommt-herzerweichende-nachricht-6b34e53dc30273e51803e380",
+   "date": "Thu, 31 Dec 2026 16:00:57 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:16:58.706330+00:00"
+  },
+  {
+   "id": "e37f418173ef",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
+   "date": "Thu, 31 Dec 2026 16:08:36 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:05.832964+00:00"
+  },
+  {
+   "id": "403e74a0f544",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Ex-lawmaker Lo Wai-kwok takes the reins of Hong Kong’s new building maintenance body",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3379978/ex-lawmaker-lo-wai-kwok-takes-reins-hong-kongs-new-building-maintenance-body",
+   "date": "Thu, 31 Dec 2026 13:02:55 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:05.833300+00:00"
+  },
+  {
+   "id": "d8aa95bea62d",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+   "link": "https://www.koreatimes.co.kr/world/20270101/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 17:12:03 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-31T17:17:26.227887+00:00"
+  },
+  {
+   "id": "08d443539ee1",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Aradei Capital : Emission obligataire garantie par placement privé de 650 MDH",
+   "link": "https://www.lavieeco.com/argent/aradei-capital-emission-obligataire-garantie-par-placement-prive-de-650-mdh/",
+   "date": "Thu, 31 Dec 2026 16:34:09 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:30.203895+00:00"
+  },
+  {
+   "id": "35b780d5ecd3",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Santé : 176,3 MDH pour la mise à niveau du Centre hospitalier d’Essaouira",
+   "link": "https://www.lavieeco.com/au-royaume/sante-1763-mdh-pour-la-mise-a-niveau-du-centre-hospitalier-dessaouira/",
+   "date": "Thu, 31 Dec 2026 11:38:22 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:30.204129+00:00"
+  },
+  {
+   "id": "42466c0f4ff2",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "World ushers in 2027 as celebrations offer brief pause from global crises",
+   "link": "https://www.dawn.com/news/2055000/world-ushers-in-2027-as-celebrations-offer-brief-pause-from-global-crises",
+   "date": "Thu, 31 Dec 2026 19:52:59 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-31T17:17:32.658193+00:00"
+  },
+  {
+   "id": "bb34c4fc9a2c",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Pakistan to feature in eight-team men’s cricket Olympic qualifier in February 2028",
+   "link": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+   "date": "Thu, 31 Dec 2026 20:29:20 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T17:17:32.659118+00:00"
+  },
+  {
+   "id": "69784701d2bb",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "P5+10 = 0",
+   "link": "https://www.dawn.com/news/2054905/p510-0",
+   "date": "Thu, 31 Dec 2026 16:09:03 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:32.662105+00:00"
+  },
+  {
+   "id": "7fbcbc38873e",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "2026 in review: Top 10 stories that Dawn readers locked in on",
+   "link": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
+   "date": "Thu, 31 Dec 2026 20:25:56 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates",
+    "EAU"
+   ],
+   "found": "2026-12-31T17:17:32.664837+00:00"
+  },
+  {
+   "id": "4485704054c5",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "دنیا کے کئی ممالک میں سالِ نو کا آغاز، آکلینڈ کا اسکائی ٹاور شاندار آتش بازی سے جگمگا اٹھا",
+   "link": "https://www.humnews.pk/news/1001274/",
+   "date": "Thu, 31 Dec 2026 22:08:39 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T17:17:34.218465+00:00"
+  },
+  {
+   "id": "711cf95ef162",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ترکیہ نے روسی دفاعی نظام ملک سے باہر منتقل کردیا، امریکا سے ایف 35 طیارے فراہم کرنے کا مطالبہ",
+   "link": "https://www.humnews.pk/news/1001278/",
+   "date": "Thu, 31 Dec 2026 20:14:15 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T17:17:34.219176+00:00"
+  },
+  {
+   "id": "524ad5c1e29c",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا کے ممکنہ نئے حملوں کا جواب دینے کے لیے تیار ہیں، ایران",
+   "link": "https://www.humnews.pk/news/1001273/",
+   "date": "Thu, 31 Dec 2026 20:53:55 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T17:17:34.219350+00:00"
+  },
+  {
+   "id": "18c94c808731",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "کین ولیمسن کے لیے 'سر' کا خطاب: 'ای میل کو پہلے اسپیم سمجھ کر نظر انداز کر دیا تھا'",
+   "link": "https://www.humnews.pk/news/1001277/",
+   "date": "Thu, 31 Dec 2026 18:39:57 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T17:17:34.219489+00:00"
+  },
+  {
+   "id": "73ad829e4fa7",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "2026 میں معاشی استحکام کے دعووں کی حقیقت: کیا ہم اگلے برس ترقی کی راہ پر چل سکیں گے؟",
+   "link": "https://www.humnews.pk/news/1001241/",
+   "date": "Thu, 31 Dec 2026 17:15:53 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T17:17:34.221238+00:00"
+  },
+  {
+   "id": "9e7ce8e65cf6",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "گرینڈ حیات ٹاور کیس، نیب نے سی ڈی اے کے 4 سابق افسران اور نجی کمپنی کے خلاف ریفرنس دائر کردیا",
+   "link": "https://www.humnews.pk/news/1001272/",
+   "date": "Thu, 31 Dec 2026 15:11:36 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T17:17:34.221633+00:00"
+  },
+  {
+   "id": "e3d340e50e40",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Katherine Schwarzenegger's family Christmas snaps stoke major controversy as Joseph Baena is absent again... after she snubbed love child from her wedding",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16404155/Katherine-Schwarzenegger-family-Christmas-Joseph-Baena.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 31 Dec 2026 16:33:04 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2026-12-31T17:18:08.805246+00:00"
+  },
+  {
+   "id": "7f2514ca323e",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The ten most beautiful women in Hollywood are revealed according to the 'Golden Ratio' - and Zendaya and Anne Hathaway top the list",
+   "link": "https://www.dailymail.com/lifestyle/article-16401775/The-ten-beautiful-women-Hollywood-revealed-according-Golden-Ratio-Zendaya-Anne-Hathaway-list.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Thu, 31 Dec 2026 15:40:42 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:08.805449+00:00"
+  },
+  {
+   "id": "ac31fb6f5fe0",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Get ready for Jabuary! My guide to the tweakments that are REALLY worth it... and the fads you need to avoid: ALICE HART-DAVIS",
+   "link": "https://www.dailymail.com/lifestyle/beauty/article-16403797/Jabuary-tweakments-fads-ALICE-HART-DAVIS.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 31 Dec 2026 17:03:30 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:12.093841+00:00"
+  },
+  {
+   "id": "0ca4b6d976cf",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Timothee Chalamet's Dune: Part Three finally opens in China after Beijing premiere was canceled over Dalai Lama costume row",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16404159/timothee-chalamet-dune-3-opens-china-premiere-canceled-dalai-lama-costume.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 31 Dec 2026 16:46:37 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:12.093956+00:00"
+  },
+  {
+   "id": "6026096ab351",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The ten most beautiful women in Hollywood are revealed according to the 'Golden Ratio' - and Zendaya and Anne Hathaway top the list",
+   "link": "https://www.dailymail.com/lifestyle/article-16401775/The-ten-beautiful-women-Hollywood-revealed-according-Golden-Ratio-Zendaya-Anne-Hathaway-list.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 31 Dec 2026 15:40:42 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:12.094295+00:00"
+  },
+  {
+   "id": "74aa5d77c12e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+   "date": "Thu, 31 Dec 2026 11:00:48 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:12.522785+00:00"
+  },
+  {
+   "id": "f81d2191caa7",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "China, Japan and South Korea welcome in 2027 as world celebrates New Year’s Eve – latest updates",
+   "link": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+   "date": "Thu, 31 Dec 2026 17:09:18 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T17:18:12.522835+00:00"
+  },
+  {
+   "id": "9899eb3f8a52",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "How much worse can it get for Trump in 2027? | Politics Weekly America",
+   "link": "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
+   "date": "Thu, 31 Dec 2026 12:00:50 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T17:18:12.524880+00:00"
+  },
+  {
+   "id": "11cfdacdf171",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "First POW Swap of 2027 Expected on Jan. 7, Lubinets Says",
+   "link": "https://www.kyivpost.com/post/94302",
+   "date": "Thu, 31 Dec 2026 18:50:11 +0200",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-31T17:18:15.564536+00:00"
+  },
+  {
+   "id": "2ef161e9e6b5",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "350 Ukrainian Defenders Return Home Ahead of New Year",
+   "link": "https://www.kyivpost.com/post/94291",
+   "date": "Thu, 31 Dec 2026 15:22:07 +0200",
+   "matched": [
+    "Abu Dhabi"
+   ],
+   "found": "2026-12-31T17:18:15.564690+00:00"
+  },
   {
    "id": "9068975ee49d",
    "site": "Sydney Morning Herald",
@@ -3261,383 +3635,6 @@
     "EAU"
    ],
    "found": "2026-12-25T14:40:47.681458+00:00"
-  },
-  {
-   "id": "720402ce699d",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "جناح کا 150واں یومِ پیدائش: پاکستان کے قیام کی جدوجہد کا تاریخی سفر",
-   "link": "https://www.humnews.pk/news/1001029/",
-   "date": "Fri, 25 Dec 2026 17:29:20 +0500",
-   "matched": [
-    "دوبی",
-    "دوب"
-   ],
-   "found": "2026-12-25T14:40:48.817456+00:00"
-  },
-  {
-   "id": "54f84943c936",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "نیوزی لینڈ کے خلاف ٹیسٹ سیریز برابر کرنے کا مشن، آسٹریلوی کپتان پیٹ کمنز کی ٹیم میں واپسی",
-   "link": "https://www.humnews.pk/news/1001024/",
-   "date": "Fri, 25 Dec 2026 12:46:33 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-25T14:40:48.819273+00:00"
-  },
-  {
-   "id": "d3c3442427db",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Children’s and teens roundup – the best new picture books and novels",
-   "link": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-   "date": "Fri, 25 Dec 2026 12:00:51 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T14:41:26.092361+00:00"
-  },
-  {
-   "id": "3d3234ba56c7",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
-   "date": "Fri, 25 Dec 2026 12:00:52 GMT",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-25T14:41:26.092899+00:00"
-  },
-  {
-   "id": "1a5afad4c256",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
-   "date": "Thu, 24 Dec 2026 17:22:23 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T07:00:05.854874+00:00"
-  },
-  {
-   "id": "d40b8f745e0d",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "YouTuber-turned-boxer Jake Paul loses again, this time to MMA fighter in 6th-round knockout",
-   "link": "https://www.scmp.com/sport/boxing/article/3379309/youtuber-turned-boxer-jake-paul-loses-again-time-mma-fighter-6th-round-knockout",
-   "date": "Fri, 25 Dec 2026 04:29:56 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T07:00:14.118297+00:00"
-  },
-  {
-   "id": "4c366e59688a",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Flydubai hero Machchhar in Mumbai, says ‘happy to be back home’",
-   "link": "https://www.siasat.com/flydubai-hero-machchhar-in-mumbai-says-happy-to-be-back-home-3607570/",
-   "date": "Fri, 25 Dec 2026 02:38:32 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T07:00:16.086645+00:00"
-  },
-  {
-   "id": "cb62c436a29c",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Kim Seol-hyun's breakout moment? Song Hye-kyo, Cha Seung-won praise her acting in 'Tantara'",
-   "link": "https://www.koreatimes.co.kr/entertainment/20261225/kim-seol-hyuns-breakout-moment-song-hye-kyo-cha-seung-won-praise-her-acting-in-tantara?utm_source=rss",
-   "date": "Fri, 25 Dec 2026 06:52:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T07:00:47.776207+00:00"
-  },
-  {
-   "id": "57758b50001f",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Bookings for $150-plus Christmas meals rise 15%, but budget dining grows faster",
-   "link": "https://www.koreatimes.co.kr/lifestyle/20261225/bookings-for-150-plus-christmas-meals-rise-15-but-budget-dining-grows-faster?utm_source=rss",
-   "date": "Fri, 25 Dec 2026 06:52:02 GMT",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-25T07:00:47.776875+00:00"
-  },
-  {
-   "id": "789f586ed554",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Shield investors from red tape, PM orders",
-   "link": "https://www.dawn.com/news/2053620/shield-investors-from-red-tape-pm-orders",
-   "date": "Fri, 25 Dec 2026 04:57:00 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T07:00:53.477920+00:00"
-  },
-  {
-   "id": "d46e124913da",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "The bailout equilibrium",
-   "link": "https://www.dawn.com/news/2053643/the-bailout-equilibrium",
-   "date": "Fri, 25 Dec 2026 08:54:19 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T07:00:53.482746+00:00"
-  },
-  {
-   "id": "39a839c62c15",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Affordable medical devices",
-   "link": "https://www.dawn.com/news/2053644/affordable-medical-devices",
-   "date": "Fri, 25 Dec 2026 04:56:04 +0500",
-   "matched": [
-    "UAE",
-    "ZEA"
-   ],
-   "found": "2026-12-25T07:00:53.483210+00:00"
-  },
-  {
-   "id": "3d9dc113e409",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-   "date": "Fri, 25 Dec 2026 06:37:03 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-25T07:01:00.219652+00:00"
-  },
-  {
-   "id": "2272259d3761",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-   "date": "Fri, 25 Dec 2026 05:55:39 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T07:01:00.219720+00:00"
-  },
-  {
-   "id": "7b9780a338a8",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "İki uçak çarpıştı: Havalimanında facianın ucundan dönüldü",
-   "link": "https://www.sozcu.com.tr/iki-ucak-carpisti-havalimaninda-facianin-ucundan-donuldu-p393544",
-   "date": "Fri, 25 Dec 2026 09:42:56 +0300",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-25T07:01:12.606922+00:00"
-  },
-  {
-   "id": "98b65aa9973e",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The gift that changed me: my mother made me a recipe book for my 21st – and gave me a new sense of self",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/the-gift-that-changed-me-my-mother-made-me-a-recipe-book-for-my-21st-and-gave-me-a-new-sense-of-self",
-   "date": "Fri, 25 Dec 2026 05:00:45 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T07:01:20.034838+00:00"
-  },
-  {
-   "id": "3e5c2ae698f4",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
-   "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
-   "date": "Thu, 24 Dec 2026 22:10:26 -0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-25T07:01:21.835737+00:00"
-  },
-  {
-   "id": "90781d6eca1c",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Seoul honors 5 hanok designs that make room for modern living",
-   "link": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261225/seoul-honors-5-hanok-designs-that-make-room-for-modern-living?utm_source=rss",
-   "date": "Fri, 25 Dec 2026 00:32:04 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-25T00:36:45.948473+00:00"
-  },
-  {
-   "id": "4312bd9221fd",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Musique : Mercedes, le rêve et le rétroviseur",
-   "link": "https://www.lavieeco.com/influences/culture/musique-mercedes-le-reve-et-le-retroviseur/",
-   "date": "Thu, 24 Dec 2026 21:57:26 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T00:36:50.022055+00:00"
-  },
-  {
-   "id": "7679b3d16803",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Jake Paul suffers brutal knockout loss in boxing comeback fight against MMA star Cedric Doumbe... as former rival Anthony Joshua watched on ringside in Dubai",
-   "link": "https://www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Fri, 25 Dec 2026 00:02:55 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T00:37:46.425253+00:00"
-  },
-  {
-   "id": "f811ae6b74b3",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Jake Paul suffers brutal knockout loss in boxing comeback fight against MMA star Cedric Doumbe... as former rival Anthony Joshua watched on ringside in Dubai",
-   "link": "https://www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Fri, 25 Dec 2026 00:02:55 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T00:37:47.697449+00:00"
-  },
-  {
-   "id": "b12e1e004c54",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-   "date": "Thu, 24 Dec 2026 23:25:20 GMT",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates",
-    "Dubai"
-   ],
-   "found": "2026-12-25T00:37:48.429167+00:00"
-  },
-  {
-   "id": "b35d759b9ea5",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Bureaucratic block: Public servants revealed as the worst stallers of NSW reforms",
-   "link": "https://www.smh.com.au/politics/nsw/bureaucratic-block-public-servants-revealed-as-the-worst-stallers-of-nsw-reforms-20261225-p61mht.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Fri, 25 Dec 2026 05:00:00 +1100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T20:28:03.068204+00:00"
-  },
-  {
-   "id": "e4d35ec090d0",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Alain Cabantous, historien : « Des impératifs religieux d’hier aux injonctions sociétales aujourd’hui, Noël n’a jamais été une fête apaisée »",
-   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/alain-cabantous-historien-des-imperatifs-religieux-d-hier-aux-injonctions-societales-aujourd-hui-noel-n-a-jamais-ete-une-fete-apaisee_6825121_6038514.html",
-   "date": "Thu, 24 Dec 2026 19:00:17 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T20:28:06.851192+00:00"
-  },
-  {
-   "id": "8f6eecb4daa8",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Fiona Erdmann zuliebe - Ihr muslimischer Mann trägt Weihnachts-Pulli",
-   "link": "https://www.bild.de/unterhaltung/stars-und-leute/fiona-erdmann-ihr-zuliebe-traegt-mann-mo-einen-weihnachts-pulli-6b2a3bb4fdf90f269f74b98d",
-   "date": "Thu, 24 Dec 2026 18:02:03 CET",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-24T20:28:09.189624+00:00"
-  },
-  {
-   "id": "d729a905b444",
-   "site": "Siasat",
-   "country": "India",
-   "title": "12 Indians win Rs 6.31 lakh each in Big Ticket Abu Dhabi draw",
-   "link": "https://www.siasat.com/12-indians-win-rs-6-31-lakh-each-in-big-ticket-abu-dhabi-draw-3607488/",
-   "date": "Thu, 24 Dec 2026 15:17:57 +0000",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-24T20:28:14.081437+00:00"
-  },
-  {
-   "id": "83b0c74ad7b1",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Family-run winery captures Yeongdong terroir in award-winning Korean wines",
-   "link": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261225/family-run-winery-captures-yeongdong-terroir-in-award-winning-korean-wines?utm_source=rss",
-   "date": "Thu, 24 Dec 2026 20:27:02 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-24T20:28:45.446286+00:00"
-  },
-  {
-   "id": "9be3ff0730bf",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Dakhla-Oued Eddahab : Plus de 2,61 MMDH d’investissements programmés par la SRM",
-   "link": "https://www.lavieeco.com/au-royaume/dakhla-oued-eddahab-plus-de-261-mmdh-dinvestissements-programmes-par-la-srm/",
-   "date": "Thu, 24 Dec 2026 15:59:59 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T20:28:48.963446+00:00"
-  },
-  {
-   "id": "196e7796ebf9",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Eau potable : la SRM Casablanca-Settat inaugure le réservoir d’Errahma et parachève la sécurisation de l’alimentation de Casablanca Ouest",
-   "link": "https://www.lavieeco.com/comese/eau-potable-la-srm-casablanca-settat-inaugure-le-reservoir-derrahma-et-paracheve-la-securisation-de-lalimentation-de-casablanca-ouest/",
-   "date": "Thu, 24 Dec 2026 15:56:58 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T20:28:48.963524+00:00"
-  },
-  {
-   "id": "faf6fdd09835",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Society: REWIRING THE ASSEMBLY LINE",
-   "link": "https://www.dawn.com/news/2052145/society-rewiring-the-assembly-line",
-   "date": "Sun, 20 Dec 2026 04:56:47 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-24T20:28:51.475058+00:00"
-  },
-  {
-   "id": "f9b6d1ffce4d",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "متنازع گفتگو پر شہزاد غیاث کی معافی، معاملہ کیا تھا اور سوشل میڈیا پر اتنا ردعمل کیوں آیا؟",
-   "link": "https://www.humnews.pk/news/1001018/",
-   "date": "Fri, 25 Dec 2026 00:37:10 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-24T20:28:52.385956+00:00"
   }
  ]
 }
