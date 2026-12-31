@@ -1,6 +1,211 @@
 {
- "updated": "2026-12-31T02:01:08Z",
+ "updated": "2026-12-31T09:15:50Z",
  "articles": [
+  {
+   "id": "9068975ee49d",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "'Low-five': New Zealand explain viral clip",
+   "link": "https://www.smh.com.au/national/low-five-new-zealand-explain-viral-clip-20261231-p61pkv.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Thu, 31 Dec 2026 19:51:30 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2026-12-31T09:13:40.484782+00:00"
+  },
+  {
+   "id": "efd4f31fc2ef",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+   "link": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
+   "date": "Thu, 31 Dec 2026 06:59:36 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:13:44.202304+00:00"
+  },
+  {
+   "id": "4334afeb0b03",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html",
+   "date": "Thu, 31 Dec 2026 06:09:24 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:13:44.202397+00:00"
+  },
+  {
+   "id": "1963b821b5d9",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Ke Dezemba, boss ! » : en décembre, l’Afrique du Sud change de visage",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/31/decembre-le-mois-du-carpe-diem-en-afrique-du-sud_6826784_3212.html",
+   "date": "Thu, 31 Dec 2026 05:30:04 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:13:44.202616+00:00"
+  },
+  {
+   "id": "1a0cbb0082c5",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Verbrennungen, Augenschäden? - US-Behörde prüft Probleme mit Beauty-Masken",
+   "link": "https://www.bild.de/leben-wissen/digital/led-gesichtsmasken-fda-prueft-moegliche-augen-und-hautschaeden-6b34cd8290300480bed20f5c",
+   "date": "Thu, 31 Dec 2026 08:08:00 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:13:45.647758+00:00"
+  },
+  {
+   "id": "637e1bc2eea6",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Lotte's new growth engines yield tangible results across AI, bio, energy",
+   "link": "https://www.koreatimes.co.kr/business/companies/20261231/lottes-new-growth-engines-yield-tangible-results-across-ai-bio-energy?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 09:07:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:12.428962+00:00"
+  },
+  {
+   "id": "0657d2b03456",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea, France turn 140 years of ties into cultural showcase",
+   "link": "https://www.koreatimes.co.kr/lifestyle/people-events/20261231/korea-france-turn-140-years-of-ties-into-cultural-showcase?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 09:07:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:12.429193+00:00"
+  },
+  {
+   "id": "13cbaf87a07d",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+   "link": "https://www.koreatimes.co.kr/world/20261231/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 09:07:03 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2026-12-31T09:14:12.430251+00:00"
+  },
+  {
+   "id": "deffb4014f97",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea names 88 wellness destinations for 2027, expanding its healing travel appeal",
+   "link": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261231/korea-names-88-wellness-destinations-for-2027-expanding-its-healing-travel-appeal?utm_source=rss",
+   "date": "Thu, 31 Dec 2026 09:07:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:12.430944+00:00"
+  },
+  {
+   "id": "5cbdc78f91b7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+   "link": "https://www.dawn.com/news/2054941/zaffar-abbas-retires-as-dawn-editor-today-bahzad-alam-takes-over",
+   "date": "Thu, 31 Dec 2026 07:49:34 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:18.403305+00:00"
+  },
+  {
+   "id": "dc0ba9fab847",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "AJK okays Rs60m for Muzaffarabad master plan review",
+   "link": "https://www.dawn.com/news/2054931/ajk-okays-rs60m-for-muzaffarabad-master-plan-review",
+   "date": "Thu, 31 Dec 2026 08:36:34 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:18.406569+00:00"
+  },
+  {
+   "id": "1291d684e826",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Giving without billionaires",
+   "link": "https://www.dawn.com/news/2054907/giving-without-billionaires",
+   "date": "Thu, 31 Dec 2026 08:49:58 +0500",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2026-12-31T09:14:18.409371+00:00"
+  },
+  {
+   "id": "b24d0fd12289",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پاسپورٹ، شناختی کارڈ اور ویزا ایک ہی ایپ پر، کم فیس میں گھر بیٹھے سہولت کیسے حاصل کریں؟",
+   "link": "https://www.humnews.pk/news/1001264/",
+   "date": "Thu, 31 Dec 2026 13:05:54 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T09:14:20.220246+00:00"
+  },
+  {
+   "id": "f32a2b74089e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "حوثیوں کی ریاض کے ’المجدول ٹاور‘ کو نشانہ بنانے کی دھمکی، سعودی عرب نے میزائل مار گرایا",
+   "link": "https://www.humnews.pk/news/1001261/",
+   "date": "Thu, 31 Dec 2026 10:02:01 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T09:14:20.220432+00:00"
+  },
+  {
+   "id": "fad8c9e4ff54",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "شیخ حسینہ کی واپسی کے لیے سرحد آمد، بنگلہ دیش کے بیان پر پاکستان نے کیا ردِعمل دیا؟",
+   "link": "https://www.humnews.pk/news/1001258/",
+   "date": "Thu, 31 Dec 2026 09:05:48 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2026-12-31T09:14:20.221213+00:00"
+  },
+  {
+   "id": "a4fc558a2eb0",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+   "date": "Thu, 31 Dec 2026 06:00:42 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:49.763128+00:00"
+  },
+  {
+   "id": "ea1d0b8f4d2f",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The best year: At 93, the current year is always the best year – I will wallow in pleasure while I can | Sheila Hancock",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/31/best-year-93-current-pleasure-beauty-sunsets-roses",
+   "date": "Thu, 31 Dec 2026 05:00:44 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2026-12-31T09:14:49.764631+00:00"
+  },
   {
    "id": "a97707cca144",
    "site": "Sydney Morning Herald",
@@ -3433,212 +3638,6 @@
     "دوب"
    ],
    "found": "2026-12-24T20:28:52.385956+00:00"
-  },
-  {
-   "id": "334a4d683f8c",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Abu Dhabi 'spy sheikh' ditches $500M stake in Trump crypto firm as its coin craters and Democrats circle",
-   "link": "https://www.dailymail.com/news/article-16380233/Abu-Dhabi-spy-sheikh-Trump-Democrats-circle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Thu, 24 Dec 2026 19:08:22 GMT",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-24T20:29:39.025005+00:00"
-  },
-  {
-   "id": "0f1392979956",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "I've taken the new Wegovy 'skinny' pill for a month. It finally broke my weight-loss plateau, writes LOUISE ATKINSON, but at what cost? Week by week, here's my honest account of EVERYTHING that happened...",
-   "link": "https://www.dailymail.com/lifestyle/fitness-wellbeing/article-16031903/Wegovy-skinny-pill-weight-loss-LOUISE-ATKINSON.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Thu, 24 Dec 2026 16:41:59 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T20:29:42.213120+00:00"
-  },
-  {
-   "id": "1139e711b27f",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html",
-   "date": "Thu, 24 Dec 2026 14:06:52 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:11.036024+00:00"
-  },
-  {
-   "id": "279be12b0bda",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "A la MDPH de Paris, porte d’accès aux droits liés au handicap : « On nous attribue beaucoup de maux sur lesquels nous n’avons pas la main »",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/24/a-la-mdph-de-paris-porte-d-acces-aux-droits-lies-au-handicap-on-nous-attribue-beaucoup-de-maux-sur-lesquels-nous-n-avons-pas-la-main_6825084_3224.html",
-   "date": "Thu, 24 Dec 2026 14:00:12 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:11.036093+00:00"
-  },
-  {
-   "id": "bb7faf222ed3",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Katharina von Schnurbein: »Ausmaß an Antisemitismus wie seit der Schoa nicht mehr«",
-   "link": "https://www.spiegel.de/panorama/katharina-von-schnurbein-ausmass-an-antisemitismus-wie-seit-der-schoa-nicht-mehr-a-b2a7b2f6-ea65-49ea-84f7-067e2902da23#ref=rss",
-   "date": "Thu, 24 Dec 2026 09:56:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:15.683556+00:00"
-  },
-  {
-   "id": "59bb3ff842ac",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Hong Kong customs seizes HK$2.3 million of illegal weight-loss jabs, arrests 7",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379241/hong-kong-customs-seizes-hk23-million-illegal-weight-loss-jabs-arrests-7",
-   "date": "Thu, 24 Dec 2026 07:42:42 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:20.317411+00:00"
-  },
-  {
-   "id": "60aad0563d11",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
-   "date": "Thu, 24 Dec 2026 07:32:15 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:20.317479+00:00"
-  },
-  {
-   "id": "ef74470d03f9",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Welcome home, real hero: Israel hails Indian pilot Smit Machchhar",
-   "link": "https://www.siasat.com/welcome-home-real-hero-israel-hails-indian-pilot-smit-machchhar-3607289/",
-   "date": "Thu, 24 Dec 2026 10:38:16 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-24T14:51:21.733802+00:00"
-  },
-  {
-   "id": "a0ee39b4297d",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Busan rolls out welcome center to draw winter tourists during Korea Grand Sale",
-   "link": "https://www.koreatimes.co.kr/lifestyle/people-events/20261224/busan-rolls-out-welcome-center-to-draw-winter-tourists-during-korea-grand-sale?utm_source=rss",
-   "date": "Thu, 24 Dec 2026 14:47:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:56.076741+00:00"
-  },
-  {
-   "id": "c8dde943e597",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Suzy shares how she became close friends with Song Hye-kyo, Jennie",
-   "link": "https://www.koreatimes.co.kr/entertainment/20261224/suzy-shares-how-she-became-close-friends-with-song-hye-kyo-jennie?utm_source=rss",
-   "date": "Thu, 24 Dec 2026 14:47:02 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-24T14:51:56.076976+00:00"
-  },
-  {
-   "id": "f322e2f36e4d",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Adil Rais : «L’enjeu est de rétablir un équilibre au niveau des pôles régionaux»",
-   "link": "https://www.lavieeco.com/affaires/investissements/adil-rais-lenjeu-est-de-retablir-un-equilibre-au-niveau-des-poles-regionaux/",
-   "date": "Thu, 24 Dec 2026 08:33:54 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:51:59.728132+00:00"
-  },
-  {
-   "id": "8493de144cd6",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ہمارا مؤقف کسی وزیر یا جماعت سے مختلف ہو تو حب الوطنی پر شک کیا جاتا ہے، بلاول بھٹو",
-   "link": "https://www.humnews.pk/news/1001004/",
-   "date": "Thu, 24 Dec 2026 18:42:30 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-24T14:52:03.999104+00:00"
-  },
-  {
-   "id": "2b8a9192fd90",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "پروڈکشن آرڈر کے باوجود عبدالغفور حیدری ایوان میں نہ پہنچ سکے، محسن نقوی نے حراست کی وجوہات بتا دیں",
-   "link": "https://www.humnews.pk/news/1000990/",
-   "date": "Thu, 24 Dec 2026 14:06:43 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-24T14:52:03.999404+00:00"
-  },
-  {
-   "id": "70ff57f59b53",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "اسلام آباد، پیٹرول پمپس پر ناپ تول میں ہیرا پھیری، 3 پمپس کے این او سیز منسوخ",
-   "link": "https://www.humnews.pk/news/1001006/",
-   "date": "Thu, 24 Dec 2026 19:45:19 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-24T14:52:03.999991+00:00"
-  },
-  {
-   "id": "5cc2f5fea5a6",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Russian crypto dealer 'linked to influential Moscow figures' falls to his death in Dubai, with his new bride found 'battered and strangled to death'",
-   "link": "https://www.dailymail.com/news/article-16392811/Russian-crypto-dealer-linked-influential-Moscow-figures-falls-death-Dubai-new-bride-battered-strangled-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Thu, 24 Dec 2026 14:37:11 GMT",
-   "matched": [
-    "UAE",
-    "Dubai"
-   ],
-   "found": "2026-12-24T14:52:51.866468+00:00"
-  },
-  {
-   "id": "9c07871f23aa",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Russian crypto dealer 'linked to influential Moscow figures' falls to his death in Dubai, with his new bride found 'battered and strangled to death'",
-   "link": "https://www.dailymail.com/news/article-16392811/Russian-crypto-dealer-linked-influential-Moscow-figures-falls-death-Dubai-new-bride-battered-strangled-death.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Thu, 24 Dec 2026 14:37:11 +0000",
-   "matched": [
-    "UAE",
-    "Dubai"
-   ],
-   "found": "2026-12-24T14:52:54.055339+00:00"
-  },
-  {
-   "id": "dac07d082143",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
-   "link": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
-   "date": "Thu, 24 Dec 2026 07:00:55 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-24T14:52:54.558938+00:00"
   }
  ]
 }
