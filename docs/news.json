@@ -1,6 +1,210 @@
 {
- "updated": "2027-01-01T03:34:18Z",
+ "updated": "2027-01-01T11:54:26Z",
  "articles": [
+  {
+   "id": "98d742c39697",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "NBL coach stood down after 'unacceptable' meltdown",
+   "link": "https://www.smh.com.au/sport/basketball/nbl-coach-stood-down-after-unacceptable-meltdown-20270101-p61pp0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Fri, 01 Jan 2027 20:52:37 +1100",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2027-01-01T11:52:15.675223+00:00"
+  },
+  {
+   "id": "b9bf2c869983",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Féminicides : un nombre qui reste stable en 2026, les associations réclament de nouveaux moyens",
+   "link": "https://www.lemonde.fr/societe/article/2027/01/01/feminicides-un-nombre-qui-stagne-en-2026-les-associations-reclament-de-nouveaux-moyens_6827290_3224.html",
+   "date": "Fri, 01 Jan 2027 10:00:05 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:52:21.834362+00:00"
+  },
+  {
+   "id": "ea39aad6e7b2",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Wehrbeauftragter warnt vor Attacken - Russland wird 2027 testen, wie weit es gehen kann",
+   "link": "https://www.bild.de/politik/inland/wehrbeauftragter-warnt-russland-wird-2027-testen-wie-weit-es-gehen-kann-6b3768005a25007e0a373848",
+   "date": "Fri, 01 Jan 2027 12:03:33 CET",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:52:23.389246+00:00"
+  },
+  {
+   "id": "f2207681862f",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Why your January skin reset calls for patience over new products",
+   "link": "https://www.scmp.com/lifestyle/fashion-beauty/article/3379753/why-your-january-skin-reset-calls-patience-over-new-products",
+   "date": "Fri, 01 Jan 2027 10:15:05 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:52:27.617255+00:00"
+  },
+  {
+   "id": "f8d4ac402c6b",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Al Jazeera journalist killed in drone attack in Sudan",
+   "link": "https://www.siasat.com/al-jazeera-journalist-killed-in-drone-attack-in-sudan-3611735/",
+   "date": "Fri, 01 Jan 2027 10:12:12 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T11:52:28.898725+00:00"
+  },
+  {
+   "id": "1c45d3c37c0e",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "link": "https://www.koreatimes.co.kr/world/20270101/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks?utm_source=rss",
+   "date": "Fri, 01 Jan 2027 11:52:03 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T11:52:43.502347+00:00"
+  },
+  {
+   "id": "90e46cfd706a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+   "date": "Fri, 01 Jan 2027 15:17:44 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2027-01-01T11:52:50.261378+00:00"
+  },
+  {
+   "id": "0ac40f8ba2b2",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پاکستان 'فوجی ریاست' نہیں، فوج کا کردار آئین میں متعین اور محدود ہے، ڈی جی آئی ایس پی آر",
+   "link": "https://www.humnews.pk/news/1001305/",
+   "date": "Fri, 01 Jan 2027 16:40:33 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T11:52:52.776520+00:00"
+  },
+  {
+   "id": "6b6f7bc13a5a",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "خطے میں امن کی کوششیں، ایران نے پاکستان، سعودی عرب سمیت 6 ممالک کے وزرائے خارجہ کا اجلاس بلا لیا",
+   "link": "https://www.humnews.pk/news/1001299/",
+   "date": "Fri, 01 Jan 2027 12:35:57 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T11:52:52.776827+00:00"
+  },
+  {
+   "id": "392ad852a6ce",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر فوری حملے کا کوئی منصوبہ نہیں ہے، صدر ٹرمپ",
+   "link": "https://www.humnews.pk/news/1001294/",
+   "date": "Fri, 01 Jan 2027 09:10:39 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T11:52:52.777102+00:00"
+  },
+  {
+   "id": "9bd3727421ab",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پیٹرولیم مصنوعات کی نئی قیمتوں کا اعلان ہو گیا",
+   "link": "https://www.humnews.pk/news/1001293/",
+   "date": "Fri, 01 Jan 2027 08:39:07 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T11:52:52.778306+00:00"
+  },
+  {
+   "id": "234e325eed81",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "3 ülke satın almak sıraya girdi: Aronya Türkiye'nin göz bebeği oldu",
+   "link": "https://www.sozcu.com.tr/yalova-dan-dunyaya-ihrac-ediliyor-fiyati-1000-tl-yi-buluyor-p395383",
+   "date": "Fri, 01 Jan 2027 12:44:42 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T11:53:17.158310+00:00"
+  },
+  {
+   "id": "84eb454099e6",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "How NOT to dress on the ski slopes: Stylists reveal the celebrities committing fatal fashion faux pas in the snow",
+   "link": "https://www.dailymail.com/lifestyle/article-16403929/How-NOT-dress-ski-slopes-Stylists-reveal-celebrities-committing-fatal-fashion-faux-pas-snow.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 01 Jan 2027 11:19:00 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:53:26.012094+00:00"
+  },
+  {
+   "id": "373e716566ca",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "date": "Fri, 01 Jan 2027 10:35:02 GMT",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2027-01-01T11:53:26.567958+00:00"
+  },
+  {
+   "id": "4def730cca36",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "The resolution I kept: I decided to eat more adventurously – and never looked back",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/the-resolution-i-kept-i-quit-being-a-vegetarian-and-never-looked-back",
+   "date": "Fri, 01 Jan 2027 10:23:37 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:53:26.568522+00:00"
+  },
+  {
+   "id": "be1b0fcab97e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Experience: I spent new year trapped overnight in a cable car",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+   "date": "Fri, 01 Jan 2027 05:00:12 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:53:26.568748+00:00"
+  },
+  {
+   "id": "c94684b877b4",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "Zelensky Dismisses State Bureau of Investigation Chief – What Comes Next?",
+   "link": "https://www.kyivpost.com/post/94319",
+   "date": "Fri, 01 Jan 2027 09:17:07 +0200",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T11:53:31.245213+00:00"
+  },
   {
    "id": "f714377ccd52",
    "site": "Siasat",
@@ -3425,211 +3629,6 @@
     "Dubai"
    ],
    "found": "2026-12-26T05:39:11.415597+00:00"
-  },
-  {
-   "id": "86d2ed68daa7",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "LHC says disqualification binding in plea bargain cases",
-   "link": "https://www.dawn.com/news/2053872/lhc-says-disqualification-binding-in-plea-bargain-cases",
-   "date": "Sat, 26 Dec 2026 07:31:27 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T05:39:11.415768+00:00"
-  },
-  {
-   "id": "0efd0dae112e",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Towards inclusive growth",
-   "link": "https://www.dawn.com/news/2053842/towards-inclusive-growth",
-   "date": "Sat, 26 Dec 2026 08:47:14 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T05:39:11.421459+00:00"
-  },
-  {
-   "id": "c506296888ff",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "کویت پر ڈرون حملے، عراقی مسلح گروہ 'کتائب حزب اللہ' نے ذمہ داری قبول کرلی",
-   "link": "https://www.humnews.pk/news/1001047/",
-   "date": "Sat, 26 Dec 2026 09:50:52 +0500",
-   "matched": [
-    "UAE"
-   ],
-   "found": "2026-12-26T05:39:12.279640+00:00"
-  },
-  {
-   "id": "d9a66e5772d0",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-   "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-   "date": "Sat, 26 Dec 2026 04:19:01 +0000",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-26T05:39:19.867658+00:00"
-  },
-  {
-   "id": "e11877be903e",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "How Daniel Kinahan's converted to Islam, has his own prayer mat and is confident he'll be back in Dubai VERY soon. As suspected mob boss is held in tough Irish jail, PAUL BRACCHI's astonishing revelations about his new life...",
-   "link": "https://www.dailymail.com/news/article-16391821/Daniel-Kinahan-converted-Islam-Dubai-suspected-mob-boss-Irish-jail-PAUL-BRACCHI.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sat, 26 Dec 2026 00:59:46 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-26T05:39:48.052824+00:00"
-  },
-  {
-   "id": "2407d3a7c6ba",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
-   "link": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
-   "date": "Sat, 26 Dec 2026 04:34:41 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-26T05:39:48.788437+00:00"
-  },
-  {
-   "id": "7c3245f7ba1b",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-   "date": "Sat, 26 Dec 2026 04:12:09 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T05:39:48.789070+00:00"
-  },
-  {
-   "id": "7f687164dee9",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
-   "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
-   "date": "Fri, 25 Dec 2026 20:45:02 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T23:59:54.666311+00:00"
-  },
-  {
-   "id": "64e6cd9464bf",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Russe mit Millionen-Schulden - Krypto-Krimi in Dubai! Frischvermählte tot",
-   "link": "https://www.bild.de/news/ausland/russischer-krypto-haendler-stuerzt-in-dubai-in-den-tod-ehefrau-ermordet-6b2e89be5a25007e0a36b3a0",
-   "date": "Fri, 25 Dec 2026 22:03:10 CET",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-25T23:59:56.105708+00:00"
-  },
-  {
-   "id": "0e46fc3691c8",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "»Harry Potter« bei HBO: So waren die ersten Folgen der neuen Serie",
-   "link": "https://www.spiegel.de/kultur/tv/harry-potter-bei-hbo-so-waren-die-ersten-folgen-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa#ref=rss",
-   "date": "Fri, 25 Dec 2026 09:55:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T23:59:58.118538+00:00"
-  },
-  {
-   "id": "e76bc031d9a1",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Why I believe Andrew's about to flee Britain: Explosive documents. Investigations by six police forces. And now a NEW murky problem, all revealed by his biographer ANDREW LOWNIE",
-   "link": "https://www.dailymail.com/news/royals/article-16394153/andrew-prince-windsor-flee-britain-epstein.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Fri, 25 Dec 2026 17:12:20 GMT",
-   "matched": [
-    "Emirati",
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-26T00:00:46.066251+00:00"
-  },
-  {
-   "id": "63848c0a02d2",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
-   "date": "Fri, 25 Dec 2026 18:21:28 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:03.931208+00:00"
-  },
-  {
-   "id": "915a4264b2e0",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html",
-   "date": "Fri, 25 Dec 2026 18:00:07 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:03.931255+00:00"
-  },
-  {
-   "id": "00d93e038542",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html",
-   "date": "Fri, 25 Dec 2026 16:00:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:03.931378+00:00"
-  },
-  {
-   "id": "c1597d9e4374",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance",
-   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html",
-   "date": "Fri, 25 Dec 2026 18:00:11 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:03.931412+00:00"
-  },
-  {
-   "id": "50e8d85e69ae",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-   "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-   "date": "Fri, 25 Dec 2026 18:20:17 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:03.931434+00:00"
-  },
-  {
-   "id": "38fbbef1b3e2",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "Eaux usées épurées : Un potentiel annuel de 300 millions de m³ d’ici 2034",
-   "link": "https://www.lavieeco.com/au-royaume/eaux-usees-epurees-un-potentiel-annuel-de-300-millions-de-m%c2%b3-dici-2034/",
-   "date": "Fri, 25 Dec 2026 17:02:28 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:51.632489+00:00"
   }
  ]
 }
