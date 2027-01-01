@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-31T22:47:53Z",
+ "updated": "2027-01-01T03:34:18Z",
  "articles": [
+  {
+   "id": "f714377ccd52",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Two Indian seafarers missing after tanker attack in Strait of Hormuz",
+   "link": "https://www.siasat.com/two-indian-seafarers-missing-after-tanker-attack-in-strait-of-hormuz-3611440/",
+   "date": "Fri, 01 Jan 2027 03:08:57 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T03:32:24.272918+00:00"
+  },
+  {
+   "id": "e880b6f85018",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "EXO split caps year of K-pop lineup exits",
+   "link": "https://www.koreatimes.co.kr/entertainment/k-pop/20270101/exo-split-caps-year-of-k-pop-lineup-exits?utm_source=rss",
+   "date": "Fri, 01 Jan 2027 03:27:02 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-01T03:32:38.327960+00:00"
+  },
+  {
+   "id": "db86eb7550a5",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Tech billionaires build bunkers, AI goes rogue: How real are AI fears?",
+   "link": "https://www.koreatimes.co.kr/business/tech-science/20270101/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fears?utm_source=rss",
+   "date": "Fri, 01 Jan 2027 03:27:02 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-01T03:32:38.328038+00:00"
+  },
+  {
+   "id": "ecb7d390a45a",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "6MFY27 revenue target missed by Rs486bn",
+   "link": "https://www.dawn.com/news/2055086/6mfy27-revenue-target-missed-by-rs486bn",
+   "date": "Fri, 01 Jan 2027 05:57:41 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2027-01-01T03:32:45.769362+00:00"
+  },
+  {
+   "id": "a58549bc4be3",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "YEARENDER: Mighty gains versus grim inertia",
+   "link": "https://www.dawn.com/news/2055144/yearender-mighty-gains-versus-grim-inertia",
+   "date": "Fri, 01 Jan 2027 07:38:40 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2027-01-01T03:32:45.773580+00:00"
+  },
+  {
+   "id": "bfc13e8c19ee",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Brad Pitt drops major claim in Miraval winery war after he and ex Angelina Jolie issued extraordinary joint statement",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16404569/brad-pitt-angelina-jolie-miraval.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Thu, 31 Dec 2026 21:30:47 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T03:33:25.038689+00:00"
+  },
+  {
+   "id": "8ca4bc8b27a1",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+   "link": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+   "date": "Fri, 01 Jan 2027 01:10:10 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T03:33:25.658148+00:00"
+  },
+  {
+   "id": "e889d02402cc",
+   "site": "Fox News",
+   "country": "USA",
+   "title": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
+   "link": "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video",
+   "date": "Thu, 31 Dec 2026 21:11:45 -0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T03:33:29.482185+00:00"
+  },
   {
    "id": "d202098d02f5",
    "site": "Sydney Morning Herald",
@@ -3534,102 +3630,6 @@
     "EAU"
    ],
    "found": "2026-12-25T20:11:51.632489+00:00"
-  },
-  {
-   "id": "9a58ff54838a",
-   "site": "La Vie Eco",
-   "country": "Morocco",
-   "title": "SRM Souss-Massa : 10,17 milliards de DH d’investissements à l’horizon 2031",
-   "link": "https://www.lavieeco.com/affaires/investissements/srm-souss-massa-1017-milliards-de-dh-dinvestissements-a-lhorizon-2031/",
-   "date": "Fri, 25 Dec 2026 14:40:33 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:51.632624+00:00"
-  },
-  {
-   "id": "0428c3a2ba89",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
-   "link": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
-   "date": "Sat, 26 Dec 2026 00:32:38 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:54.053448+00:00"
-  },
-  {
-   "id": "be41ed2e8be4",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
-   "link": "https://www.dawn.com/news/2053734/ecp-hands-disputed-village-to-rawalpindi-tells-islamabad-to-correct-its-maps",
-   "date": "Fri, 25 Dec 2026 20:53:42 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:11:54.053726+00:00"
-  },
-  {
-   "id": "b733f2a9b369",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "سزائے موت کے خوف کے باوجود شیخ حسینہ بنگلہ دیش واپس کیوں جا رہی ہیں؟",
-   "link": "https://www.humnews.pk/news/1001038/",
-   "date": "Fri, 25 Dec 2026 20:47:52 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-25T20:11:55.494605+00:00"
-  },
-  {
-   "id": "33db59d5ae01",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "قائداعظم کے یوم ولادت پر ڈھاکا میں ریلی، 1947 کی آزادی کو آئینی تسلیم کرنے کا مطالبہ",
-   "link": "https://www.humnews.pk/news/1001043/",
-   "date": "Fri, 25 Dec 2026 23:39:48 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-25T20:11:55.495159+00:00"
-  },
-  {
-   "id": "d577fd875f09",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-   "date": "Fri, 25 Dec 2026 19:45:43 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:12:01.999434+00:00"
-  },
-  {
-   "id": "08e0df6ba0d3",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-   "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-   "date": "Fri, 25 Dec 2026 18:23:08 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-25T20:12:01.999511+00:00"
-  },
-  {
-   "id": "7dee61def407",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "Las navidades de la Familia Real: entre Zarzuela y Abu Dabi",
-   "link": "https://www.elmundo.es/espana/2026/12/25/6b2eaf3ce9cf4a80368b456f.html",
-   "date": "Fri, 25 Dec 2026 19:05:04 +0100",
-   "matched": [
-    "Abu Dabi"
-   ],
-   "found": "2026-12-25T20:12:15.072380+00:00"
   }
  ]
 }
