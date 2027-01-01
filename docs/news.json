@@ -1,6 +1,138 @@
 {
- "updated": "2027-01-01T11:54:26Z",
+ "updated": "2027-01-01T19:30:57Z",
  "articles": [
+  {
+   "id": "b61b02363300",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+   "link": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+   "date": "Fri, 01 Jan 2027 14:00:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:29:07.295987+00:00"
+  },
+  {
+   "id": "8f89e3d777c3",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Iran to hold security talks with Pakistan, Saudi Arabia, others",
+   "link": "https://www.siasat.com/iran-to-hold-security-talks-with-pakistan-saudi-arabia-others-3611919/",
+   "date": "Fri, 01 Jan 2027 13:54:07 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T19:29:20.353098+00:00"
+  },
+  {
+   "id": "595898a5cf95",
+   "site": "Siasat",
+   "country": "India",
+   "title": "List of 13 titles releasing on Netflix in January first week 2027",
+   "link": "https://www.siasat.com/list-of-13-titles-releasing-on-netflix-in-january-first-week-2027-3611698/",
+   "date": "Fri, 01 Jan 2027 12:22:24 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-01T19:29:20.353616+00:00"
+  },
+  {
+   "id": "07f7f471f9d7",
+   "site": "La Vie Eco",
+   "country": "Morocco",
+   "title": "Rétrospective 2026. Heure légale, une heure rendue au soleil",
+   "link": "https://www.lavieeco.com/affaires/retrospective-2026-heure-legale-une-heure-rendue-au-soleil/",
+   "date": "Fri, 01 Jan 2027 13:06:34 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:29:36.396640+00:00"
+  },
+  {
+   "id": "183be3c87b97",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
+   "link": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+   "date": "Fri, 01 Jan 2027 17:40:00 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:29:38.230576+00:00"
+  },
+  {
+   "id": "efd1829ee16b",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Inflation rises to 10pc in December on costly food, energy",
+   "link": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+   "date": "Fri, 01 Jan 2027 18:49:04 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:29:38.231065+00:00"
+  },
+  {
+   "id": "7f105846733e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "پیٹرول کی قیمتوں کے یومیہ تعین پر اعتراض، وزیرِ اعظم نے کمیٹی تشکیل دے دی",
+   "link": "https://www.humnews.pk/news/1001315/",
+   "date": "Fri, 01 Jan 2027 19:19:35 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T19:29:39.062932+00:00"
+  },
+  {
+   "id": "2b8115c82a7b",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "شہباز شریف اور طارق رحمان کے نئے سال پر دوستی بھرے پیغامات",
+   "link": "https://www.humnews.pk/news/1001311/",
+   "date": "Fri, 01 Jan 2027 21:47:02 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-01T19:29:39.064843+00:00"
+  },
+  {
+   "id": "69df9a06fdec",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "How NOT to dress on the ski slopes: Stylists reveal the celebrities committing fatal fashion faux pas in the snow",
+   "link": "https://www.dailymail.com/lifestyle/article-16403929/How-NOT-dress-ski-slopes-Stylists-reveal-celebrities-committing-fatal-fashion-faux-pas-snow.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 01 Jan 2027 14:21:00 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:30:06.116786+00:00"
+  },
+  {
+   "id": "08fc30d67229",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+   "date": "Fri, 01 Jan 2027 14:00:22 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:30:09.560287+00:00"
+  },
+  {
+   "id": "804980915418",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+   "date": "Fri, 01 Jan 2027 14:00:22 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-01T19:30:09.560731+00:00"
+  },
   {
    "id": "98d742c39697",
    "site": "Sydney Morning Herald",
@@ -3497,138 +3629,6 @@
     "دوب"
    ],
    "found": "2026-12-26T11:57:37.940385+00:00"
-  },
-  {
-   "id": "a3a0fde216a6",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "چین کی لیب میں تیار کردہ ہیروں نے عالمی ہیرے کی صنعت کو ہلا کر رکھ دیا",
-   "link": "https://www.humnews.pk/news/1001050/",
-   "date": "Sat, 26 Dec 2026 10:48:15 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-26T11:57:37.940785+00:00"
-  },
-  {
-   "id": "9eef58172902",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "کرسمس پر اسرائیلی بمباری میں فلسطینیوں کی شہادت دنیا کے لیے سوالیہ نشان ہے، امیر جماعت اسلامی",
-   "link": "https://www.humnews.pk/news/1001060/",
-   "date": "Sat, 26 Dec 2026 14:03:47 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-26T11:57:37.941714+00:00"
-  },
-  {
-   "id": "762785605f30",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
-   "date": "Sat, 26 Dec 2026 08:01:16 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:58:09.060367+00:00"
-  },
-  {
-   "id": "a98f0b290c93",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-   "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-   "date": "Sat, 26 Dec 2026 11:00:22 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:58:09.061265+00:00"
-  },
-  {
-   "id": "a53d58067d2d",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
-   "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
-   "date": "Sat, 26 Dec 2026 11:00:20 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:58:09.061568+00:00"
-  },
-  {
-   "id": "922c36e69a41",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Year in wildlife – in pictures",
-   "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
-   "date": "Sat, 26 Dec 2026 08:00:16 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:58:09.061769+00:00"
-  },
-  {
-   "id": "b9159da4d2b5",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Photo gallery: Boxing Day Test cricket at the MCG",
-   "link": "https://www.smh.com.au/sport/cricket/photo-gallery-boxing-day-test-cricket-at-the-mcg-20261226-p61oto.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sat, 26 Dec 2026 14:31:48 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-26T05:38:31.239844+00:00"
-  },
-  {
-   "id": "5e57c3d9cd99",
-   "site": "Siasat",
-   "country": "India",
-   "title": "IIFA 2027: Telangana becomes official state partner",
-   "link": "https://www.siasat.com/iifa-2027-telangana-becomes-official-state-partner-3606320/",
-   "date": "Sat, 26 Dec 2026 04:30:00 +0000",
-   "matched": [
-    "Abu Dhabi"
-   ],
-   "found": "2026-12-26T05:38:50.421835+00:00"
-  },
-  {
-   "id": "5d4816268a13",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Pakistan closes Al Jazeera office after militant attack coverage",
-   "link": "https://www.siasat.com/pakistan-closes-al-jazeera-office-after-militant-attack-coverage-3608251/",
-   "date": "Sat, 26 Dec 2026 03:21:53 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T05:38:50.422066+00:00"
-  },
-  {
-   "id": "982f4f1f28e3",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Over three-quarters of PSDP projects hit by delays",
-   "link": "https://www.dawn.com/news/2053869/over-three-quarters-of-psdp-projects-hit-by-delays",
-   "date": "Sat, 26 Dec 2026 07:36:05 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T05:39:11.415072+00:00"
-  },
-  {
-   "id": "f48ec79795e8",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Real estate outshines other assets in 2026",
-   "link": "https://www.dawn.com/news/2053857/real-estate-outshines-other-assets-in-2026",
-   "date": "Sat, 26 Dec 2026 07:40:09 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-26T05:39:11.415597+00:00"
   }
  ]
 }
