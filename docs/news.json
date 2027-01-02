@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01T19:30:57Z",
+ "updated": "2027-01-02T00:56:47Z",
  "articles": [
+  {
+   "id": "a454516b95f8",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+   "link": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
+   "date": "Fri, 01 Jan 2027 21:35:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T00:53:59.583392+00:00"
+  },
+  {
+   "id": "d7c0b79ab2de",
+   "site": "South China Morning Post",
+   "country": "Hong Kong",
+   "title": "Woman who endured years of her family’s hurtful body shaming on how she now feels ‘proud’",
+   "link": "https://www.scmp.com/lifestyle/health-wellness/article/3379898/woman-who-endured-years-her-familys-hurtful-body-shaming-how-she-now-feels-proud",
+   "date": "Fri, 01 Jan 2027 23:15:07 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T00:54:07.197101+00:00"
+  },
+  {
+   "id": "656cb442b5ff",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "Korea seeks to turn K-culture boom into growth for regional tourism",
+   "link": "https://www.koreatimes.co.kr/lifestyle/travel-food/20270102/korea-seeks-to-turn-k-culture-boom-into-growth-for-regional-tourism?utm_source=rss",
+   "date": "Sat, 02 Jan 2027 00:47:03 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T00:54:43.101772+00:00"
+  },
+  {
+   "id": "260453eca91f",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The rumored reason Arnold Schwarzenegger's kids with Maria Shriver refuse to have a relationship with his love child Joseph Baena",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16405995/Arnold-Schwarzenegger-kids-Shriver-Joseph-Baena.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Fri, 01 Jan 2027 21:42:17 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-02T00:55:28.824342+00:00"
+  },
+  {
+   "id": "1862d8f28a44",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "The rumored reason Arnold Schwarzenegger's kids with Maria Shriver refuse to have a relationship with his love child Joseph Baena",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16405995/Arnold-Schwarzenegger-kids-Shriver-Joseph-Baena.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Fri, 01 Jan 2027 21:42:17 +0000",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-02T00:55:31.996501+00:00"
+  },
+  {
+   "id": "fed5ab096a8e",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+   "link": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+   "date": "Sat, 02 Jan 2027 00:10:33 GMT",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2027-01-02T00:55:32.818138+00:00"
+  },
   {
    "id": "b61b02363300",
    "site": "Le Monde",
@@ -3555,80 +3627,6 @@
     "دوب"
    ],
    "found": "2026-12-26T17:31:34.405446+00:00"
-  },
-  {
-   "id": "0918874de83f",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-   "date": "Sat, 26 Dec 2026 15:46:05 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T17:31:41.492161+00:00"
-  },
-  {
-   "id": "80b2fc72e47e",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
-   "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
-   "date": "Sat, 26 Dec 2026 12:50:01 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:57:10.449361+00:00"
-  },
-  {
-   "id": "56557167bbd6",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-   "date": "Sat, 26 Dec 2026 06:00:39 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:57:10.449475+00:00"
-  },
-  {
-   "id": "89ab3b1b3640",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Trois recettes pour recycler les restes de Noël",
-   "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/trois-recettes-pour-recycler-les-restes-de-noel_6825475_4497319.html",
-   "date": "Sat, 26 Dec 2026 08:00:06 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T11:57:10.449785+00:00"
-  },
-  {
-   "id": "0c302906829b",
-   "site": "Siasat",
-   "country": "India",
-   "title": "Stronger UAE-India ties reshape cross-border family investments",
-   "link": "https://www.siasat.com/stronger-uae-india-ties-reshape-cross-border-family-investments-3608385/",
-   "date": "Sat, 26 Dec 2026 10:17:21 +0000",
-   "matched": [
-    "United Arab Emirates",
-    "UAE",
-    "Emirates"
-   ],
-   "found": "2026-12-26T11:57:17.779923+00:00"
-  },
-  {
-   "id": "c9863d1267d4",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "ایران اور امریکا کے درمیان فی الحال کوئی سنجیدہ مذاکرات نہیں ہو رہے، عباس عراقچی",
-   "link": "https://www.humnews.pk/news/1001065/",
-   "date": "Sat, 26 Dec 2026 15:16:31 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-26T11:57:37.940385+00:00"
   }
  ]
 }
