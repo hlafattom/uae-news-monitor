@@ -1,6 +1,370 @@
 {
- "updated": "2027-01-02T00:56:47Z",
+ "updated": "2027-01-02T07:34:12Z",
  "articles": [
+  {
+   "id": "3812f50f73df",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "US attacks Iran live updates: Trump orders military strikes on Tehran; GBU-43 bomb used; Saeed Jalili killed; flights cancelled, delayed at Dubai airports; Iran threatens gulf oil ports",
+   "link": "https://www.smh.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 02 Jan 2027 17:54:49 +1100",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:31:47.175591+00:00"
+  },
+  {
+   "id": "bb32737a70d9",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "Prominent Perth DJ fighting for his life after alleged one-punch attack by ex-AFL player",
+   "link": "https://www.smh.com.au/national/western-australia/prominent-perth-dj-fighting-for-his-life-after-alleged-one-punch-attack-by-ex-afl-player-20270102-p61pr1.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 02 Jan 2027 15:40:07 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:31:47.175847+00:00"
+  },
+  {
+   "id": "191ca96b22c9",
+   "site": "Sydney Morning Herald",
+   "country": "Australia",
+   "title": "United Cup Highlights: Geoffrey Blancaneaux (FRA) v Arthur Fery (GBR)",
+   "link": "https://www.smh.com.au/sport/tennis/united-cup-highlights-geoffrey-blancaneaux-fra-v-arthur-fery-gbr-20270102-p61prb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+   "date": "Sat, 02 Jan 2027 14:29:36 +1100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:31:47.175970+00:00"
+  },
+  {
+   "id": "6d43f5baaeac",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+   "link": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+   "date": "Sat, 02 Jan 2027 06:00:11 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:31:51.621021+00:00"
+  },
+  {
+   "id": "f724e6988b6f",
+   "site": "Siasat",
+   "country": "India",
+   "title": "One injured as debris falls on office building in Abu Dhabi",
+   "link": "https://www.siasat.com/one-injured-as-debris-falls-on-office-building-in-abu-dhabi-3612122/",
+   "date": "Sat, 02 Jan 2027 07:05:05 +0000",
+   "matched": [
+    "UAE",
+    "Abu Dhabi"
+   ],
+   "found": "2027-01-02T07:31:58.902175+00:00"
+  },
+  {
+   "id": "579f59ca8efd",
+   "site": "Siasat",
+   "country": "India",
+   "title": "FWICE seeks probe into Rahat Fateh Ali Khan’s Dubai show funding",
+   "link": "https://www.siasat.com/fwice-seeks-probe-into-rahat-fateh-ali-khans-dubai-show-funding-3612092/",
+   "date": "Sat, 02 Jan 2027 06:06:24 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:31:58.902363+00:00"
+  },
+  {
+   "id": "4c6f7295f899",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Indian killed after debris falls on building in Dubai",
+   "link": "https://www.siasat.com/indian-killed-after-debris-falls-on-building-in-dubai-3612066/",
+   "date": "Sat, 02 Jan 2027 05:13:55 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:31:58.902558+00:00"
+  },
+  {
+   "id": "42a66bce5472",
+   "site": "Siasat",
+   "country": "India",
+   "title": "GHMC official on the run, aide denied bail in bribe case",
+   "link": "https://www.siasat.com/officer-still-missing-hyderabad-court-denies-aide-bail-in-bribe-case-3612064/",
+   "date": "Sat, 02 Jan 2027 05:12:18 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:31:58.902596+00:00"
+  },
+  {
+   "id": "c3095c77dfbc",
+   "site": "Siasat",
+   "country": "India",
+   "title": "India urges citizens in Iran, UAE, Israel, Qatar to remain vigilant",
+   "link": "https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/",
+   "date": "Sat, 02 Jan 2027 04:59:24 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Abu Dhabi"
+   ],
+   "found": "2027-01-02T07:31:58.902650+00:00"
+  },
+  {
+   "id": "d5015316080d",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Dubai airports face flight disruptions after UAE airspace closure",
+   "link": "https://www.siasat.com/dubai-airports-face-flight-disruptions-after-uae-airspace-closure-3612038/",
+   "date": "Sat, 02 Jan 2027 04:16:40 +0000",
+   "matched": [
+    "UAE",
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:31:58.902785+00:00"
+  },
+  {
+   "id": "d4ccfdcf7ecf",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Gulf countries issue emergency alerts as regional tensions soar",
+   "link": "https://www.siasat.com/uae-kuwait-respond-to-potential-missile-threats-amid-iran-strikes-3612004/",
+   "date": "Sat, 02 Jan 2027 02:21:24 +0000",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2027-01-02T07:31:58.903050+00:00"
+  },
+  {
+   "id": "0ca2e35d849c",
+   "site": "Siasat",
+   "country": "India",
+   "title": "US warns against travel to five Middle East nations",
+   "link": "https://www.siasat.com/us-warns-against-travel-to-five-middle-east-nations-3612001/",
+   "date": "Sat, 02 Jan 2027 02:09:37 +0000",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2027-01-02T07:31:58.903077+00:00"
+  },
+  {
+   "id": "4afa77cbddc4",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "US, Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+   "link": "https://www.koreatimes.co.kr/world/20270102/us-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew?utm_source=rss",
+   "date": "Sat, 02 Jan 2027 07:27:03 GMT",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:32:49.326432+00:00"
+  },
+  {
+   "id": "7b4baa820fba",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+   "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "date": "Sat, 02 Jan 2027 09:29:31 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2027-01-02T07:32:55.102316+00:00"
+  },
+  {
+   "id": "f0af791a1ca2",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+   "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+   "date": "Sat, 02 Jan 2027 11:45:25 +0500",
+   "matched": [
+    "ZEA"
+   ],
+   "found": "2027-01-02T07:32:55.102530+00:00"
+  },
+  {
+   "id": "3352252ade75",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+   "link": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
+   "date": "Sat, 02 Jan 2027 09:00:55 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2027-01-02T07:32:55.102871+00:00"
+  },
+  {
+   "id": "2f75d18042cf",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Paradox of writ",
+   "link": "https://www.dawn.com/news/2055379/paradox-of-writ",
+   "date": "Sat, 02 Jan 2027 10:00:01 +0500",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:32:55.106801+00:00"
+  },
+  {
+   "id": "058935c2a792",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا اور اسرائیل کے ایران پر تازہ حملے، سپریم لیڈر کو نشانہ بنانے کی اطلاعات، مشیر شہید",
+   "link": "https://www.humnews.pk/news/1001326/",
+   "date": "Sat, 02 Jan 2027 12:10:16 +0500",
+   "matched": [
+    "UAE",
+    "VAE",
+    "دوب"
+   ],
+   "found": "2027-01-02T07:32:55.774547+00:00"
+  },
+  {
+   "id": "dc712f136266",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران کی جوابی کارروائی،’آپریشن فتح مبین‘ کا آغاز، پڑوسی ممالک سے اسرائیل اور امریکا کی مدد نہ کرنے کی اپیل",
+   "link": "https://www.humnews.pk/news/1001329/",
+   "date": "Sat, 02 Jan 2027 11:22:35 +0500",
+   "matched": [
+    "Dubai",
+    "دبئی",
+    "دوب"
+   ],
+   "found": "2027-01-02T07:32:55.774914+00:00"
+  },
+  {
+   "id": "1d706af94adc",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکا کا ایران پر گرایا گیا ’مدر آف آل بمز‘ کتنا طاقتور ہے اور اسے پہلے کہاں استعمال کیا گیا؟",
+   "link": "https://www.humnews.pk/news/1001330/",
+   "date": "Sat, 02 Jan 2027 10:35:09 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T07:32:55.775378+00:00"
+  },
+  {
+   "id": "dd4cf5df7de0",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "مشرقِ وسطیٰ صورتحال، متعدد عالمی پروازیں منسوخ اور روٹس تبدیل",
+   "link": "https://www.humnews.pk/news/1001332/",
+   "date": "Sat, 02 Jan 2027 12:02:37 +0500",
+   "matched": [
+    "UAE",
+    "Emirates",
+    "ابوظبی",
+    "دبئی"
+   ],
+   "found": "2027-01-02T07:32:55.775626+00:00"
+  },
+  {
+   "id": "cb8bf1c13df7",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "مشرق وسطیٰ میں جنگ دوبارہ شروع ہونے کے بعد خام تیل کی قیمتوں میں بڑا اضافہ",
+   "link": "https://www.humnews.pk/news/1001334/",
+   "date": "Sat, 02 Jan 2027 12:31:38 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T07:32:55.775778+00:00"
+  },
+  {
+   "id": "9943c95c3ee8",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Irán asegura que destruyó la sede de Defensa israelí y atacó bases de EE.UU.",
+   "link": "https://www.lavanguardia.com/internacional/20270102/11720824/iran-asegura-destruyo-sede-defensa-israeli-ataco-bases-ee-uu.html",
+   "date": "02 Jan 2027 06:28:52 +0100",
+   "matched": [
+    "Emiratos Árabes Unido"
+   ],
+   "found": "2027-01-02T07:33:14.473156+00:00"
+  },
+  {
+   "id": "fa74f6bd3a62",
+   "site": "La Vanguardia",
+   "country": "Spain",
+   "title": "Lamine Yamal y el maleficio del Espanyol se dan cita en Cornellà",
+   "link": "https://www.lavanguardia.com/deportes/futbol/20270102/11720612/lamine-yamal-maleficio-espanyol-dan-cita-cornella.html",
+   "date": "02 Jan 2027 06:00:00 +0100",
+   "matched": [
+    "Dubái"
+   ],
+   "found": "2027-01-02T07:33:14.473390+00:00"
+  },
+  {
+   "id": "7700c050c9f1",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Son dakika... İran karşı saldırıya geçti",
+   "link": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571",
+   "date": "Sat, 02 Jan 2027 10:30:33 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2027-01-02T07:33:16.549327+00:00"
+  },
+  {
+   "id": "cbe3c9d127bf",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "İran'ın karşı saldırısı Körfez'i sallıyor: 10 ülkede patlamalar yaşanıyor",
+   "link": "https://www.sozcu.com.tr/iran-bos-durmadi-korfezde-her-yone-fuzeler-ateslediler-p395595",
+   "date": "Sat, 02 Jan 2027 09:46:56 +0300",
+   "matched": [
+    "Dubai",
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2027-01-02T07:33:16.549716+00:00"
+  },
+  {
+   "id": "217690d516b3",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "İran Devrim Muhafızları Ordusu: İsrail Savaş Bakanlığı imha edildi",
+   "link": "https://www.sozcu.com.tr/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-p395570",
+   "date": "Sat, 02 Jan 2027 07:43:27 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2027-01-02T07:33:16.550552+00:00"
+  },
+  {
+   "id": "c5630236abe8",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "10 alternative city breaks: readers’ favourite European getaways",
+   "link": "https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips",
+   "date": "Sat, 02 Jan 2027 07:00:43 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:33:25.607742+00:00"
+  },
+  {
+   "id": "e7b17b74d95f",
+   "site": "Kyiv Post",
+   "country": "Ukraine",
+   "title": "What Happened to Ukraine’s Space Industry After the Soviet Union?",
+   "link": "https://www.kyivpost.com/post/92568",
+   "date": "Sat, 02 Jan 2027 08:38:00 +0200",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T07:33:28.171091+00:00"
+  },
   {
    "id": "a454516b95f8",
    "site": "Le Monde",
@@ -3278,355 +3642,6 @@
     "EAU"
    ],
    "found": "2026-12-27T14:14:54.075013+00:00"
-  },
-  {
-   "id": "2e15a3cb491c",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Die Profis im Check - Wer für den HSV am meisten leistete",
-   "link": "https://www.bild.de/sport/fussball/hsv-die-profis-im-check-wer-am-meisten-leistete-6b30f11e74e1f287882e8fb9",
-   "date": "Sun, 27 Dec 2026 13:40:46 CET",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-27T14:14:55.614720+00:00"
-  },
-  {
-   "id": "3441ff2ca0e2",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "'میرے بچوں کو خوفزدہ کرنا کسی طور قابل قبول نہیں:' کوہلی اپنی فیملی سے بدسلوکی پر برہم",
-   "link": "https://www.humnews.pk/news/1001099/",
-   "date": "Sun, 27 Dec 2026 13:57:59 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T14:15:21.546840+00:00"
-  },
-  {
-   "id": "5fe66ab088e9",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "جنوبی سوڈان میں فوجی ہیلی کاپٹر گر کر تباہ، فوجی اہلکاروں سمیت سوار تمام 15 افراد ہلاک",
-   "link": "https://www.humnews.pk/news/1001101/",
-   "date": "Sun, 27 Dec 2026 13:06:52 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-27T14:15:21.547403+00:00"
-  },
-  {
-   "id": "5e72f1959e05",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "British tourists lose tens of thousands of pounds to Dubai 'scam' holiday scheme - as Hilton takes 'immediate action' after Daily Mail probe",
-   "link": "https://www.dailymail.com/news/article-16262789/British-tourists-Dubai-scam-holiday-scheme-Hilton.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 27 Dec 2026 13:56:25 +0000",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-27T14:16:08.243325+00:00"
-  },
-  {
-   "id": "029c8e74698f",
-   "site": "Fox News",
-   "country": "USA",
-   "title": "Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk",
-   "link": "https://www.foxnews.com/health/dementia-prevention-doesnt-require-100k-year-says-man-facing-triple-alzheimers-risk",
-   "date": "Sun, 27 Dec 2026 08:00:15 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T14:16:11.450461+00:00"
-  },
-  {
-   "id": "a2c270ce90bc",
-   "site": "Business Insider",
-   "country": "USA",
-   "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
-   "link": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11",
-   "date": "2026-12-27T10:27:01Z",
-   "matched": [
-    "Emirates"
-   ],
-   "found": "2026-12-27T14:16:12.676406+00:00"
-  },
-  {
-   "id": "73324b634107",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Murphy claims first wicket on home soil",
-   "link": "https://www.smh.com.au/national/murphy-claims-first-wicket-on-home-soil-20261227-p61ox8.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 27 Dec 2026 17:50:24 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T06:52:11.489808+00:00"
-  },
-  {
-   "id": "b5b5208bb3a2",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-   "link": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-   "date": "Sun, 27 Dec 2026 04:39:22 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T06:52:16.629235+00:00"
-  },
-  {
-   "id": "27e3da22a363",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "‘Pakistan facilitated US-Taliban talks over missing American’",
-   "link": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
-   "date": "Sun, 27 Dec 2026 07:36:53 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-27T06:52:46.170902+00:00"
-  },
-  {
-   "id": "4d68e6ebbae3",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Auto parts, vehicles imports surge in July-Nov",
-   "link": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
-   "date": "Sun, 27 Dec 2026 05:44:03 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T06:52:46.171648+00:00"
-  },
-  {
-   "id": "c6752cbf0cbb",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "TRIBUTE: THE BENAZIR I REMEMBER",
-   "link": "https://www.dawn.com/news/2053930/tribute-the-benazir-i-remember",
-   "date": "Sun, 27 Dec 2026 05:45:31 +0500",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-27T06:52:46.173743+00:00"
-  },
-  {
-   "id": "7c5a021d686d",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "قرضوں کی بروقت ادائیگی، آئی ایم ایف پروگرام میں پیش رفت سمیت 2026 کی بڑی معاشی کامیابیاں",
-   "link": "https://www.humnews.pk/news/1001019/",
-   "date": "Sun, 27 Dec 2026 09:00:02 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-27T06:52:46.883576+00:00"
-  },
-  {
-   "id": "fc73974f5844",
-   "site": "Rzeczpospolita",
-   "country": "Poland",
-   "title": "Te dwa nawyki odpowiadają za niemal połowę zachorowań na raka. Naukowcy pokazali badania",
-   "link": "https://www.rp.pl/profilaktyka/art45587741-te-dwa-nawyki-odpowiadaja-za-niemal-polowe-zachorowan-na-raka-naukowcy-pokazali-badania",
-   "date": "Sun, 27 Dec 2026 06:51:00 +0100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T06:52:55.316202+00:00"
-  },
-  {
-   "id": "968f8f3cdd72",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Dünya Spor Zirvesi, Dubai'de başlayacak",
-   "link": "https://www.sozcu.com.tr/dunya-spor-zirvesi-dubai-de-baslayacak-p393977",
-   "date": "Sun, 27 Dec 2026 09:09:27 +0300",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-27T06:53:22.517300+00:00"
-  },
-  {
-   "id": "95c5c1868d6f",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Couple with no DIY experience attempt to renovate rundown 40-bedroom French château they bought for €450,000 - and are living in the attic of an outbuilding while they 'figure it out along the way'",
-   "link": "https://www.dailymail.com/lifestyle/homes/article-16371283/couple-bought-abandoned-chateau-france-renovation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Sun, 27 Dec 2026 00:28:49 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T06:53:30.705140+00:00"
-  },
-  {
-   "id": "c3d064c5435d",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "'Mountain to climb' for Aus after rain-delayed day one",
-   "link": "https://www.smh.com.au/national/mountain-to-climb-for-aus-after-rain-delayed-day-one-20261227-p61ovn.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 27 Dec 2026 08:57:51 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T00:47:59.281212+00:00"
-  },
-  {
-   "id": "b5eab35d6fe0",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
-   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
-   "date": "Sun, 27 Dec 2026 00:45:21 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T00:48:03.319358+00:00"
-  },
-  {
-   "id": "4458d7e97978",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Iraq puts security forces on highest alert after militia threat",
-   "link": "https://www.koreatimes.co.kr/world/20261227/iraq-puts-security-forces-on-highest-alert-after-militia-threat?utm_source=rss",
-   "date": "Sun, 27 Dec 2026 00:47:03 GMT",
-   "matched": [
-    "Dubai"
-   ],
-   "found": "2026-12-27T00:48:29.189894+00:00"
-  },
-  {
-   "id": "27d5609df9a7",
-   "site": "Al Jazeera",
-   "country": "Qatar",
-   "title": "Halal butchery in France faces online Islamophobic attacks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "date": "Sat, 26 Dec 2026 21:44:53 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T00:48:43.404602+00:00"
-  },
-  {
-   "id": "65365f39a398",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "College quarterback suffers gruesome Bowl game injury and shocking wardrobe malfunction as his jersey is left covered in blood",
-   "link": "https://www.dailymail.com/sport/college-football/article-16395375/virginia-quarterback-beau-pribula-injury-bowl-game.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Sat, 26 Dec 2026 22:17:25 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T00:49:11.869512+00:00"
-  },
-  {
-   "id": "78a40dc439b2",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Couple with no DIY experience attempt to renovate rundown 40-bedroom French château they bought for €450,000 - and are living in the attic of an outbuilding while they 'figure it out along the way'",
-   "link": "https://www.dailymail.com/lifestyle/homes/article-16371283/couple-bought-abandoned-chateau-france-renovation.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 27 Dec 2026 00:28:49 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T00:49:14.250138+00:00"
-  },
-  {
-   "id": "ee4888904943",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
-   "link": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html",
-   "date": "Sat, 26 Dec 2026 19:00:01 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T21:05:37.542159+00:00"
-  },
-  {
-   "id": "82800d768569",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-   "date": "Sat, 26 Dec 2026 19:09:50 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T21:05:37.542215+00:00"
-  },
-  {
-   "id": "010332d4c4ce",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-   "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-   "date": "Sat, 26 Dec 2026 11:56:45 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T17:31:03.242588+00:00"
-  },
-  {
-   "id": "ed209992d742",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Rénovation de théâtres et de cinémas de niche, financement de festivals… Les nouveaux terrains de jeu du luxe",
-   "link": "https://www.lemonde.fr/m-styles/article/2026/12/26/renovation-de-theatres-et-de-cinemas-de-niche-financement-de-festivals-les-nouveaux-terrains-de-jeu-du-luxe_6825474_4497319.html",
-   "date": "Sat, 26 Dec 2026 07:00:02 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T17:31:03.242734+00:00"
-  },
-  {
-   "id": "a0a39ac48eed",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Costly electricity, flour reverse weekly inflation's declining trend",
-   "link": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-   "date": "Sat, 26 Dec 2026 21:44:09 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T17:31:33.547644+00:00"
-  },
-  {
-   "id": "4a4c98fee633",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group's threats",
-   "link": "https://www.dawn.com/news/2053946/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-groups-threats",
-   "date": "Sat, 26 Dec 2026 21:45:35 +0500",
-   "matched": [
-    "United Arab Emirates",
-    "Emirates"
-   ],
-   "found": "2026-12-26T17:31:33.549203+00:00"
-  },
-  {
-   "id": "1398edfe6404",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "The Mississippi and the Indus: What two rivers can teach us about cooperation",
-   "link": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
-   "date": "Sat, 26 Dec 2026 21:20:09 +0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-26T17:31:33.551856+00:00"
-  },
-  {
-   "id": "05d961fe805e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "اسٹریمنگ کے دور میں 'سی ڈیز' کی واپسی، کیا یہ جین زی کا نیا میوزک جنون ہے؟",
-   "link": "https://www.humnews.pk/news/1001075/",
-   "date": "Sat, 26 Dec 2026 19:02:07 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-26T17:31:34.405446+00:00"
   }
  ]
 }
