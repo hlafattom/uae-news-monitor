@@ -1,6 +1,356 @@
 {
- "updated": "2027-01-02T07:34:12Z",
+ "updated": "2027-01-02T14:52:13Z",
  "articles": [
+  {
+   "id": "9b341356af93",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
+   "link": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html",
+   "date": "Sat, 02 Jan 2027 14:00:10 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:49:38.110109+00:00"
+  },
+  {
+   "id": "073ac0ac6f9a",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+   "link": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
+   "date": "Sat, 02 Jan 2027 11:30:03 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:49:38.110374+00:00"
+  },
+  {
+   "id": "439724655cdb",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Heidel wartet seit Stunden - Bundesliga-Boss sitzt im Flieger in Dubai fest",
+   "link": "https://www.bild.de/sport/fussball/heidel-wartet-seit-stunden-im-flieger-bundesliga-boss-sitzt-im-flieger-in-dubai-fest-6b38ed45d034db398dbab5e2",
+   "date": "Sat, 02 Jan 2027 14:55:38 CET",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T14:49:39.738410+00:00"
+  },
+  {
+   "id": "c96b30ad1aab",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Als Tourist im Flieger gestartet - Und plötzlich beginnt der Krieg",
+   "link": "https://www.bild.de/news/ausland/als-tourist-im-flieger-gestartet-und-ploetzlich-beginnt-der-krieg-6b38f96da11b8fcd318529a4",
+   "date": "Sat, 02 Jan 2027 14:51:01 CET",
+   "matched": [
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2027-01-02T14:49:39.738443+00:00"
+  },
+  {
+   "id": "a63835ace1ca",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Not been happy with my life: Rebel Kid reveals depression, suicidal thoughts",
+   "link": "https://www.siasat.com/not-been-happy-with-my-life-rebel-kid-reveals-depression-suicidal-thoughts-3612241/",
+   "date": "Sat, 02 Jan 2027 11:47:19 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:49:45.509067+00:00"
+  },
+  {
+   "id": "17acf1fddf82",
+   "site": "Siasat",
+   "country": "India",
+   "title": "ACB nabs Warangal Commercial Tax Joint Commissioner over bribe",
+   "link": "https://www.siasat.com/acb-nabs-warangal-commercial-tax-joint-commissioner-over-bribe-3612205/",
+   "date": "Sat, 02 Jan 2027 09:58:59 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:49:45.509286+00:00"
+  },
+  {
+   "id": "559c38d9ee66",
+   "site": "The Korea Times",
+   "country": "Korea",
+   "title": "JCS chief inspects frontline readiness, vows firm response to provocations",
+   "link": "https://www.koreatimes.co.kr/southkorea/defense/20270102/jcs-chief-inspects-frontline-readiness-vows-firm-response-to-provocations?utm_source=rss",
+   "date": "Sat, 02 Jan 2027 14:47:02 GMT",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-02T14:50:38.599823+00:00"
+  },
+  {
+   "id": "987c572bf9b4",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+   "link": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+   "date": "Sat, 02 Jan 2027 16:35:15 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2027-01-02T14:50:45.854144+00:00"
+  },
+  {
+   "id": "f63040c0b4e7",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+   "link": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "date": "Sat, 02 Jan 2027 15:36:08 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2027-01-02T14:50:45.854302+00:00"
+  },
+  {
+   "id": "1fe1336c6659",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Embassy advises Pakistanis in Saudi Arabia to stay alert, avoid sharing unverified reports",
+   "link": "https://www.dawn.com/news/2055576/embassy-advises-pakistanis-in-saudi-arabia-to-stay-alert-avoid-sharing-unverified-reports",
+   "date": "Sat, 02 Jan 2027 19:05:51 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2027-01-02T14:50:45.854604+00:00"
+  },
+  {
+   "id": "1301eed42f9b",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Oil price seen surging towards $100 after US attacks on Iran",
+   "link": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+   "date": "Sat, 02 Jan 2027 18:00:25 +0500",
+   "matched": [
+    "UAE"
+   ],
+   "found": "2027-01-02T14:50:45.854753+00:00"
+  },
+  {
+   "id": "9a8b9097e51e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "نظروں سے اوجھل ایرانی سپریم لیڈر مجتبیٰ خامنہ ای کون ہیں، جنہیں امریکا اور اسرائیل نے نشانہ بنایا؟",
+   "link": "https://www.humnews.pk/news/1001338/",
+   "date": "Sat, 02 Jan 2027 14:11:06 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.310311+00:00"
+  },
+  {
+   "id": "854709610215",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر امریکی حملوں سے متعلق امریکی صحافی کی 2 روز پہلے دی گئی خبر درست نکلی",
+   "link": "https://www.humnews.pk/news/1001345/",
+   "date": "Sat, 02 Jan 2027 15:17:51 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.310919+00:00"
+  },
+  {
+   "id": "220fe0384ff7",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "سعودی عرب میں میزائلوں کا ملبہ گرنے سے 12 افراد جاں بحق، متعدد زخمی",
+   "link": "https://www.humnews.pk/news/1001351/",
+   "date": "Sat, 02 Jan 2027 18:35:32 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.311451+00:00"
+  },
+  {
+   "id": "3e69cad725f9",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر تازہ حملے، دنیا بھر میں تشویش کی لہر، عالمی برادری کا فوجی کارروائی روکنے کا مطالبہ",
+   "link": "https://www.humnews.pk/news/1001352/",
+   "date": "Sat, 02 Jan 2027 18:46:10 +0500",
+   "matched": [
+    "UAE",
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.312525+00:00"
+  },
+  {
+   "id": "f54d19476a2e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر حملہ قابل مذمت، فریقین مذاکرات سے مسائل حل کریں، پاکستان",
+   "link": "https://www.humnews.pk/news/1001350/",
+   "date": "Sat, 02 Jan 2027 16:11:21 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.312643+00:00"
+  },
+  {
+   "id": "c7dad69e49f9",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "مشرقِ وسطیٰ کی صورتِ حال: پی آئی اے نے کہاں کے لیے پروازیں معطل کر دیں؟",
+   "link": "https://www.humnews.pk/news/1001347/",
+   "date": "Sat, 02 Jan 2027 16:03:26 +0500",
+   "matched": [
+    "UAE",
+    "Emirates",
+    "دبئی"
+   ],
+   "found": "2027-01-02T14:50:48.313021+00:00"
+  },
+  {
+   "id": "806cde4a148e",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "امریکی اور اسرائیلی حملے، مجتبیٰ خامنہ ای کے میڈیا آؤٹ لیٹ نے سورۃ النصر کی آیات شائع کر دیں",
+   "link": "https://www.humnews.pk/news/1001344/",
+   "date": "Sat, 02 Jan 2027 16:10:08 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.313577+00:00"
+  },
+  {
+   "id": "02e70d07472a",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر امریکی اور اسرائیلی حملہ، یو اے ای میں مقیم پاکستانیوں کیلئے اہم ہدایات جاری",
+   "link": "https://www.humnews.pk/news/1001337/",
+   "date": "Sat, 02 Jan 2027 19:18:00 +0500",
+   "matched": [
+    "UAE",
+    "یو اے ای"
+   ],
+   "found": "2027-01-02T14:50:48.313675+00:00"
+  },
+  {
+   "id": "8d92b7cf3ab3",
+   "site": "Hum News",
+   "country": "Pakistan",
+   "title": "ایران پر حملوں کے بعد عراق میں بھی کربلا سمیت مختلف شہروں پر حملے، متعدد افراد شہید",
+   "link": "https://www.humnews.pk/news/1001342/",
+   "date": "Sat, 02 Jan 2027 15:06:42 +0500",
+   "matched": [
+    "دوب"
+   ],
+   "found": "2027-01-02T14:50:48.313862+00:00"
+  },
+  {
+   "id": "5de8e42f1913",
+   "site": "Rzeczpospolita",
+   "country": "Poland",
+   "title": "Przestrzeń powietrzna nad Izraelem zamknięta. Lotnisko w Tel Awiwie zamknięte",
+   "link": "https://www.rp.pl/konflikty-zbrojne/art45707581-przestrzen-powietrzna-nad-izraelem-zamknieta-lotnisko-w-tel-awiwie-zamkniete",
+   "date": "Sat, 02 Jan 2027 12:41:44 +0100",
+   "matched": [
+    "Zjednoczone Emiraty Arabskie"
+   ],
+   "found": "2027-01-02T14:50:56.470833+00:00"
+  },
+  {
+   "id": "ed5008ecc2f0",
+   "site": "El Mundo",
+   "country": "Spain",
+   "title": "En directo, Rayo - Atlético",
+   "link": "https://www.elmundo.es/deportes/futbol/laliga-ea-sports/rayo-atletico/2027/01/02/01_0101_20270102_184_175-directo.html",
+   "date": "Sat, 02 Jan 2027 13:48:49 +0100",
+   "matched": [
+    "BAE"
+   ],
+   "found": "2027-01-02T14:51:07.611881+00:00"
+  },
+  {
+   "id": "7cb039bef395",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Savaş başlayınca pazartesi itibarıyla uzaktan eğitime geçme kararı aldılar",
+   "link": "https://www.sozcu.com.tr/savas-baslayinca-pazartesi-itibariyla-uzaktan-egitime-gecme-karari-aldilar-p395706",
+   "date": "Sat, 02 Jan 2027 17:06:07 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri",
+    "BAE"
+   ],
+   "found": "2027-01-02T14:51:11.398086+00:00"
+  },
+  {
+   "id": "ca082f47c0e1",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Yolcu uçağında dehşet anları: Füzeler yanlarında patladı",
+   "link": "https://www.sozcu.com.tr/yolcu-ucaginda-dehset-anlari-fuzeler-yanlarindda-patladi-p395677",
+   "date": "Sat, 02 Jan 2027 15:32:11 +0300",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T14:51:11.398905+00:00"
+  },
+  {
+   "id": "a43ce7644421",
+   "site": "Sözcü",
+   "country": "Turkey",
+   "title": "Orta Doğu'da hava sahaları kapandı! 12 Türk uçağı bölgede yerde kaldı",
+   "link": "https://www.sozcu.com.tr/orta-dogu-da-hava-sahalari-kapandi-12-turk-ucagi-bolgede-yerde-kaldi-p395675",
+   "date": "Sat, 02 Jan 2027 15:30:32 +0300",
+   "matched": [
+    "Birleşik Arap Emirlikleri"
+   ],
+   "found": "2027-01-02T14:51:11.398936+00:00"
+  },
+  {
+   "id": "21f749015846",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Think you’re too old to meet someone new? Think again … we found love after 60",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/02/love-after-60-meet-someone-new-relationships-surprising-benefits",
+   "date": "Sat, 02 Jan 2027 12:33:33 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:51:21.079197+00:00"
+  },
+  {
+   "id": "347e5a71aabb",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "US-Israeli airstrikes provoke missile attacks by Iran on multiple targets",
+   "link": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump",
+   "date": "Sat, 02 Jan 2027 12:26:24 GMT",
+   "matched": [
+    "United Arab Emirates",
+    "Emirates"
+   ],
+   "found": "2027-01-02T14:51:21.079551+00:00"
+  },
+  {
+   "id": "3abd8fd9fcdf",
+   "site": "The New Yorker",
+   "country": "USA",
+   "title": "The Lonely Bureaucrat",
+   "link": "https://www.newyorker.com/culture/photo-booth/the-lonely-bureaucrat",
+   "date": "Sat, 02 Jan 2027 11:00:00 +0000",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T14:52:07.676942+00:00"
+  },
   {
    "id": "3812f50f73df",
    "site": "Sydney Morning Herald",
@@ -3306,342 +3656,6 @@
     "دوب"
    ],
    "found": "2026-12-28T10:26:23.678775+00:00"
-  },
-  {
-   "id": "62622544b68f",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "اسلام آباد، پنجاب میں دھند کا راج، کئی موٹرویز بند",
-   "link": "https://www.humnews.pk/news/1001126/",
-   "date": "Mon, 28 Dec 2026 09:10:56 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.679428+00:00"
-  },
-  {
-   "id": "54eafe96380e",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکا میں سکھ گوردوارے پر فائرنگ سے 6 افراد زخمی",
-   "link": "https://www.humnews.pk/news/1001135/",
-   "date": "Mon, 28 Dec 2026 11:34:46 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.679648+00:00"
-  },
-  {
-   "id": "c1701bd85da5",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بھارت اور کوریا کے بعد جاپان کے وزیر تعلیم کو بھی مستعفی ہونا پڑ گیا: وجہ کیا بنی؟",
-   "link": "https://www.humnews.pk/news/1001129/",
-   "date": "Mon, 28 Dec 2026 10:46:21 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.680045+00:00"
-  },
-  {
-   "id": "dcc19d200192",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "امریکا نے ایران کو براہِ راست مذاکرات کی پیشکش کی تھی، سینئر ایرانی عہدیدار کا دعویٰ",
-   "link": "https://www.humnews.pk/news/1001133/",
-   "date": "Mon, 28 Dec 2026 10:57:24 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.680228+00:00"
-  },
-  {
-   "id": "0db759baf966",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "شادی، محبت اور حیران کن انکشافات، 2026 میں کن سلیبریٹیز نے کی نئی زندگی کی شروعات؟",
-   "link": "https://www.humnews.pk/news/1000711/",
-   "date": "Mon, 28 Dec 2026 12:06:12 +0500",
-   "matched": [
-    "دبئی"
-   ],
-   "found": "2026-12-28T10:26:23.681071+00:00"
-  },
-  {
-   "id": "4669b67ae385",
-   "site": "Sözcü",
-   "country": "Turkey",
-   "title": "Otoyol kazısında ortaya çıkınca güzergahı değiştirdiler: 65 dakikalık yol artık 31 dakika",
-   "link": "https://www.sozcu.com.tr/otoyol-kazisinda-ortaya-cikinca-guzergahi-degistirdiler-65-dakikalik-yol-artik-31-dakika-p394329",
-   "date": "Mon, 28 Dec 2026 12:46:50 +0300",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-28T10:26:42.946873+00:00"
-  },
-  {
-   "id": "704f1133c670",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "The 10 most anticipated video games of 2027",
-   "link": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
-   "date": "Mon, 28 Dec 2026 06:00:12 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:26:50.651298+00:00"
-  },
-  {
-   "id": "d06bd40e7dc2",
-   "site": "The Guardian",
-   "country": "UK",
-   "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16",
-   "link": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
-   "date": "Sun, 27 Dec 2026 23:59:50 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:26:50.652689+00:00"
-  },
-  {
-   "id": "ca648cb30e7c",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Breakers coach unloads on 'pathetic' effort",
-   "link": "https://www.smh.com.au/sport/basketball/breakers-coach-unloads-on-pathetic-effort-20261228-p61p1d.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 28 Dec 2026 13:24:36 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-28T02:41:07.867057+00:00"
-  },
-  {
-   "id": "faa78be490fe",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "China tightens year-end tax scrutiny over outdated incentives and online revenue",
-   "link": "https://www.scmp.com/economy/china-economy/article/3378287/china-tightens-year-end-tax-scrutiny-over-outdated-incentives-and-online-revenue",
-   "date": "Mon, 28 Dec 2026 01:00:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T02:41:26.005281+00:00"
-  },
-  {
-   "id": "53d8b7b1a800",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-   "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
-   "date": "Mon, 28 Dec 2026 00:53:50 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T02:41:26.005341+00:00"
-  },
-  {
-   "id": "a68de1138e01",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Kolmar Korea earns YouTube Silver Play Button for K-beauty content",
-   "link": "https://www.koreatimes.co.kr/business/companies/20261228/kolmar-korea-earns-youtube-silver-play-button-for-k-beauty-content?utm_source=rss",
-   "date": "Mon, 28 Dec 2026 02:32:03 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T02:41:37.875397+00:00"
-  },
-  {
-   "id": "e499af0ae101",
-   "site": "El Mundo",
-   "country": "Spain",
-   "title": "Seis meses después de MiCA: grandes ausencias (Binance) y una petición de los reguladores para  poder \"bloquear\" a los proveedores de criptomonedas",
-   "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
-   "date": "Mon, 28 Dec 2026 01:45:02 +0100",
-   "matched": [
-    "UEA"
-   ],
-   "found": "2026-12-28T02:42:06.073686+00:00"
-  },
-  {
-   "id": "7d48024d2092",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "MCG Boxing Day Test: Australia fight to keep Trans-Tasman series alive as New Zealand bat on sweltering day three",
-   "link": "https://www.smh.com.au/sport/cricket/mcg-boxing-day-test-australia-fight-to-keep-trans-tasman-series-alive-as-new-zealand-bat-on-sweltering-day-three-20261228-p61ox0.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 28 Dec 2026 09:23:33 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T22:48:26.290804+00:00"
-  },
-  {
-   "id": "f81b1ffe79b3",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
-   "link": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
-   "date": "Sun, 27 Dec 2026 21:06:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T22:48:29.527923+00:00"
-  },
-  {
-   "id": "e6892cff2e7e",
-   "site": "Bild",
-   "country": "Germany",
-   "title": "Beau Greaves sensationell! - Erste Frau im Achtelfinale der Darts-WM",
-   "link": "https://www.bild.de/sport/mehr-sport/darts-wm-beau-greaves-schreibt-geschichte-erste-frau-im-wm-achtelfinale-6b3147dd5a25007e0a36d50a",
-   "date": "Sun, 27 Dec 2026 23:17:47 CET",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T22:48:31.261607+00:00"
-  },
-  {
-   "id": "052628347251",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Young mother dies after falling off cliff at Montana beauty spot while celebrating her 23rd birthday",
-   "link": "https://www.dailymail.com/news/article-16396153/Young-mother-dies-falling-cliff-Montana-beauty-spot-celebrating-23rd-birthday.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "date": "Sun, 27 Dec 2026 20:26:51 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T22:49:20.215560+00:00"
-  },
-  {
-   "id": "da5a282d0400",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Brilliant Beau Greaves makes history! New queen of Ally Pally becomes first woman to reach last-16 of World Darts Championship",
-   "link": "https://www.dailymail.com/sport/darts/article-16396295/Beau-Greaves-World-Darts-Championship-fourth-round.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 27 Dec 2026 22:40:14 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T22:49:23.407589+00:00"
-  },
-  {
-   "id": "4ecc529eb18a",
-   "site": "Daily Mail",
-   "country": "UK",
-   "title": "Manhunt launched after 'beautiful son' is stabbed to death in Christmas Day 'murder'",
-   "link": "https://www.dailymail.com/news/article-16396361/manhunt-beautiful-son-stabbed-death-Christmas-Day-murder.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "date": "Sun, 27 Dec 2026 20:42:26 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T22:49:23.407853+00:00"
-  },
-  {
-   "id": "4b7efcb90c45",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-   "date": "Sun, 27 Dec 2026 06:30:08 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T18:56:47.298175+00:00"
-  },
-  {
-   "id": "edcabcef563d",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "D’une poésie lucide et hantée, « Warszawa » permet à Sophie Marceau de reprendre figure à travers l’écriture",
-   "link": "https://www.lemonde.fr/livres/article/2026/12/27/d-une-poesie-lucide-et-hantee-warszawa-permet-a-sophie-marceau-de-reprendre-figure-a-travers-l-ecriture_6825888_3260.html",
-   "date": "Sun, 27 Dec 2026 17:00:09 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T18:56:47.298352+00:00"
-  },
-  {
-   "id": "322001af74b3",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
-   "link": "https://www.dawn.com/news/2054159/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-govt-rally-in-tel-aviv",
-   "date": "Sun, 27 Dec 2026 21:58:52 +0500",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-27T18:57:11.503241+00:00"
-  },
-  {
-   "id": "4173ad311cea",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بھارت نے سری لنکا کو 17 رنز سے شکست دے کر سیریز 0-3 سے جیت لی",
-   "link": "https://www.humnews.pk/news/1001116/",
-   "date": "Sun, 27 Dec 2026 22:22:04 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-27T18:57:12.509187+00:00"
-  },
-  {
-   "id": "8d882345e4df",
-   "site": "CBS News",
-   "country": "USA",
-   "title": "Senate approves spy authority while defense bill falls short",
-   "link": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-   "date": "Sun, 20 Dec 2026 19:21:00 -0500",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T18:57:43.076990+00:00"
-  },
-  {
-   "id": "ffe65d38f9e8",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Black Caps on top after day two at MCG",
-   "link": "https://www.smh.com.au/national/black-caps-on-top-after-day-two-at-mcg-20261227-p61oxo.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 27 Dec 2026 19:53:54 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T14:14:51.163354+00:00"
-  },
-  {
-   "id": "ebdaecad7fbd",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Late twist sparks 72,000-strong MCG crowd but Australia must defy heat, surging Kiwis",
-   "link": "https://www.smh.com.au/sport/cricket/australia-vs-new-zealand-third-test-live-smith-green-set-about-vital-rescue-mission-20261227-p61ouu.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Sun, 27 Dec 2026 19:38:05 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-27T14:14:51.163476+00:00"
-  },
-  {
-   "id": "874c1a45fb82",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
-   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
-   "date": "Sun, 27 Dec 2026 13:06:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T14:14:54.074722+00:00"
-  },
-  {
-   "id": "5b44d2332425",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-   "date": "Sun, 27 Dec 2026 11:42:57 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-27T14:14:54.075013+00:00"
   }
  ]
 }
