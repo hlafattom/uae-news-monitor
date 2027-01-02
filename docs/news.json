@@ -1,6 +1,143 @@
 {
- "updated": "2027-01-02T14:52:13Z",
+ "updated": "2027-01-02T19:55:47Z",
  "articles": [
+  {
+   "id": "929c596c650c",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "EN DIRECT, tempête Eric : un homme retrouvé mort noyé dans le Lot-et-Garonne ; huit départements restent en vigilance orange samedi soir",
+   "link": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-la-circulation-des-trains-toujours-perturbee-dans-le-sud-ouest-et-le-grand-est_6827295_3244.html",
+   "date": "Sat, 02 Jan 2027 16:58:48 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T19:53:08.109830+00:00"
+  },
+  {
+   "id": "e1bf3be5fdd0",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Aux Etats-Unis, l’influente communauté cubaine de Floride, de Marco Rubio à la famille Fanjul",
+   "link": "https://www.lemonde.fr/international/article/2027/01/02/aux-etats-unis-l-influente-communaute-cubaine-de-floride-de-marco-rubio-a-la-famille-fanjul_6827491_3210.html",
+   "date": "Sat, 02 Jan 2027 16:29:02 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T19:53:08.109932+00:00"
+  },
+  {
+   "id": "0b1c7ba2a91e",
+   "site": "Le Monde",
+   "country": "France",
+   "title": "Présidentielle 2027 : Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, quitte le candidat de LR et rejoint David Lisnard",
+   "link": "https://www.lemonde.fr/politique/article/2027/01/02/presidentielle-2027-daniel-fasquelle-tresorier-de-campagne-de-bruno-retailleau-quitte-le-candidat-lr-et-rejoint-david-lisnard_6827501_823448.html",
+   "date": "Sat, 02 Jan 2027 18:25:06 +0100",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T19:53:08.110027+00:00"
+  },
+  {
+   "id": "e22d16fe184f",
+   "site": "Bild",
+   "country": "Germany",
+   "title": "Verona Pooth sitzt mit Familie fest - Alarm in Dubai! Pocher kam mit letztem Flieger raus",
+   "link": "https://www.bild.de/regional/muenchen/alarm-in-dubai-pocher-kam-mit-letztem-flieger-raus-verona-sitzt-fest-6b39181ccbe659b12d7802d0",
+   "date": "Sat, 02 Jan 2027 20:17:24 CET",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T19:53:10.112864+00:00"
+  },
+  {
+   "id": "fe00a8b273b4",
+   "site": "Der Spiegel",
+   "country": "Germany",
+   "title": "Iran-Krieg: Experte erwartet härtere iranische Vergeltungsschläge",
+   "link": "https://www.spiegel.de/ausland/iran-krieg-experte-erwartet-haertere-iranische-vergeltungsschlaege-a-ed58c840-bc62-4400-820a-1a995e81b465#ref=rss",
+   "date": "Sat, 2 Jan 2027 20:22:00 +0100",
+   "matched": [
+    "VAE"
+   ],
+   "found": "2027-01-02T19:53:12.052117+00:00"
+  },
+  {
+   "id": "8fa2fe70c8fd",
+   "site": "Siasat",
+   "country": "India",
+   "title": "Watch: Travel chaos at Dubai airport as Emirates cancels flights",
+   "link": "https://www.siasat.com/watch-travel-chaos-at-dubai-airport-as-emirates-cancels-flights-3612050/",
+   "date": "Sat, 02 Jan 2027 17:38:37 +0000",
+   "matched": [
+    "Emirates",
+    "Dubai"
+   ],
+   "found": "2027-01-02T19:53:16.676618+00:00"
+  },
+  {
+   "id": "ad55b6c8b611",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Trump says US will 'keep going' until all Iran war objectives met, seeks 'total victory'",
+   "link": "https://www.dawn.com/news/2055622/trump-says-us-will-keep-going-until-all-iran-war-objectives-met-seeks-total-victory",
+   "date": "Sat, 02 Jan 2027 23:24:26 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2027-01-02T19:54:17.326394+00:00"
+  },
+  {
+   "id": "f3a4f434c064",
+   "site": "Dawn",
+   "country": "Pakistan",
+   "title": "Pakistanis in Saudi Arabia told to stay alert, those in Iran advised to avoid unnecessary travel",
+   "link": "https://www.dawn.com/news/2055576/pakistanis-in-saudi-arabia-told-to-stay-alert-those-in-iran-advised-to-avoid-unnecessary-travel",
+   "date": "Sat, 02 Jan 2027 23:21:35 +0500",
+   "matched": [
+    "United Arab Emirates",
+    "UAE",
+    "Emirates"
+   ],
+   "found": "2027-01-02T19:54:17.327402+00:00"
+  },
+  {
+   "id": "00a4a4e5051c",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Christianity is being weaponized against us and the deep state is at war. This is the real battle for America: AYAAN HIRSI ALI",
+   "link": "https://www.dailymail.com/opinion/us/article-16406119/ayaan-hirsi-ali-christianity-deep-state-america.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "date": "Sat, 02 Jan 2027 15:59:41 GMT",
+   "matched": [
+    "EAU"
+   ],
+   "found": "2027-01-02T19:54:51.261921+00:00"
+  },
+  {
+   "id": "0ed5567ac08e",
+   "site": "Daily Mail",
+   "country": "UK",
+   "title": "Moment passenger fleeing Dubai films Iranian missiles being intercepted after taking off",
+   "link": "https://www.dailymail.com/news/article-16407073/passenger-Dubai-films-Iranian-missiles-intercepted.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "date": "Sat, 02 Jan 2027 16:36:13 +0000",
+   "matched": [
+    "Dubai"
+   ],
+   "found": "2027-01-02T19:54:54.320553+00:00"
+  },
+  {
+   "id": "bb47332573b0",
+   "site": "The Guardian",
+   "country": "UK",
+   "title": "Rafael Benítez getting Ipswich job ‘will make league better’ says Mikel Arteta",
+   "link": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+   "date": "Sat, 02 Jan 2027 19:02:19 GMT",
+   "matched": [
+    "Emirates"
+   ],
+   "found": "2027-01-02T19:54:54.953156+00:00"
+  },
   {
    "id": "9b341356af93",
    "site": "Le Monde",
@@ -3524,138 +3661,6 @@
     "EAU"
    ],
    "found": "2026-12-28T21:00:55.981734+00:00"
-  },
-  {
-   "id": "c2d5d1c78c13",
-   "site": "Sydney Morning Herald",
-   "country": "Australia",
-   "title": "Head blunder sums up tough day for Aussies",
-   "link": "https://www.smh.com.au/national/head-blunder-sums-up-tough-day-for-aussies-20261228-p61p3b.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-   "date": "Mon, 28 Dec 2026 19:33:48 +1100",
-   "matched": [
-    "ZEA"
-   ],
-   "found": "2026-12-28T10:25:51.839718+00:00"
-  },
-  {
-   "id": "5e3a866d52e7",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
-   "date": "Mon, 28 Dec 2026 06:00:20 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:25:58.761723+00:00"
-  },
-  {
-   "id": "32d0c4f32510",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les plongeurs reprennent les recherches",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-en-meurthe-et-moselle-les-plongeurs-reprennent-les-recherches_6826048_3224.html",
-   "date": "Mon, 28 Dec 2026 10:47:26 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:25:58.762018+00:00"
-  },
-  {
-   "id": "87752569011e",
-   "site": "Le Monde",
-   "country": "France",
-   "title": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
-   "date": "Mon, 28 Dec 2026 06:00:16 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:25:58.762166+00:00"
-  },
-  {
-   "id": "bcbb2bfb4f7d",
-   "site": "Der Spiegel",
-   "country": "Germany",
-   "title": "Darts-WM: Martin Schindler gelingt erster deutscher WM-Neundarter",
-   "link": "https://www.spiegel.de/sport/darts-wm-martin-schindler-gelingt-erster-deutscher-wm-neundarter-a-f162cc9a-8727-46e5-ac14-c57bdf32f355#ref=rss",
-   "date": "Mon, 28 Dec 2026 08:53:00 +0100",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:26:01.560359+00:00"
-  },
-  {
-   "id": "93b46f2b5d77",
-   "site": "South China Morning Post",
-   "country": "Hong Kong",
-   "title": "Give Hong Kong schools a fair start in technology",
-   "link": "https://www.scmp.com/opinion/letters/article/3379095/give-hong-kong-schools-fair-start-technology",
-   "date": "Mon, 28 Dec 2026 03:30:07 +0000",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:26:03.633270+00:00"
-  },
-  {
-   "id": "ce31ad550f95",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Actor Suzy takes creative leap beyond acting with new romance film",
-   "link": "https://www.koreatimes.co.kr/entertainment/films/20261228/actor-suzy-takes-creative-leap-beyond-acting-with-new-romance-film?utm_source=rss",
-   "date": "Mon, 28 Dec 2026 10:22:02 GMT",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-28T10:26:18.068494+00:00"
-  },
-  {
-   "id": "d8436d667208",
-   "site": "The Korea Times",
-   "country": "Korea",
-   "title": "Prosecutors transfer ex-NK spy chief's case to police",
-   "link": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261228/prosecutors-transfer-ex-nk-spy-chiefs-case-to-police?utm_source=rss",
-   "date": "Mon, 28 Dec 2026 10:22:02 GMT",
-   "matched": [
-    "EAU"
-   ],
-   "found": "2026-12-28T10:26:18.069868+00:00"
-  },
-  {
-   "id": "1521a4d86f2d",
-   "site": "Dawn",
-   "country": "Pakistan",
-   "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
-   "link": "https://www.dawn.com/news/2054337/ousted-prime-minister-sheikh-hasina-says-denied-entry-into-bangladesh",
-   "date": "Mon, 28 Dec 2026 13:04:15 +0500",
-   "matched": [
-    "BAE"
-   ],
-   "found": "2026-12-28T10:26:22.784799+00:00"
-  },
-  {
-   "id": "f4b67c1b7124",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "بنگلہ دیش واپسی ناکام: آئندہ ماہ پھر کوشش کروں گی، شیخ حسینہ",
-   "link": "https://www.humnews.pk/news/1001134/",
-   "date": "Mon, 28 Dec 2026 14:11:48 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.677763+00:00"
-  },
-  {
-   "id": "274df74c68bb",
-   "site": "Hum News",
-   "country": "Pakistan",
-   "title": "موجودہ حکومت کے خاتمے تک والدہ دوبارہ وطن واپسی کی کوشش نہیں کریں گی، سجیب واجد",
-   "link": "https://www.humnews.pk/news/1001141/",
-   "date": "Mon, 28 Dec 2026 14:38:09 +0500",
-   "matched": [
-    "دوب"
-   ],
-   "found": "2026-12-28T10:26:23.678775+00:00"
   }
  ]
 }
